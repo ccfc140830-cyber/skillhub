@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generado": "2026-11-23T22:58:40Z",
+ "generado": "2026-12-01T00:29:07Z",
  "fuentes": {
   "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction": {
    "commit": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
-   "sincronizado": "2026-11-23T22:57:06Z",
+   "sincronizado": "2026-12-01T00:27:06Z",
    "estado": "ok",
    "error": null,
    "skills": 238,
@@ -14,19 +14,19 @@
    "archivada": null
   },
   "AlpacaLabsLLC/skills-for-architects": {
-   "commit": "bf8f79183e7b5ff93a5ce135f78599eec6b634ab",
-   "sincronizado": "2026-11-23T22:57:06Z",
+   "commit": "dd43b1f125ceff0834d756761a3a0500d13a3870",
+   "sincronizado": "2026-12-01T00:27:09Z",
    "estado": "ok",
    "error": null,
-   "skills": 61,
+   "skills": 68,
    "modo": "api",
    "con_skills": true,
-   "pushed_at": "2026-11-23T20:50:08Z",
+   "pushed_at": "2026-11-25T17:30:01Z",
    "archivada": null
   },
   "Nice3point/revit-skills": {
    "commit": "abc56575092af1ca143844be9a78f81d35396cc0",
-   "sincronizado": "2026-11-23T22:57:08Z",
+   "sincronizado": "2026-12-01T00:27:10Z",
    "estado": "ok",
    "error": null,
    "skills": 36,
@@ -37,7 +37,7 @@
   },
   "sonomirco/aec-data-model-mcp-skill": {
    "commit": "4fa481f1af3812e51f157fc1bae30ce73ea3dbde",
-   "sincronizado": "2026-11-23T22:57:09Z",
+   "sincronizado": "2026-12-01T00:27:11Z",
    "estado": "ok",
    "error": null,
    "skills": 1,
@@ -47,19 +47,19 @@
    "archivada": null
   },
   "JuliusBrussee/caveman": {
-   "commit": "b89752f6bca5a26bfde8b019813554241800ca99",
-   "sincronizado": "2026-11-23T22:57:10Z",
+   "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+   "sincronizado": "2026-12-01T00:27:12Z",
    "estado": "ok",
    "error": null,
    "skills": 28,
    "modo": "api",
    "con_skills": true,
-   "pushed_at": "2026-11-23T05:09:14Z",
+   "pushed_at": "2026-11-30T06:19:03Z",
    "archivada": null
   },
   "DietrichGebert/ponytail": {
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-   "sincronizado": "2026-11-23T22:57:10Z",
+   "sincronizado": "2026-12-01T00:27:12Z",
    "estado": "ok",
    "error": null,
    "skills": 12,
@@ -69,19 +69,19 @@
    "archivada": null
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "commit": "e8b065f0f3aaf2e680fd125f000e4f5e351ed108",
-   "sincronizado": "2026-11-23T22:57:11Z",
+   "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+   "sincronizado": "2026-12-01T00:27:14Z",
    "estado": "ok",
    "error": null,
    "skills": 13,
    "modo": "api",
    "con_skills": true,
-   "pushed_at": "2026-11-23T19:10:18Z",
+   "pushed_at": "2026-11-30T07:04:37Z",
    "archivada": null
   },
   "multica-ai/andrej-karpathy-skills": {
    "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
-   "sincronizado": "2026-11-23T22:57:12Z",
+   "sincronizado": "2026-12-01T00:27:15Z",
    "estado": "ok",
    "error": null,
    "skills": 1,
@@ -92,7 +92,7 @@
   },
   "mahseema/awesome-ai-tools": {
    "commit": "9d8b9d49fa26114fcc635a80ac1db1e950d3542a",
-   "sincronizado": "2026-11-23T22:57:12Z",
+   "sincronizado": "2026-12-01T00:27:16Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -103,32 +103,32 @@
    "archivada": null
   },
   "ripienaar/free-for-dev": {
-   "commit": "4276248e843706ad8c8f1de40bd87033a96b77f8",
-   "sincronizado": "2026-11-23T22:57:13Z",
+   "commit": "8831e104cc343fcc4f69de78fccc7e7345ceb5ce",
+   "sincronizado": "2026-12-01T00:27:16Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-11-23T14:33:43Z",
+   "pushed_at": "2026-11-30T20:43:42Z",
    "archivada": null
   },
   "ikaijua/Awesome-AITools": {
-   "commit": "fbc357c8999efb785e873f523e41273550637df6",
-   "sincronizado": "2026-11-23T22:57:13Z",
+   "commit": "791311099fa6c64d93427f5140699a1afa9abe00",
+   "sincronizado": "2026-12-01T00:27:17Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "CC-BY-4.0",
    "con_skills": false,
-   "pushed_at": "2026-11-20T07:46:12Z",
+   "pushed_at": "2026-11-29T09:09:43Z",
    "archivada": null
   },
   "btw-so/open-source-alternatives": {
    "commit": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
-   "sincronizado": "2026-11-23T22:57:14Z",
+   "sincronizado": "2026-12-01T00:27:18Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -139,32 +139,32 @@
    "archivada": null
   },
   "public-apis/public-apis": {
-   "commit": "9fb3bdb62643400aaebee03a2ecce0cd1ec934eb",
-   "sincronizado": "2026-11-23T22:57:14Z",
+   "commit": "471427e76857d584a8e4ee5aaaa74105d4b6ca25",
+   "sincronizado": "2026-12-01T00:27:19Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-22T19:57:21Z",
+   "pushed_at": "2026-11-30T03:49:50Z",
    "archivada": null
   },
   "shsfwork/awesome-inspiration": {
-   "commit": "ee517066d60f3e92ad99514408aa05ee64e6e5bb",
-   "sincronizado": "2026-11-23T22:57:15Z",
+   "commit": "de76a85c488eebda710580cbb0e3256df4ffe802",
+   "sincronizado": "2026-12-01T00:27:20Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-11-16T12:32:20Z",
+   "pushed_at": "2026-11-26T17:48:23Z",
    "archivada": null
   },
   "trimstray/the-book-of-secret-knowledge": {
    "commit": "7d37069a361d3fd9f214480755f7969744e866fa",
-   "sincronizado": "2026-11-23T22:57:16Z",
+   "sincronizado": "2026-12-01T00:27:20Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -175,20 +175,20 @@
    "archivada": null
   },
   "vinta/awesome-python": {
-   "commit": "4c3cb15dc695e95ae64add86b9994add8277f323",
-   "sincronizado": "2026-11-23T22:57:16Z",
+   "commit": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
+   "sincronizado": "2026-12-01T00:27:21Z",
    "estado": "ok",
    "error": null,
    "skills": 4,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-17T10:02:00Z",
+   "pushed_at": "2026-11-28T23:03:45Z",
    "archivada": null
   },
   "sindresorhus/awesome-nodejs": {
    "commit": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
-   "sincronizado": "2026-11-23T22:57:17Z",
+   "sincronizado": "2026-12-01T00:27:22Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -199,20 +199,20 @@
    "archivada": null
   },
   "avelino/awesome-go": {
-   "commit": "bd23d8783aa140e6ad7da9058d382caabf62175d",
-   "sincronizado": "2026-11-23T22:57:18Z",
+   "commit": "41e42063c4db742de58914a67020a5b796de8f58",
+   "sincronizado": "2026-12-01T00:27:23Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-23T12:27:44Z",
+   "pushed_at": "2026-11-30T23:56:27Z",
    "archivada": null
   },
   "sdmg15/guides": {
    "commit": "75eb285fc2f391c03a0fadf2c47e2dfcd2c80a8a",
-   "sincronizado": "2026-11-23T22:57:19Z",
+   "sincronizado": "2026-12-01T00:27:24Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -224,7 +224,7 @@
   },
   "TheAlgorithms/Python": {
    "commit": "30507bbe41397065728167fb09aa820f9fce8dc7",
-   "sincronizado": "2026-11-23T22:57:20Z",
+   "sincronizado": "2026-12-01T00:27:25Z",
    "estado": "ok",
    "error": null,
    "skills": 3,
@@ -236,7 +236,7 @@
   },
   "donnemartin/system-design-primer": {
    "commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-   "sincronizado": "2026-11-23T22:57:20Z",
+   "sincronizado": "2026-12-01T00:27:26Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -248,7 +248,7 @@
   },
   "codecrafters-io/build-your-own-x": {
    "commit": "94e4be4102452119008fe47199f3cb915abe0c50",
-   "sincronizado": "2026-11-23T22:57:21Z",
+   "sincronizado": "2026-12-01T00:27:27Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -259,44 +259,44 @@
    "archivada": null
   },
   "practical-tutorials/project-based-learning": {
-   "commit": "8ebaf25f31a276beb157bfd1c1f2f33148c40d07",
-   "sincronizado": "2026-11-23T22:57:21Z",
+   "commit": "d5481a6234a87c328beea13df74b486cdf13ac88",
+   "sincronizado": "2026-12-01T00:27:27Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-23T06:40:59Z",
+   "pushed_at": "2026-11-30T06:42:31Z",
    "archivada": null
   },
   "codecrafters-io/build-your-own-http-server": {
-   "commit": "e086ba45900544ab17cd7f5bc9c4f094c8e87157",
-   "sincronizado": "2026-11-23T22:57:22Z",
+   "commit": "058db61117a978b52de170b0bb4a803f511325e3",
+   "sincronizado": "2026-12-01T00:27:28Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-10-18T09:40:57Z",
+   "pushed_at": "2026-11-30T18:12:16Z",
    "archivada": null
   },
   "codecrafters-io/build-your-own-claude-code": {
-   "commit": "85006dd23b3bbd9775f0af1266ceb605a25c1b22",
-   "sincronizado": "2026-11-23T22:57:23Z",
+   "commit": "a71091e8008b61833ddc934b00156dd4abc586d6",
+   "sincronizado": "2026-12-01T00:27:30Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-23T13:21:25Z",
+   "pushed_at": "2026-11-30T13:34:02Z",
    "archivada": null
   },
   "shareAI-lab/learn-claude-code": {
    "commit": "448c75bb596917ad196cc1fb7558f459c5c50fdd",
-   "sincronizado": "2026-11-23T22:57:24Z",
+   "sincronizado": "2026-12-01T00:27:31Z",
    "estado": "ok",
    "error": null,
    "skills": 4,
@@ -307,20 +307,20 @@
    "archivada": null
   },
   "EbookFoundation/free-programming-books": {
-   "commit": "5ba11e91facbfc2e5c848715febcda419a841f3e",
-   "sincronizado": "2026-11-23T22:57:24Z",
+   "commit": "2c2af89798f835f9e7564b62365b2747358dcdc1",
+   "sincronizado": "2026-12-01T00:27:31Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "CC-BY-4.0",
    "con_skills": false,
-   "pushed_at": "2026-11-21T23:51:56Z",
+   "pushed_at": "2026-11-30T19:27:03Z",
    "archivada": null
   },
   "prakhar1989/awesome-courses": {
    "commit": "e0b02ce4084c3b426304ae03ffcb072f7c8057f3",
-   "sincronizado": "2026-11-23T22:57:25Z",
+   "sincronizado": "2026-12-01T00:27:32Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -332,7 +332,7 @@
   },
   "ossu/data-science": {
    "commit": "ccb52fe046fe3b61696083596278b36516fdb80b",
-   "sincronizado": "2026-11-23T22:57:26Z",
+   "sincronizado": "2026-12-01T00:27:33Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -344,7 +344,7 @@
   },
   "ossu/precollege-math": {
    "commit": "a398b9058a03ab3a6f91d1fc02ea799ffd824e8a",
-   "sincronizado": "2026-11-23T22:57:26Z",
+   "sincronizado": "2026-12-01T00:27:34Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -356,7 +356,7 @@
   },
   "ossu/math": {
    "commit": "43a0e993af2c016a2ea74135afaad2a0d4dcd1de",
-   "sincronizado": "2026-11-23T22:57:27Z",
+   "sincronizado": "2026-12-01T00:27:35Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -368,7 +368,7 @@
   },
   "ossu/computer-science": {
    "commit": "8f8272b1d378d31494240aa1d667aa6b045c6552",
-   "sincronizado": "2026-11-23T22:57:28Z",
+   "sincronizado": "2026-12-01T00:27:35Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -380,7 +380,7 @@
   },
   "sindresorhus/awesome": {
    "commit": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
-   "sincronizado": "2026-11-23T22:57:28Z",
+   "sincronizado": "2026-12-01T00:27:36Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -392,7 +392,7 @@
   },
   "mitevpi/awesome-bim": {
    "commit": "8edc93c7f2b307a37fc41b8daa3b2f33d46cbe0d",
-   "sincronizado": "2026-11-23T22:57:29Z",
+   "sincronizado": "2026-12-01T00:27:37Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -403,32 +403,32 @@
    "archivada": null
   },
   "brandonhimpfen/awesome-civil-engineering": {
-   "commit": "1de14f9750b26cb954f9d45c3a92826c18ee9197",
-   "sincronizado": "2026-11-23T22:57:30Z",
+   "commit": "534f050cbf9288f6014de63cb3f6c12a663e340a",
+   "sincronizado": "2026-12-01T00:27:39Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-09-06T20:06:51Z",
+   "pushed_at": "2026-11-26T23:09:43Z",
    "archivada": null
   },
   "QuantumNovice/awesome-civil-engineering": {
-   "commit": "17f42c336f7e6e2762dcf7178a89f5f8962f7b99",
-   "sincronizado": "2026-11-23T22:57:31Z",
+   "commit": "e713b1bdb73a30f4eda7a31ac6fb3fc21d44b553",
+   "sincronizado": "2026-12-01T00:27:40Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "CC0-1.0",
    "con_skills": false,
-   "pushed_at": "2026-11-18T00:39:27Z",
+   "pushed_at": "2026-11-24T01:37:41Z",
    "archivada": null
   },
   "FrancescaBurali/awesome-geotechnics": {
    "commit": "2074838f96a23408e5b7bca8df93c4ae82b4b204",
-   "sincronizado": "2026-11-23T22:57:32Z",
+   "sincronizado": "2026-12-01T00:27:40Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -440,7 +440,7 @@
   },
   "DemirAydin/Python_For_Civil_Engineers": {
    "commit": "912fe72824077cf493237f9df500f22501d71641",
-   "sincronizado": "2026-11-23T22:57:33Z",
+   "sincronizado": "2026-12-01T00:27:41Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -451,20 +451,20 @@
    "archivada": null
   },
   "buddyd16/Structural-Engineering": {
-   "commit": "5934e0bec88d7c032a41ddb073309bccb31f425f",
-   "sincronizado": "2026-11-23T22:57:33Z",
+   "commit": "f8cd67e01abfd7254a46d63e22a4b986c9e60479",
+   "sincronizado": "2026-12-01T00:27:42Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "BSD-3-Clause",
    "con_skills": false,
-   "pushed_at": "2024-12-09T15:22:56Z",
+   "pushed_at": "2026-11-30T01:12:42Z",
    "archivada": null
   },
   "kikki/MCP-Add-in-Autodesk_Navisworks_Manage_2026": {
    "commit": "43c548313b6c351573da663ac7e9d827478b35a3",
-   "sincronizado": "2026-11-23T22:57:34Z",
+   "sincronizado": "2026-12-01T00:27:43Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -476,7 +476,7 @@
   },
   "HorizunGroup/naviscoord-mcp": {
    "commit": "9145d2b8d60180acc4e889f315a267d2f0811a8f",
-   "sincronizado": "2026-11-23T22:57:35Z",
+   "sincronizado": "2026-12-01T00:27:44Z",
    "estado": "ok",
    "error": null,
    "skills": 1,
@@ -487,44 +487,44 @@
    "archivada": null
   },
   "bimwright/nwd-mcp": {
-   "commit": "fe7eecb134943df3bdd657b5964476426f8f0199",
-   "sincronizado": "2026-11-23T22:57:36Z",
+   "commit": "1383dcdedd0a3fa7e88988c9e9481c7432a19e04",
+   "sincronizado": "2026-12-01T00:27:46Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": false,
-   "pushed_at": "2026-11-23T03:04:12Z",
+   "pushed_at": "2026-11-26T18:39:27Z",
    "archivada": null
   },
   "Sam-AEC/aec-model-bridge": {
-   "commit": "418825ed9940f1dc7864830d9215eff4dc28c0ae",
-   "sincronizado": "2026-11-23T22:57:36Z",
+   "commit": "ff90e5799541288e75d056ecd11d7a16fca06ae5",
+   "sincronizado": "2026-12-01T00:27:47Z",
    "estado": "ok",
    "error": null,
-   "skills": 2,
+   "skills": 3,
    "modo": "api",
    "licencia": "GPL-3.0",
    "con_skills": true,
-   "pushed_at": "2026-11-17T14:18:58Z",
+   "pushed_at": "2026-11-27T11:05:15Z",
    "archivada": null
   },
   "bimwright/rvt-mcp": {
-   "commit": "aedb764b287c5a12ace05d410bcf35689914c5d1",
-   "sincronizado": "2026-11-23T22:57:37Z",
+   "commit": "947d4cb9f772d911c29d618068cd828817ec54df",
+   "sincronizado": "2026-12-01T00:27:49Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": false,
-   "pushed_at": "2026-11-23T08:15:10Z",
+   "pushed_at": "2026-11-30T05:55:20Z",
    "archivada": null
   },
   "GraphBIM/RevitMCPGraphQL": {
    "commit": "d9fcbdc42873a847dcccc8fd678a58aa1c9707ec",
-   "sincronizado": "2026-11-23T22:57:38Z",
+   "sincronizado": "2026-12-01T00:27:50Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -536,7 +536,7 @@
   },
   "GraphBIM/speckle-mcp": {
    "commit": "a59e7bb3ae65b4a19c571bd53fe129304ac15255",
-   "sincronizado": "2026-11-23T22:57:38Z",
+   "sincronizado": "2026-12-01T00:27:50Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -548,7 +548,7 @@
   },
   "kaan36875/bim-quality-checker": {
    "commit": "0028a5fa08cf172735de8e6eaa75c5a16bc2897b",
-   "sincronizado": "2026-11-23T22:57:39Z",
+   "sincronizado": "2026-12-01T00:27:51Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -561,23 +561,23 @@
   "ndtramk19bk-tech/TramTools": {
    "estado": "error",
    "error": "No encontrado en GitHub: /repos/ndtramk19bk-tech/TramTools/git/trees/51d1a1dcf439de092663da8f9b64e942c7d6b825 (¿repositorio privado, renombrado o ref inexistente?)",
-   "sincronizado": "2026-11-23T22:57:41Z"
+   "sincronizado": "2026-12-01T00:27:53Z"
   },
   "TheBIMsider/DynaFetch": {
-   "commit": "26f5767b693dc968ff4be4c4a8c95b1b99704f60",
-   "sincronizado": "2026-11-23T22:57:41Z",
+   "commit": "e9c7a6c0e358568b1ca9b97bac70d13263936a21",
+   "sincronizado": "2026-12-01T00:27:54Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "BSD-3-Clause",
    "con_skills": false,
-   "pushed_at": "2026-10-24T18:39:19Z",
+   "pushed_at": "2026-11-25T18:12:00Z",
    "archivada": null
   },
   "autodesk-platform-services/aps-mcp-auth-examples": {
    "commit": "e6620846b2e7bfa7f2baf9493c917f359efd59da",
-   "sincronizado": "2026-11-23T22:57:42Z",
+   "sincronizado": "2026-12-01T00:27:55Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -589,7 +589,7 @@
   },
   "autodesk-platform-services/aps-mcp-app-example": {
    "commit": "8b994df4a5c263c1b357784941723383f836a0c4",
-   "sincronizado": "2026-11-23T22:57:43Z",
+   "sincronizado": "2026-12-01T00:27:56Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -601,7 +601,7 @@
   },
   "antonhofstader/Civil3D-mcp-python-COM": {
    "commit": "af872ce626346ed697be251407300e25c789a6c4",
-   "sincronizado": "2026-11-23T22:57:44Z",
+   "sincronizado": "2026-12-01T00:27:57Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -613,7 +613,7 @@
   },
   "Sacred-G/Civil3D-mcp": {
    "commit": "9e437a3bab6df4ba13fabc2e909e138e8ac15896",
-   "sincronizado": "2026-11-23T22:57:44Z",
+   "sincronizado": "2026-12-01T00:27:58Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -624,20 +624,20 @@
    "archivada": null
   },
   "bldrs-ai/Share": {
-   "commit": "dfc342b9eb8b56942793f17c271ef6e717305a6c",
-   "sincronizado": "2026-11-23T22:57:45Z",
+   "commit": "86f1be9a19812822b49ab253f1cfea0bf32c4ad8",
+   "sincronizado": "2026-12-01T00:27:59Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "AGPL-3.0",
    "con_skills": false,
-   "pushed_at": "2026-11-23T22:53:46Z",
+   "pushed_at": "2026-11-30T22:47:43Z",
    "archivada": null
   },
   "xBimTeam/XbimEssentials": {
    "commit": "e3c877712aeff39813219b9dd13383c266d07055",
-   "sincronizado": "2026-11-23T22:57:46Z",
+   "sincronizado": "2026-12-01T00:28:00Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -648,20 +648,20 @@
    "archivada": null
   },
   "DynamoDS/Dynamo": {
-   "commit": "42c1cc57c3f33f385765dc483e85f95683ed91b2",
-   "sincronizado": "2026-11-23T22:57:48Z",
+   "commit": "9d1d56f0e9373684825ca2c5ce5ee665b41e205f",
+   "sincronizado": "2026-12-01T00:28:03Z",
    "estado": "ok",
    "error": null,
    "skills": 13,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": true,
-   "pushed_at": "2026-11-23T22:52:34Z",
+   "pushed_at": "2026-11-25T19:58:32Z",
    "archivada": null
   },
   "datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT": {
    "commit": "c9283856f023decdf9674435ea3c1181035428d4",
-   "sincronizado": "2026-11-23T22:57:54Z",
+   "sincronizado": "2026-12-01T00:28:08Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -672,20 +672,20 @@
    "archivada": null
   },
   "datadrivenconstruction/OpenConstructionERP": {
-   "commit": "ce6b13e734fca2c6728a2966d4dcab28207d35f0",
-   "sincronizado": "2026-11-23T22:57:55Z",
+   "commit": "8ce44eb4b88f111133570b677797b22c95116a8e",
+   "sincronizado": "2026-12-01T00:28:10Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "AGPL-3.0",
    "con_skills": false,
-   "pushed_at": "2026-11-23T21:03:54Z",
+   "pushed_at": "2026-11-30T13:52:51Z",
    "archivada": null
   },
   "ErikFrits/EF-Tools": {
    "commit": "03ebdfada3f5190572e2928f2fbbf0c12dc0382a",
-   "sincronizado": "2026-11-23T22:57:56Z",
+   "sincronizado": "2026-12-01T00:28:12Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -697,7 +697,7 @@
   },
   "NeVeSpl/RevitDBExplorer": {
    "commit": "db3c4957efd658530836c67da324e5b059a47150",
-   "sincronizado": "2026-11-23T22:57:57Z",
+   "sincronizado": "2026-12-01T00:28:13Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -709,7 +709,7 @@
   },
   "lookup-foundation/RevitLookup": {
    "commit": "766aa41a3821b64befc0b81e3c6b164725b26e87",
-   "sincronizado": "2026-11-23T22:57:58Z",
+   "sincronizado": "2026-12-01T00:28:15Z",
    "estado": "ok",
    "error": null,
    "skills": 3,
@@ -721,7 +721,7 @@
   },
   "Nice3point/revit-api": {
    "commit": "f603b8e45d8dc720c2a0926a1df5bfd84af9ce57",
-   "sincronizado": "2026-11-23T22:58:05Z",
+   "sincronizado": "2026-12-01T00:28:22Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -733,7 +733,7 @@
   },
   "Nice3point/RevitExtensions": {
    "commit": "2a4378b1680fb050ee2b32ef088c3d10f11f2fe7",
-   "sincronizado": "2026-11-23T22:58:06Z",
+   "sincronizado": "2026-12-01T00:28:23Z",
    "estado": "ok",
    "error": null,
    "skills": 2,
@@ -745,7 +745,7 @@
   },
   "Nice3point/RevitLogging": {
    "commit": "055e39130152d72de805263ad09a1f15f2a999f1",
-   "sincronizado": "2026-11-23T22:58:06Z",
+   "sincronizado": "2026-12-01T00:28:24Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -757,7 +757,7 @@
   },
   "Nice3point/RevitUnit": {
    "commit": "add4ea0ed3ce9caa90b3f8982d72c1942ed1fae4",
-   "sincronizado": "2026-11-23T22:58:07Z",
+   "sincronizado": "2026-12-01T00:28:25Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -769,7 +769,7 @@
   },
   "Nice3point/RevitToolkit": {
    "commit": "b97b592b1d79aba972f1e1367e2f1440f8520ee3",
-   "sincronizado": "2026-11-23T22:58:08Z",
+   "sincronizado": "2026-12-01T00:28:26Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -781,7 +781,7 @@
   },
   "Nice3point/RevitTemplates": {
    "commit": "d703757a01e2cde2eb5392cd59666e6b0e578cf6",
-   "sincronizado": "2026-11-23T22:58:09Z",
+   "sincronizado": "2026-12-01T00:28:27Z",
    "estado": "ok",
    "error": null,
    "skills": 2,
@@ -793,7 +793,7 @@
   },
   "SVECS-BIM-AUTOMATION/csRevit-Framework": {
    "commit": "367e25dd1e3af0807565a30a426f806da0c7cae4",
-   "sincronizado": "2026-11-23T22:58:09Z",
+   "sincronizado": "2026-12-01T00:28:28Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -805,7 +805,7 @@
   },
   "gtalarico/revitpythonwrapper": {
    "commit": "e470536fae59978012af6d7a986df0dccb19c4f4",
-   "sincronizado": "2026-11-23T22:58:10Z",
+   "sincronizado": "2026-12-01T00:28:29Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -817,7 +817,7 @@
   },
   "BehiSecc/awesome-claude-skills": {
    "commit": "adf99015a0ad4dac11711c261f0f9b433e4215e7",
-   "sincronizado": "2026-11-23T22:58:11Z",
+   "sincronizado": "2026-12-01T00:28:30Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -829,7 +829,7 @@
   },
   "travisvn/awesome-claude-skills": {
    "commit": "1da55aa810f206d3fe2005e7e3989b15a275d942",
-   "sincronizado": "2026-11-23T22:58:11Z",
+   "sincronizado": "2026-12-01T00:28:31Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -840,32 +840,32 @@
    "archivada": null
   },
   "VoltAgent/awesome-agent-skills": {
-   "commit": "20c57162c790d59d35e47c1538dc534c5c59e60d",
-   "sincronizado": "2026-11-23T22:58:12Z",
+   "commit": "e299ea59dfc94372b4d779c1de4fe98424a27782",
+   "sincronizado": "2026-12-01T00:28:31Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-15T18:23:24Z",
+   "pushed_at": "2026-11-29T12:06:42Z",
    "archivada": null
   },
   "hesreallyhim/awesome-claude-code": {
-   "commit": "1f1ae1c495dda75c0305bd98b0c1aac3a1ad2851",
-   "sincronizado": "2026-11-23T22:58:12Z",
+   "commit": "2bdd3b835cbfb1dd7a28f7059fe9f0289cbae1d9",
+   "sincronizado": "2026-12-01T00:28:32Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": false,
-   "pushed_at": "2026-11-23T21:05:25Z",
+   "pushed_at": "2026-12-01T00:23:43Z",
    "archivada": null
   },
   "VoltAgent/awesome-claude-code-subagents": {
    "commit": "ed74d115b7fb7026a22a4f816a8e3250f425e3b4",
-   "sincronizado": "2026-11-23T22:58:13Z",
+   "sincronizado": "2026-12-01T00:28:33Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -877,7 +877,7 @@
   },
   "ComposioHQ/awesome-claude-skills": {
    "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
-   "sincronizado": "2026-11-23T22:58:14Z",
+   "sincronizado": "2026-12-01T00:28:34Z",
    "estado": "ok",
    "error": null,
    "skills": 864,
@@ -888,20 +888,20 @@
    "archivada": null
   },
   "shanraisshan/claude-code-best-practice": {
-   "commit": "e7367a6a6471dc3f5d77314ea0ea0c3acde5e837",
-   "sincronizado": "2026-11-23T22:58:15Z",
+   "commit": "a50813df3752ce890adf524c9698fe4306460105",
+   "sincronizado": "2026-12-01T00:28:35Z",
    "estado": "ok",
    "error": null,
    "skills": 9,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T06:33:47Z",
+   "pushed_at": "2026-11-30T06:34:04Z",
    "archivada": null
   },
   "IBM/mcp": {
    "commit": "a6b8c9c82a5504dd6240d2e9658622ea0f2ea757",
-   "sincronizado": "2026-11-23T22:58:15Z",
+   "sincronizado": "2026-12-01T00:28:36Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -912,32 +912,32 @@
    "archivada": null
   },
   "github/github-mcp-server": {
-   "commit": "9a72d8d38fec18c207cd924b33aa0eb3e186252c",
-   "sincronizado": "2026-11-23T22:58:17Z",
+   "commit": "1a3b6a7a9151343200f3566ac24ea5db29f7319e",
+   "sincronizado": "2026-12-01T00:28:37Z",
    "estado": "ok",
    "error": null,
    "skills": 18,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-20T17:28:47Z",
+   "pushed_at": "2026-11-27T12:59:00Z",
    "archivada": null
   },
   "microsoft/playwright-mcp": {
-   "commit": "2337aff0213d28db41d3e3daf48cee19b3d0bd82",
-   "sincronizado": "2026-11-23T22:58:17Z",
+   "commit": "5acc195d2e4ebb9283d3465e765082bbb7a6544c",
+   "sincronizado": "2026-12-01T00:28:38Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": false,
-   "pushed_at": "2026-11-18T18:49:18Z",
+   "pushed_at": "2026-11-30T10:46:02Z",
    "archivada": null
   },
   "google/mcp": {
    "commit": "9ebafd607afdc06245323756a07221df23790a93",
-   "sincronizado": "2026-11-23T22:58:18Z",
+   "sincronizado": "2026-12-01T00:28:39Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -948,128 +948,128 @@
    "archivada": null
   },
   "microsoft/mcp": {
-   "commit": "d7f62fda4a5a52495c45ec71ac662ac34560cec2",
-   "sincronizado": "2026-11-23T22:58:19Z",
+   "commit": "81f929b19ca6abda035b164ba66b19dc5dbaaf81",
+   "sincronizado": "2026-12-01T00:28:40Z",
    "estado": "ok",
    "error": null,
    "skills": 7,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T22:44:32Z",
+   "pushed_at": "2026-12-01T00:22:31Z",
    "archivada": null
   },
   "f/prompts.chat": {
-   "commit": "af8d30ae3e0198df6fdf4aa254a48507bfad89be",
-   "sincronizado": "2026-11-23T22:58:20Z",
+   "commit": "9dcaad28b1b4d6cbb4921d27c9c3f669e73d07a8",
+   "sincronizado": "2026-12-01T00:28:41Z",
    "estado": "ok",
    "error": null,
    "skills": 4,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-23T18:33:35Z",
+   "pushed_at": "2026-11-30T03:15:11Z",
    "archivada": null
   },
   "colbymchenry/codegraph": {
-   "commit": "73c6cff66e525a92bff65675b6b0c46687e91ef1",
-   "sincronizado": "2026-11-23T22:58:20Z",
+   "commit": "1dd70eb2f9987e2110f8962557f467f6107a94ae",
+   "sincronizado": "2026-12-01T00:28:42Z",
    "estado": "ok",
    "error": null,
    "skills": 2,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T22:54:58Z",
+   "pushed_at": "2026-11-30T15:08:57Z",
    "archivada": null
   },
   "Egonex-AI/Understand-Anything": {
-   "commit": "8ec75de1de8c9d2eef685d8d6cbc50782ad31fbb",
-   "sincronizado": "2026-11-23T22:58:21Z",
+   "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
+   "sincronizado": "2026-12-01T00:28:43Z",
    "estado": "ok",
    "error": null,
    "skills": 9,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T07:15:59Z",
+   "pushed_at": "2026-11-25T06:30:56Z",
    "archivada": null
   },
   "langgenius/dify": {
-   "commit": "a92a64aa4a412ec44910d57a076bfcfb564d03fc",
-   "sincronizado": "2026-11-23T22:58:22Z",
+   "commit": "e2c17355cbd891c2d9023f06baece7172b1facd4",
+   "sincronizado": "2026-12-01T00:28:46Z",
    "estado": "ok",
    "error": null,
    "skills": 6,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-23T16:59:55Z",
+   "pushed_at": "2026-11-30T14:55:40Z",
    "archivada": null
   },
   "Significant-Gravitas/AutoGPT": {
-   "commit": "dd0b5f73266ea5f3dfab37ebccd93049af58e106",
-   "sincronizado": "2026-11-23T22:58:24Z",
+   "commit": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
+   "sincronizado": "2026-12-01T00:28:47Z",
    "estado": "ok",
    "error": null,
    "skills": 13,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-20T16:01:04Z",
+   "pushed_at": "2026-11-26T07:30:56Z",
    "archivada": null
   },
   "NousResearch/hermes-agent": {
-   "commit": "b98c388a880b1b6fd303c9c2821a3946651a0b4c",
-   "sincronizado": "2026-11-23T22:58:26Z",
+   "commit": "231f45b0325be2a7aed91a69711ba6873cef64cd",
+   "sincronizado": "2026-12-01T00:28:50Z",
    "estado": "ok",
    "error": null,
-   "skills": 186,
+   "skills": 185,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T21:33:06Z",
+   "pushed_at": "2026-11-30T23:41:25Z",
    "archivada": null
   },
   "Alishahryar1/free-claude-code": {
-   "commit": "8ff81d5c254197b7a071f083861787f1fe374478",
-   "sincronizado": "2026-11-23T22:58:27Z",
+   "commit": "63490e560fa1439b8297bfab8a8d22256c92708c",
+   "sincronizado": "2026-12-01T00:28:51Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": false,
-   "pushed_at": "2026-11-22T07:04:48Z",
+   "pushed_at": "2026-11-30T11:54:48Z",
    "archivada": null
   },
   "asgeirtj/system_prompts_leaks": {
-   "commit": "8c615a1387fec799b96f28d30617aab98d196afd",
-   "sincronizado": "2026-11-23T22:58:29Z",
+   "commit": "6a053c2e4706d9df92b08a090fd8150ba87c56ae",
+   "sincronizado": "2026-12-01T00:28:52Z",
    "estado": "ok",
    "error": null,
-   "skills": 275,
+   "skills": 278,
    "modo": "api",
    "licencia": "CC0-1.0",
    "con_skills": true,
-   "pushed_at": "2026-11-23T12:28:11Z",
+   "pushed_at": "2026-11-29T01:44:49Z",
    "archivada": null
   },
   "diegosouzapw/OmniRoute": {
-   "commit": "5c94174ae6eee6fa46e0a18ca6a360328ffe56d2",
-   "sincronizado": "2026-11-23T22:58:32Z",
+   "commit": "cc595e50e1186e5024cd33fe43d7a7ef8b4375dd",
+   "sincronizado": "2026-12-01T00:28:55Z",
    "estado": "ok",
    "error": null,
    "skills": 53,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T22:42:20Z",
+   "pushed_at": "2026-11-30T17:45:40Z",
    "archivada": null
   },
   "affaan-m/ECC": {
    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
-   "sincronizado": "2026-11-23T22:58:34Z",
+   "sincronizado": "2026-12-01T00:28:57Z",
    "estado": "ok",
    "error": null,
    "skills": 1089,
@@ -1080,20 +1080,20 @@
    "archivada": null
   },
   "morluto/rea": {
-   "commit": "75c733acb487791345ce93f43aa077e109136813",
-   "sincronizado": "2026-11-23T22:58:35Z",
+   "commit": "87dcb534ba4f684c98a93333a4388e849a66025e",
+   "sincronizado": "2026-12-01T00:28:59Z",
    "estado": "ok",
    "error": null,
    "skills": 6,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-23T22:58:02Z",
+   "pushed_at": "2026-11-30T23:25:55Z",
    "archivada": null
   },
   "arduino/Arduino": {
    "commit": "a0df6e0e83b652c72bc78b0a1376c54d6ebc3bee",
-   "sincronizado": "2026-11-23T22:58:36Z",
+   "sincronizado": "2026-12-01T00:29:01Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1105,7 +1105,7 @@
   },
   "ybayle/awesome-deep-learning-music": {
    "commit": "2059f5f72c05f0cc9c522503772011c17c62acaf",
-   "sincronizado": "2026-11-23T22:58:36Z",
+   "sincronizado": "2026-12-01T00:29:02Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1117,7 +1117,7 @@
   },
   "sindresorhus/KeyboardShortcuts": {
    "commit": "772133d9dbe800fdac0473226822994c5c162c58",
-   "sincronizado": "2026-11-23T22:58:37Z",
+   "sincronizado": "2026-12-01T00:29:03Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1129,7 +1129,7 @@
   },
   "storytold/RuntimeAudioImporter": {
    "commit": "2ecfcee44daccc6dcffd7533f7455fa2f5498c33",
-   "sincronizado": "2026-11-23T22:58:38Z",
+   "sincronizado": "2026-12-01T00:29:03Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1141,7 +1141,7 @@
   },
   "storytold/LiveScan3D": {
    "commit": "a65c5ab9b80efda7176e817930668086545c2072",
-   "sincronizado": "2026-11-23T22:58:38Z",
+   "sincronizado": "2026-12-01T00:29:04Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1153,7 +1153,7 @@
   },
   "ccfc140830-cyber/get-shit-done": {
    "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815",
-   "sincronizado": "2026-11-23T22:58:39Z",
+   "sincronizado": "2026-12-01T00:29:06Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1165,7 +1165,7 @@
   },
   "ccfc140830-cyber/Revit.Build.Tasks": {
    "commit": "2b5ccbda55db321c79c9cf0a0674c7186a77af53",
-   "sincronizado": "2026-11-23T22:58:40Z",
+   "sincronizado": "2026-12-01T00:29:07Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1571,14 +1571,14 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/ffe-spec-book",
    "name": "ffe-spec-book",
-   "en": "Assemble an ordered FF&E specification book from selected product cut sheets, with every product accounted for and verified package receipts. Use for grouped sheets or a combined FF&E book; use spec-writer for Project Manual sections.\" allowed-tools: - Read - Write - Bash - Glob - Grep",
-   "es": "Arma un libro de especificaciones de mobiliario (FF&E) ordenado a partir de fichas de producto.",
+   "en": "Assemble an ordered FF&E specification book from selected product cut sheets, with every product accounted for and verified package receipts. Use for grouped sheets or a combined FF&E book; use spec-writer for Project Manual sections.",
+   "es": "",
    "cat": "FF&E y producto (interiores)",
    "alc": "fuera",
    "dup": false,
-   "sig": "d27bf98922aa82f4131a11a98e785bff5bfbf383",
+   "sig": "3c628269c6cc751b748dee59945802c6182e1548",
    "archivos": 3,
-   "bytes": 16852,
+   "bytes": 17152,
    "files": [
     [
      "README.md",
@@ -1587,8 +1587,8 @@
     ],
     [
      "SKILL.md",
-     "6a80d26868b2e3868986afc6e5d55d9a1688909a",
-     14769
+     "cd454319a2ad4e186356731011910d38abd432fc",
+     15069
     ],
     [
      "host-contract.json",
@@ -1597,8 +1597,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:08Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/invoice",
@@ -1884,9 +1885,10 @@
      6054
     ]
    ],
-   "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "origen": "retirada",
+   "cambio": "retirada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:09Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/norma-support",
@@ -1943,10 +1945,10 @@
      10241
     ]
    ],
-   "origen": "activa",
-   "cambio": "modificada",
+   "origen": "retirada",
+   "cambio": "retirada",
    "irregulares": 0,
-   "cambio_ts": "2026-11-16T21:18:23Z"
+   "cambio_ts": "2026-12-01T00:27:09Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/nyc-acris",
@@ -2235,14 +2237,14 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/product-audit",
    "name": "product-audit",
-   "en": "Audit a product, selection or FF&E schedule against sourced evidence and flag discrepancies, unknowns and stale specifications. Use to check product data; not to repair records, certify compliance or generate cut sheets.\" allowed-tools: - Read - Write - Glob - Grep - Bash - WebFetch - WebSearch",
-   "es": "Audita un producto o cuadro de mobiliario contra evidencia y señala discrepancias y datos desactualizados.",
+   "en": "Audit a product, selection or FF&E schedule against sourced evidence and flag discrepancies, unknowns and stale specifications. Use to check product data; not to repair records, certify compliance or generate cut sheets.",
+   "es": "",
    "cat": "FF&E y producto (interiores)",
    "alc": "fuera",
    "dup": false,
-   "sig": "cee93dfd560c237e03c673913f2fe7b4aca1281e",
+   "sig": "d2ddf4fb49e7e96e58dfb274a6768009e4bb6105",
    "archivos": 3,
-   "bytes": 9836,
+   "bytes": 9830,
    "files": [
     [
      "README.md",
@@ -2251,8 +2253,8 @@
     ],
     [
      "SKILL.md",
-     "9a42952042c74148d8a775dd58314bfeaef3d94c",
-     7467
+     "0b6ca988322b069604218ca3b16bc13cf996d675",
+     7461
     ],
     [
      "host-contract.json",
@@ -2261,8 +2263,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:08Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/product-cut-sheet",
@@ -2478,14 +2481,14 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/product-match",
    "name": "product-match",
-   "en": "Find visually or functionally similar products from an image, name, or description. Use when the user asks to \\\"find something like this\\\", match a product from a photo, or source alternates to a given item.\" allowed-tools: - Read - Write - Edit - Bash - Glob - Grep - WebFetch - WebSearch - AskUserQ",
-   "es": "Encuentra productos visual o funcionalmente similares a partir de una imagen, nombre o descripción.",
+   "en": "Find visually or functionally similar products from an image, name, or description. Use when the user asks to \"find something like this\", match a product from a photo, or source alternates to a given item.",
+   "es": "",
    "cat": "FF&E y producto (interiores)",
    "alc": "fuera",
    "dup": false,
-   "sig": "f58968cac96082d1ce400c93066b560b132964c8",
+   "sig": "d2a628061c2da1a24a4ea68ed5e8a99ab2e59833",
    "archivos": 3,
-   "bytes": 11932,
+   "bytes": 12308,
    "files": [
     [
      "README.md",
@@ -2494,8 +2497,8 @@
     ],
     [
      "SKILL.md",
-     "37af58deb0582065a7a730f4b656403092d320c8",
-     9384
+     "b1492fa7832e0d0078802de5ca0761a7e68bfee1",
+     9760
     ],
     [
      "host-contract.json",
@@ -2504,8 +2507,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:08Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/product-pair",
@@ -2546,14 +2550,14 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/product-research",
    "name": "product-research",
-   "en": "Find and compare current FF&E candidates from a design brief, with sourced purchasing facts and optional CSV-library save. Use to research or source products; not to match from an image or pair coordinating items.\" allowed-tools: - Read - Write - Edit - Bash - Glob - Grep - WebFetch - WebSearch - As",
-   "es": "Busca y compara candidatos de mobiliario según un brief de diseño, con datos de compra con fuente.",
+   "en": "Find and compare current FF&E candidates from a design brief, with sourced purchasing facts and optional CSV-library save. Use to research or source products; not to match from an image or pair coordinating items.",
+   "es": "",
    "cat": "FF&E y producto (interiores)",
    "alc": "fuera",
    "dup": false,
-   "sig": "320776756ca89cb6e012083c378d14532949ba7c",
+   "sig": "cc6bb216c7797ac446157e78bfde1aed08c48329",
    "archivos": 3,
-   "bytes": 18616,
+   "bytes": 18937,
    "files": [
     [
      "README.md",
@@ -2562,8 +2566,8 @@
     ],
     [
      "SKILL.md",
-     "09388590ce9f79bfab50645a2a5104c22fc15349",
-     14894
+     "d17c24e7d28e7505f905328a462ab884e5e1b450",
+     15215
     ],
     [
      "host-contract.json",
@@ -2572,8 +2576,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:08Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/product-spec-bulk-fetch",
@@ -3187,14 +3192,14 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/studio",
    "name": "studio",
-   "en": "Open, inspect or configure an Arch Studio workspace and register projects. Use for studio administration; direct domain skills and tools-only use remain available.\" allowed-tools: - Read - Write - Edit - Glob - Grep - Bash - AskUserQuestion",
-   "es": "Abre, inspecciona o configura un espacio de trabajo de Arch Studio y registra proyectos.",
+   "en": "Open, inspect or configure an Arch Studio workspace and register projects. Use for studio administration; direct domain skills and tools-only use remain available.",
+   "es": "",
    "cat": "Gestión de proyecto",
    "alc": "soporte",
    "dup": false,
-   "sig": "86c848169238f016db163d21183dc958ab3405ba",
-   "archivos": 4,
-   "bytes": 12084,
+   "sig": "6df3f6c2ff6a84da5a9fb18994f229b13e3004d2",
+   "archivos": 5,
+   "bytes": 18004,
    "files": [
     [
      "README.md",
@@ -3203,13 +3208,18 @@
     ],
     [
      "SKILL.md",
-     "399d77eb144a3880e8362102eea71e3717bdff6d",
-     8891
+     "0b2a352bdcbd484b114fb0d933184ad0d2a96cb2",
+     8792
     ],
     [
      "host-contract.json",
      "2c0b8251da5808b5fc8c791b29d05c417fe142ff",
      1764
+    ],
+    [
+     "references/assistant-preference.md",
+     "5ac86851217af4f6895766f612f980d100b67855",
+     6019
     ],
     [
      "scripts/update_preference.py",
@@ -3218,8 +3228,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:09Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/studio-feedback",
@@ -3343,34 +3354,35 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/tool-catalog",
    "name": "tool-catalog",
-   "en": "Show Arch Studio help, available skills, agents and host-specific commands. Use for help, how do I use Arch Studio, what is Norma, or a capability directory.\" allowed-tools: - Read",
-   "es": "Muestra la ayuda de Arch Studio, sus skills, agentes y comandos.",
+   "en": "Show Arch Studio help, available skills and host-specific commands. Use for help, how do I use Arch Studio, or a capability directory.",
+   "es": "",
    "cat": "Utilidades y herramienta Arch Studio",
    "alc": "fuera",
    "dup": false,
-   "sig": "f6a7237bbb7fb9eeb28fa183a2b9cec324428cf3",
+   "sig": "823cbfeb21658cec920f19b66260cc9f85c819da",
    "archivos": 3,
-   "bytes": 4372,
+   "bytes": 4055,
    "files": [
     [
      "README.md",
-     "c5ea14e40ebe5428e6c154dc83f4aa4a506d9bfd",
-     289
+     "09286ca5c6d59d03ab64928d2cb3d9a331d35eeb",
+     268
     ],
     [
      "SKILL.md",
-     "892b956c2f4e15fe67561ef0035ca04c1ad6d710",
-     3226
+     "fdd60afccc2e6c3d5b6b7df3ffc817011cc33db6",
+     2953
     ],
     [
      "host-contract.json",
-     "cec9f4fbf366a8c0ee17fa28507b2a65c9d9947c",
-     857
+     "005348aa0d838e705e7c8a6f987dfe883207645f",
+     834
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:08Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/workplace-programmer",
@@ -3411,14 +3423,14 @@
    "repo": "AlpacaLabsLLC/skills-for-architects",
    "dir": "skills/workplan",
    "name": "workplan",
-   "en": "Prepare a proportionate work plan with outcomes, steps, dependencies and acceptance evidence. Use to plan substantial work or coordinate an approved team; a plan-only request does not authorize implementation.\" allowed-tools: - Read - Write - Edit - Glob - Grep - Bash - AskUserQuestion",
-   "es": "Prepara un plan de trabajo proporcionado con resultados, pasos, dependencias y evidencia de aceptación.",
+   "en": "Prepare a proportionate work plan with outcomes, steps, dependencies and acceptance evidence. Use to plan substantial work or coordinate an approved team; a plan-only request does not authorize implementation.",
+   "es": "",
    "cat": "Gestión de proyecto",
    "alc": "soporte",
    "dup": false,
-   "sig": "7e9835dd4a773201ec1a57f9a3c8d1598e00cc0e",
+   "sig": "9ba5783f74b9d9bb4afa36cd6085229a3a79bda4",
    "archivos": 4,
-   "bytes": 9344,
+   "bytes": 9350,
    "files": [
     [
      "README.md",
@@ -3427,8 +3439,8 @@
     ],
     [
      "SKILL.md",
-     "84315edad3baa41ef2fee3d2c62b29ab3a99f2d1",
-     4942
+     "08e3bea53765ce9db6784656dceff94dbc2a5b08",
+     4948
     ],
     [
      "host-contract.json",
@@ -3442,8 +3454,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:08Z"
   },
   {
    "id": "AlpacaLabsLLC/skills-for-architects|skills/zoning-analysis-nyc",
@@ -13629,14 +13642,14 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": ".claude/skills/brand",
    "name": "brand",
-   "en": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides. argument-hint: \"[update|review|create] [args]",
-   "es": "Voz de marca, identidad visual, marcos de mensajes, gestión de activos y coherencia de marca.",
+   "en": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+   "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "0ccec9d99b5ee44acb4b63f620ff7830b5d61a72",
+   "sig": "cb191bd8f020a7ea16485ebe600728191f4bde7a",
    "archivos": 18,
-   "bytes": 108277,
+   "bytes": 108883,
    "files": [
     [
      "SKILL.md",
@@ -13660,8 +13673,8 @@
     ],
     [
      "references/color-palette-management.md",
-     "042e29c5a4b926692cd2bfa33fe993e1135165ee",
-     4254
+     "d67592717f34f9350dd67fabd85247c0b93a22ba",
+     4404
     ],
     [
      "references/consistency-checklist.md",
@@ -13680,8 +13693,8 @@
     ],
     [
      "references/typography-specifications.md",
-     "0e7b620bd97d55ddaed52c6963f25568ee0bb670",
-     5042
+     "0cf76c6a09eb18eeb8e355d05f984cdf81f4a092",
+     5060
     ],
     [
      "references/update.md",
@@ -13725,13 +13738,14 @@
     ],
     [
      "templates/brand-guidelines-starter.md",
-     "eb98dd0a525e3e82e897ec8ce4605d3c526ec30e",
-     6638
+     "7385c6707ee0a4324361a800c1f59b497f029a25",
+     7076
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|.claude/skills/design",
@@ -13743,9 +13757,9 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "3e8b2f532dc1043a6a7cab9dc9e1d8398e29ef50",
-   "archivos": 40,
-   "bytes": 303319,
+   "sig": "6d4ab92538c7ccefc878321ee82817af8b03c9dc",
+   "archivos": 41,
+   "bytes": 306994,
    "files": [
     [
      "SKILL.md",
@@ -13889,8 +13903,8 @@
     ],
     [
      "scripts/cip/generate.py",
-     "5e695e68e435d175efc30e1d7376a9b1aa8e976e",
-     21096
+     "e55fdf95bc445bf96b1692f4eddb52c7718064e1",
+     21132
     ],
     [
      "scripts/cip/render-html.py",
@@ -13899,13 +13913,13 @@
     ],
     [
      "scripts/cip/search.py",
-     "894f4841979ef66920e5b96b8f41c89c896b8f6a",
-     4524
+     "3af54c14d82de109b43d001944bf81d69bb683ae",
+     4988
     ],
     [
      "scripts/icon/generate.py",
-     "375f7896e531be6ad0c5719052f4a5ba50eaf166",
-     18999
+     "292422769e4d83f02be3f4747268c74b2e1b59da",
+     19035
     ],
     [
      "scripts/logo/core.py",
@@ -13914,8 +13928,8 @@
     ],
     [
      "scripts/logo/generate.py",
-     "19ffc55503846c41a79f1a2adfcd7d49753738a9",
-     33078
+     "297bc7e4aad24856fcf692aea8495218fc60efa6",
+     33114
     ],
     [
      "scripts/logo/search.py",
@@ -13939,8 +13953,13 @@
     ],
     [
      "scripts/tests/test_cip_stdout_encoding.py",
-     "3115d43622e3cbe6d5283f6ee563fc6bdfb81c23",
-     2273
+     "f4dbd75f1a24970a5549a2fdc747b35358627606",
+     2679
+    ],
+    [
+     "scripts/tests/test_env_file_encoding.py",
+     "78472f1ef2d307d3fed1497a224f12bf3af8290d",
+     2697
     ],
     [
      "scripts/tests/test_icon_generate.py",
@@ -13951,21 +13970,21 @@
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-11-23T22:57:11Z"
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|.claude/skills/design-system",
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": ".claude/skills/design-system",
    "name": "design-system",
-   "en": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations. argument-hint: \"[compon",
-   "es": "Arquitectura de tokens, especificación de componentes y generación de diapositivas (tokens primitivos, semánticos y de componente).",
+   "en": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+   "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "a7318503be214e0f90937b21d56316bee266ecf8",
+   "sig": "5654657d184f76a77fb1f0fcf155e717180c967b",
    "archivos": 28,
-   "bytes": 185332,
+   "bytes": 185350,
    "files": [
     [
      "SKILL.md",
@@ -14034,8 +14053,8 @@
     ],
     [
      "references/states-and-variants.md",
-     "64b808a6aaf202c66527e3787d476bb84dc91f28",
-     4771
+     "10bfcd0557578da2697a5f5c21c84ffac2119c61",
+     4789
     ],
     [
      "references/tailwind-integration.md",
@@ -14109,8 +14128,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|.claude/skills/slides",
@@ -14166,14 +14186,14 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": ".claude/skills/ui-styling",
    "name": "ui-styling",
-   "en": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialo",
-   "es": "Crea interfaces accesibles con shadcn/ui (Radix UI + Tailwind) y estilos utilitarios de Tailwind CSS.",
+   "en": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+   "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "be3e321e02a9f59cd75e8a3c745a22fc41ec4bde",
+   "sig": "fe5e5bbed21aed75132e6bab10d0035387a525d1",
    "archivos": 98,
-   "bytes": 5761770,
+   "bytes": 5764189,
    "files": [
     [
      "LICENSE.txt",
@@ -14637,13 +14657,13 @@
     ],
     [
      "scripts/shadcn_add.py",
-     "983d5009ea9af4307c390e5a87d6b91146cfc69d",
-     8969
+     "4b7c82f53310ff97b2d4b3d64a6fae2b6bdf5779",
+     9588
     ],
     [
      "scripts/tailwind_config_gen.py",
-     "da94fc6bbed9ce72453131c07d406d646eef0f1b",
-     15730
+     "359e72767dcacdaf1f56be659350ca40a5775e23",
+     15784
     ],
     [
      "scripts/tests/coverage-ui.json",
@@ -14657,37 +14677,38 @@
     ],
     [
      "scripts/tests/test_shadcn_add.py",
-     "806b6a4f7244b822811c8d8ef58c59597ac6b191",
-     9919
+     "dbbbce64babbfef83d5f8d467f30d5f28faf8fb4",
+     10788
     ],
     [
      "scripts/tests/test_tailwind_config_gen.py",
-     "4eb06debf4a279b49a79e3c32668b38e00ca8feb",
-     19154
+     "4444ccb38cbb0ea32cdf56caf5357462132374dc",
+     20031
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|.claude/skills/ui-ux-pro-max",
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": ".claude/skills/ui-ux-pro-max",
    "name": "ui-ux-pro-max",
-   "en": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 17 GSAP presets, 25 chart types, and 22 stacks.",
+   "en": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
    "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "7f8509352ba8dacf869a2037f7b7f61a297f058d",
-   "archivos": 81,
-   "bytes": 3718095,
+   "sig": "cf2d734620638f8dad6f4dae0812ecffba4c3538",
+   "archivos": 83,
+   "bytes": 3787154,
    "files": [
     [
      "SKILL.md",
-     "e6cfdd50ec8cbf6855d27ee5446424378ea6a416",
-     18640
+     "64366d50b96911a3d9f29d898371fa4b29d28c3e",
+     17960
     ],
     [
      "data/app-interface.csv",
@@ -14696,7 +14717,7 @@
     ],
     [
      "data/catalog-summary.json",
-     "0c6467b51ecfd25f3315dbe2b3b8c5f207c99afa",
+     "3ce6510fdc6575335951233bd9387ca2d7c17f3d",
      2392
     ],
     [
@@ -14711,7 +14732,7 @@
     ],
     [
      "data/data-provenance.json",
-     "aa254aeef772dcdd8ade90b5ecd3805c30f85c7a",
+     "906ac0224f1e3f2c40e2570df68c072921dd9626",
      47776
     ],
     [
@@ -14736,8 +14757,8 @@
     ],
     [
      "data/motion.csv",
-     "8e0ca9ceb0e4cd4832aee60ac74713e1e1830de8",
-     14679
+     "509176bc24a965e7b04de67dbf9894fbb72e0a7e",
+     22306
     ],
     [
      "data/phosphor-icons-upstream.json",
@@ -14808,6 +14829,11 @@
      "data/stacks/nuxtjs.csv",
      "ceab9cf3358d2788af0bd7dc14cb3fab769740d0",
      23014
+    ],
+    [
+     "data/stacks/pyside6-qss.csv",
+     "8aec73cff5887e4dde02b7d1c9a49c65edb55f53",
+     32178
     ],
     [
      "data/stacks/react-native.csv",
@@ -14896,13 +14922,13 @@
     ],
     [
      "scripts/core.py",
-     "5b5ecab3483f357018e10c980497ed9a1ee8466e",
-     45708
+     "1b3f1b019a24431ff1222f4d82ef362d6415078d",
+     46654
     ],
     [
      "scripts/design_system.py",
-     "9c7d76e865e7074cb4abecc367310c409a0e5a45",
-     81780
+     "f9ab78836ec65a0aa11d26777f17d26ff8bdf759",
+     81918
     ],
     [
      "scripts/preview.py",
@@ -14976,13 +15002,18 @@
     ],
     [
      "scripts/tests/fixtures/relevance-cases.json",
-     "a1fbb87835bda252ba8ae7f15e7090cee580cb42",
-     36734
+     "f99dceadb20c550df29dad4a77ec19dc2dba4654",
+     57756
     ],
     [
      "scripts/tests/fixtures/relevance-thresholds.json",
-     "5c7f6f96591812753b01249c383e258f5eae0105",
-     5079
+     "035472b1fbe4ba8dcd28b28224b88fc2eede5ded",
+     6103
+    ],
+    [
+     "scripts/tests/test_ambient_motion.py",
+     "0f0a61d684ff83c6dda2a31804245d0da8d828e4",
+     5234
     ],
     [
      "scripts/tests/test_catalog_refresh.py",
@@ -14996,8 +15027,8 @@
     ],
     [
      "scripts/tests/test_core.py",
-     "b30c0ae54c25f38ec91b37a56cda04426b2510a9",
-     16680
+     "8e934bc3f167b39cb144298c5b0125c51e76f266",
+     17695
     ],
     [
      "scripts/tests/test_core_data_quality.py",
@@ -15011,8 +15042,8 @@
     ],
     [
      "scripts/tests/test_design_system_mode.py",
-     "44c80c1caa159058a7a5858284ea269bcb561449",
-     9815
+     "883666dccc42930a5a400bd0f37856b17da47817",
+     10314
     ],
     [
      "scripts/tests/test_design_system_preview.py",
@@ -15086,14 +15117,14 @@
     ],
     [
      "scripts/validate_data.py",
-     "e3ff944d77ac8f995c3efa90e968439dea710742",
-     52627
+     "52fb33287cc1d47ada6be124afd29281a3d465c0",
+     52683
     ]
    ],
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-11-23T22:57:11Z"
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|cli/assets/skills/banner-design",
@@ -15129,14 +15160,14 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": "cli/assets/skills/brand",
    "name": "brand",
-   "en": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides. argument-hint: \"[update|review|create] [args]",
-   "es": "Voz de marca, identidad visual, marcos de mensajes, gestión de activos y coherencia de marca.",
+   "en": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+   "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": true,
-   "sig": "0ccec9d99b5ee44acb4b63f620ff7830b5d61a72",
+   "sig": "cb191bd8f020a7ea16485ebe600728191f4bde7a",
    "archivos": 18,
-   "bytes": 108277,
+   "bytes": 108883,
    "files": [
     [
      "SKILL.md",
@@ -15160,8 +15191,8 @@
     ],
     [
      "references/color-palette-management.md",
-     "042e29c5a4b926692cd2bfa33fe993e1135165ee",
-     4254
+     "d67592717f34f9350dd67fabd85247c0b93a22ba",
+     4404
     ],
     [
      "references/consistency-checklist.md",
@@ -15180,8 +15211,8 @@
     ],
     [
      "references/typography-specifications.md",
-     "0e7b620bd97d55ddaed52c6963f25568ee0bb670",
-     5042
+     "0cf76c6a09eb18eeb8e355d05f984cdf81f4a092",
+     5060
     ],
     [
      "references/update.md",
@@ -15225,13 +15256,14 @@
     ],
     [
      "templates/brand-guidelines-starter.md",
-     "eb98dd0a525e3e82e897ec8ce4605d3c526ec30e",
-     6638
+     "7385c6707ee0a4324361a800c1f59b497f029a25",
+     7076
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|cli/assets/skills/design",
@@ -15243,9 +15275,9 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": true,
-   "sig": "3e8b2f532dc1043a6a7cab9dc9e1d8398e29ef50",
-   "archivos": 40,
-   "bytes": 303319,
+   "sig": "6d4ab92538c7ccefc878321ee82817af8b03c9dc",
+   "archivos": 41,
+   "bytes": 306994,
    "files": [
     [
      "SKILL.md",
@@ -15389,8 +15421,8 @@
     ],
     [
      "scripts/cip/generate.py",
-     "5e695e68e435d175efc30e1d7376a9b1aa8e976e",
-     21096
+     "e55fdf95bc445bf96b1692f4eddb52c7718064e1",
+     21132
     ],
     [
      "scripts/cip/render-html.py",
@@ -15399,13 +15431,13 @@
     ],
     [
      "scripts/cip/search.py",
-     "894f4841979ef66920e5b96b8f41c89c896b8f6a",
-     4524
+     "3af54c14d82de109b43d001944bf81d69bb683ae",
+     4988
     ],
     [
      "scripts/icon/generate.py",
-     "375f7896e531be6ad0c5719052f4a5ba50eaf166",
-     18999
+     "292422769e4d83f02be3f4747268c74b2e1b59da",
+     19035
     ],
     [
      "scripts/logo/core.py",
@@ -15414,8 +15446,8 @@
     ],
     [
      "scripts/logo/generate.py",
-     "19ffc55503846c41a79f1a2adfcd7d49753738a9",
-     33078
+     "297bc7e4aad24856fcf692aea8495218fc60efa6",
+     33114
     ],
     [
      "scripts/logo/search.py",
@@ -15439,8 +15471,13 @@
     ],
     [
      "scripts/tests/test_cip_stdout_encoding.py",
-     "3115d43622e3cbe6d5283f6ee563fc6bdfb81c23",
-     2273
+     "f4dbd75f1a24970a5549a2fdc747b35358627606",
+     2679
+    ],
+    [
+     "scripts/tests/test_env_file_encoding.py",
+     "78472f1ef2d307d3fed1497a224f12bf3af8290d",
+     2697
     ],
     [
      "scripts/tests/test_icon_generate.py",
@@ -15451,21 +15488,21 @@
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-11-23T22:57:11Z"
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|cli/assets/skills/design-system",
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": "cli/assets/skills/design-system",
    "name": "design-system",
-   "en": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations. argument-hint: \"[compon",
-   "es": "Arquitectura de tokens, especificación de componentes y generación de diapositivas (tokens primitivos, semánticos y de componente).",
+   "en": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+   "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": true,
-   "sig": "a7318503be214e0f90937b21d56316bee266ecf8",
+   "sig": "5654657d184f76a77fb1f0fcf155e717180c967b",
    "archivos": 28,
-   "bytes": 185332,
+   "bytes": 185350,
    "files": [
     [
      "SKILL.md",
@@ -15534,8 +15571,8 @@
     ],
     [
      "references/states-and-variants.md",
-     "64b808a6aaf202c66527e3787d476bb84dc91f28",
-     4771
+     "10bfcd0557578da2697a5f5c21c84ffac2119c61",
+     4789
     ],
     [
      "references/tailwind-integration.md",
@@ -15609,8 +15646,9 @@
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|cli/assets/skills/slides",
@@ -15666,14 +15704,14 @@
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "dir": "cli/assets/skills/ui-styling",
    "name": "ui-styling",
-   "en": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialo",
-   "es": "Crea interfaces accesibles con shadcn/ui (Radix UI + Tailwind) y estilos utilitarios de Tailwind CSS.",
+   "en": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+   "es": "",
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": true,
-   "sig": "93f47acf76ebe4d4f970b2ba2f3a647b9a314249",
+   "sig": "411c203796aa944cf1ca4fc3f3eb6e60738c985d",
    "archivos": 16,
-   "bytes": 177803,
+   "bytes": 180222,
    "files": [
     [
      "LICENSE.txt",
@@ -15727,13 +15765,13 @@
     ],
     [
      "scripts/shadcn_add.py",
-     "983d5009ea9af4307c390e5a87d6b91146cfc69d",
-     8969
+     "4b7c82f53310ff97b2d4b3d64a6fae2b6bdf5779",
+     9588
     ],
     [
      "scripts/tailwind_config_gen.py",
-     "da94fc6bbed9ce72453131c07d406d646eef0f1b",
-     15730
+     "359e72767dcacdaf1f56be659350ca40a5775e23",
+     15784
     ],
     [
      "scripts/tests/coverage-ui.json",
@@ -15747,18 +15785,19 @@
     ],
     [
      "scripts/tests/test_shadcn_add.py",
-     "806b6a4f7244b822811c8d8ef58c59597ac6b191",
-     9919
+     "dbbbce64babbfef83d5f8d467f30d5f28faf8fb4",
+     10788
     ],
     [
      "scripts/tests/test_tailwind_config_gen.py",
-     "4eb06debf4a279b49a79e3c32668b38e00ca8feb",
-     19154
+     "4444ccb38cbb0ea32cdf56caf5357462132374dc",
+     20031
     ]
    ],
    "origen": "activa",
-   "cambio": null,
-   "irregulares": 0
+   "cambio": "modificada",
+   "irregulares": 0,
+   "cambio_ts": "2026-12-01T00:27:14Z"
   },
   {
    "id": "sonomirco/aec-data-model-mcp-skill|skills/aps-assistant",
@@ -16150,19 +16189,19 @@
    "alc": "en",
    "dup": false,
    "cambio": "modificada",
-   "sig": "705675d5aca76ea49158f9a695597cf11f31eeba",
+   "sig": "fa763a784d3667d2deeb5d313b95d519e444226d",
    "files": [
     [
      "SKILL.md",
-     "7b1ed945d762352d39eca460c5ef442bec44b325",
-     4993
+     "d23c2144dea9bca57406146c12c41de73f67ab8c",
+     7278
     ]
    ],
    "archivos": 1,
-   "bytes": 4993,
+   "bytes": 7278,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:57:36Z"
+   "cambio_ts": "2026-12-01T00:27:47Z"
   },
   {
    "id": "Sam-AEC/aec-model-bridge|plugin/skills/revit-review",
@@ -16173,8 +16212,8 @@
    "es": "",
    "cat": "Análisis y validación BIM",
    "alc": "en",
-   "dup": false,
-   "cambio": "modificada",
+   "dup": true,
+   "cambio": "retirada",
    "sig": "9fe0c90d4f590e68cdd7ea4cd7028208e9f5346d",
    "files": [
     [
@@ -16186,8 +16225,8 @@
    "archivos": 1,
    "bytes": 3589,
    "irregulares": 0,
-   "origen": "activa",
-   "cambio_ts": "2026-11-23T22:57:36Z"
+   "origen": "retirada",
+   "cambio_ts": "2026-12-01T00:27:47Z"
   },
   {
    "id": "DynamoDS/Dynamo|.claude/skills/dynamo-dotnet-janitor",
@@ -40439,20 +40478,20 @@
    "cat": "Análisis y validación BIM",
    "alc": "soporte",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "e9eb2c1cff5584daade3744dcf211fedd9c75686",
+   "cambio": "modificada",
+   "sig": "7c3702172423158b23b4e585a3c14d629379797a",
    "files": [
     [
      "SKILL.md",
-     "84a4cf3960f9d719314638845122ca66a45943b4",
-     4819
+     "d595ada45e9cdc8d52e1e163b2e273fa5f0b8dd7",
+     4964
     ]
    ],
    "archivos": 1,
-   "bytes": 4819,
+   "bytes": 4964,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:26Z"
+   "cambio_ts": "2026-12-01T00:28:37Z"
   },
   {
    "id": "github/github-mcp-server|pkg/skills/catalog/skills/repository-discovery",
@@ -41120,7 +41159,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "91807bdc92f399f48833cd930ac645857a4ce269",
+   "sig": "32e45f25e0bc2d6796550e30faeef1117de0ff71",
    "files": [
     [
      "SKILL.md",
@@ -41369,8 +41408,8 @@
     ],
     [
      "merge-batch-graphs.py",
-     "b0cf51a3b493f76ad8ba851c552115b941ff4743",
-     58966
+     "2a65c96eeba77722f5bf34f38203a4f308d6d0e2",
+     60604
     ],
     [
      "merge-subdomain-graphs.py",
@@ -41409,10 +41448,10 @@
     ]
    ],
    "archivos": 57,
-   "bytes": 514209,
+   "bytes": 515847,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:21Z"
+   "cambio_ts": "2026-12-01T00:28:43Z"
   },
   {
    "id": "langgenius/dify|.agents/skills/backend-code-review",
@@ -41579,8 +41618,8 @@
    "cat": "Datos, ETL y estándares",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "ec525a9bf15bd19c4d3cf0f4ef2e91d861e0cb74",
+   "cambio": "modificada",
+   "sig": "c13dfb38005e4445c20282f7832baef7771c2b66",
    "files": [
     [
      "SKILL.md",
@@ -41594,8 +41633,8 @@
     ],
     [
      "references/interactions.md",
-     "784c0da7ae08633192826b279874f56f51662ac5",
-     2937
+     "0ecb56946395f2dd6a6c2d877166e7f4f1f0661a",
+     3207
     ],
     [
      "references/ownership.md",
@@ -41614,10 +41653,10 @@
     ]
    ],
    "archivos": 6,
-   "bytes": 24024,
+   "bytes": 24294,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:36Z"
+   "cambio_ts": "2026-12-01T00:28:46Z"
   },
   {
    "id": "langgenius/dify|.agents/skills/e2e-cucumber-playwright",
@@ -42354,20 +42393,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "44914de3a1759fb3f7f96da0ecd586e5b5554452",
+   "cambio": "modificada",
+   "sig": "b6fc16c31a4b55dcde2f605e8a593e6f321ea942",
    "files": [
     [
      "SKILL.md",
-     "a8232e1aa9b4c1d7ab24ede2273fed2545613b89",
-     11229
+     "fffb7b11b18125959c1777cf16265c6b31deb373",
+     11920
     ]
    ],
    "archivos": 1,
-   "bytes": 11229,
+   "bytes": 11920,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:40Z"
+   "cambio_ts": "2026-12-01T00:28:49Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter",
@@ -44024,8 +44063,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "908eca64b58bb425e7e07d472e6557a968fc226e",
+   "cambio": "modificada",
+   "sig": "4f1f72b9f0373bd3c3d28c6b49caecf9a2d21de8",
    "files": [
     [
      "SKILL.md",
@@ -44054,8 +44093,8 @@
     ],
     [
      "scripts/_common.py",
-     "d910aef2086d6c9a834331d5f73e3aace0e307a3",
-     33792
+     "d4ecc16bc75444eb65884bd7fc215064e1d74e92",
+     37750
     ],
     [
      "scripts/auto_fix_deps.py",
@@ -44194,10 +44233,10 @@
     ]
    ],
    "archivos": 33,
-   "bytes": 286886,
+   "bytes": 290844,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:40Z"
+   "cambio_ts": "2026-12-01T00:28:50Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/creative/dream-loop",
@@ -45785,16 +45824,16 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "0063c43ac48fc0f9680dbcf7f5da62ee3c9e6711",
+   "sig": "520bcfc865e0aefcc0b12fb331a2a39b6019e566",
    "files": [
     [
      "SKILL.md",
-     "b650e6421d83a5f28f516d7db41adc000a49c98d",
-     24007
+     "dabf23bc3e313ba774bfc91e0ce59bffc9407581",
+     24009
     ],
     [
      "references/stripe-mcp-oauth-revocation.md",
-     "56b55183134ef0c19329c771f2a008887495efc8",
+     "999a13de24bd33200464148cbca991c23677ce5b",
      3301
     ],
     [
@@ -45804,10 +45843,10 @@
     ]
    ],
    "archivos": 3,
-   "bytes": 35093,
+   "bytes": 35095,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:26Z"
+   "cambio_ts": "2026-12-01T00:28:50Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/mlops/accelerate",
@@ -47619,20 +47658,25 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "9339525e347be614843b45d1580f8781e5b1ff46",
+   "cambio": "modificada",
+   "sig": "bc294d4b070f01bf61e686d5fbd7c7e43fe69e7b",
    "files": [
     [
      "SKILL.md",
-     "a7a03d422b1308de6ffe596501ee4d03bdee42a7",
-     20121
+     "e637ab7bc224418a16d70a0ae6919499adc2cb29",
+     20785
+    ],
+    [
+     "references/typed-graph.md",
+     "702a2d4ac410a3ed3f9a5dbd299b4ee6b82799a7",
+     9054
     ]
    ],
-   "archivos": 1,
-   "bytes": 20121,
+   "archivos": 2,
+   "bytes": 29839,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:43Z"
+   "cambio_ts": "2026-12-01T00:28:50Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/research/research-paper-writing",
@@ -49164,7 +49208,7 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
+   "cambio": "retirada",
    "sig": "98fea996ed2e6cb10ff8bc7429d4d852254ef96d",
    "files": [
     [
@@ -49261,8 +49305,8 @@
    "archivos": 18,
    "bytes": 107121,
    "irregulares": 0,
-   "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:44Z"
+   "origen": "retirada",
+   "cambio_ts": "2026-12-01T00:28:50Z"
   },
   {
    "id": "NousResearch/hermes-agent|skills/apple/apple-notes",
@@ -49830,7 +49874,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "a16da5484781faf39bcfcf0467457e8b7dd8dbc8",
+   "sig": "35d94762d1318b05d29b125c1f85689e0e3b5e95",
    "files": [
     [
      "SKILL.md",
@@ -49839,8 +49883,8 @@
     ],
     [
      "references/background-systems.md",
-     "8fd32fbcacc5c34e298499e69ed58feb3bab2f18",
-     5210
+     "a75dc8b736d9224c79e9a6f8f72eb2b45012ed40",
+     5592
     ],
     [
      "references/cli-reference.md",
@@ -49849,8 +49893,8 @@
     ],
     [
      "references/configuration.md",
-     "302259fed49e6836ce123f86995f12ae2f7fafc0",
-     5114
+     "5767ca20bb631f520b5774ddd9a337ef697a55f1",
+     5145
     ],
     [
      "references/contributor-guide.md",
@@ -49859,8 +49903,8 @@
     ],
     [
      "references/delegate-task-concurrency-diagnosis.md",
-     "b89c876521de2d40af5f2e3f56f14c5cfd6d4edf",
-     4858
+     "d4f6a61de80a0b8a96119ca08cca8662e3b110c5",
+     4908
     ],
     [
      "references/desktop-plugins.md",
@@ -49889,13 +49933,13 @@
     ],
     [
      "references/projects-and-folders.md",
-     "5125fc7114266053a7b997531ab12ebe1b8d6989",
-     9079
+     "c62d207785cab63a9ccf8ded1bad743772d8e1ac",
+     9387
     ],
     [
      "references/providers-and-models.md",
-     "0e75c231ab061ecf95ff9650fdbd089574ab0c75",
-     3410
+     "9c9808f358613741173e6983302647b2a2619025",
+     3510
     ],
     [
      "references/security-privacy.md",
@@ -49904,8 +49948,8 @@
     ],
     [
      "references/slash-commands.md",
-     "d05476e3c52f3eca043891302a37ab9e922bedfa",
-     5394
+     "70817b2e7b7c15023d44c5b85a9f5244a93cda11",
+     5341
     ],
     [
      "references/themes.md",
@@ -49949,10 +49993,10 @@
     ]
    ],
    "archivos": 23,
-   "bytes": 141905,
+   "bytes": 142723,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:26Z"
+   "cambio_ts": "2026-12-01T00:28:50Z"
   },
   {
    "id": "NousResearch/hermes-agent|skills/creative/humanizer",
@@ -50099,8 +50143,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "6ceabe183c587297f9eb29a0715849008b04204e",
+   "cambio": "modificada",
+   "sig": "828463a68042015089f1352ab2881703d7cf95ae",
    "files": [
     [
      "README.md",
@@ -50164,8 +50208,8 @@
     ],
     [
      "scripts/export-frames.js",
-     "f52d06bb18d23deaa3ce93c193d1c2877c9e1cbb",
-     9371
+     "b02c0a24b79c11ff0af2602da1140094e27a3848",
+     9365
     ],
     [
      "scripts/render.sh",
@@ -50189,10 +50233,10 @@
     ]
    ],
    "archivos": 17,
-   "bytes": 170288,
+   "bytes": 170282,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:44Z"
+   "cambio_ts": "2026-12-01T00:28:49Z"
   },
   {
    "id": "NousResearch/hermes-agent|skills/creative/popular-web-designs",
@@ -51154,20 +51198,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "0627446ad0756abc7885d0149b689d544fe78c7f",
+   "cambio": "modificada",
+   "sig": "34318c27c0d1305f993bf84395a64b0c106fa2ac",
    "files": [
     [
      "SKILL.md",
-     "041aa5ab83b279506d913830226488f8bb7bf5be",
-     7206
+     "c354a34c70a510e3b2f98423a1fd8736f87a06fe",
+     7668
     ]
    ],
    "archivos": 1,
-   "bytes": 7206,
+   "bytes": 7668,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:45Z"
+   "cambio_ts": "2026-12-01T00:28:50Z"
   },
   {
    "id": "NousResearch/hermes-agent|skills/productivity/weekly-review-planning",
@@ -54205,11 +54249,11 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "1ff83a9ba9e12a4c55cd3d942d87b115e7cd146f",
+   "sig": "30879de2c204f3128b5cac1995b74f9cc05851e1",
    "files": [
     [
      "SKILL.md",
-     "9302166b8c2d95e7a68dfee72c4f4e3d19ae1964",
+     "69dcf44b52c63ebffbce547a42b6c1be341f6046",
      11188
     ],
     [
@@ -54269,25 +54313,25 @@
     ],
     [
      "make-colors.js",
-     "8395a09b2a91e932b86eafa68b1a6b51571a1511",
-     51565
+     "d52bb100c90236053ab2f83c869c97873abbc8d8",
+     52701
     ],
     [
      "reference.md",
-     "bd5c161d98d2af2ef15889331d04ff3050ae1379",
-     104093
+     "8a5054f3b1b461cf8850fec99dd4252461802f62",
+     106616
     ],
     [
      "types/claude-code.d.ts",
-     "7faaa81fa3866148df133a9b64401a74d883b33e",
-     1110889
+     "4e241b8dd37e71282e86e3d2715579c34bc0ddc4",
+     1138694
     ]
    ],
    "archivos": 15,
-   "bytes": 1305937,
+   "bytes": 1337401,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-01T00:28:52Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/pptx",
@@ -55035,19 +55079,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "659ce75a24e0130b95281abbd8da658045fa7079",
+   "sig": "2b203e00035556e7bb9b1b70febcc22d95e2cb52",
    "files": [
     [
      "SKILL.md",
-     "9144847250f42df0fc000c0422e7a1729f8ac38e",
-     315834
+     "5c43b1acf6e752bf95bf58cb5c5feb2584f44ecd",
+     316442
     ]
    ],
    "archivos": 1,
-   "bytes": 315834,
+   "bytes": 316442,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-01T00:28:52Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/workflow-authoring",
@@ -55368,8 +55412,8 @@
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
-   "dup": false,
-   "cambio": "nueva",
+   "dup": true,
+   "cambio": "retirada",
    "sig": "2d1794ca0c9c1ec377b3cf3f493306712f44953d",
    "files": [
     [
@@ -55381,8 +55425,8 @@
    "archivos": 1,
    "bytes": 12073,
    "irregulares": 0,
-   "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:49Z"
+   "origen": "retirada",
+   "cambio_ts": "2026-12-01T00:28:52Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/verify",
@@ -55428,8 +55472,8 @@
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
-   "dup": false,
-   "cambio": "nueva",
+   "dup": true,
+   "cambio": "retirada",
    "sig": "164187eb1538f3c237f8d554a6a2bb3b69b42c11",
    "files": [
     [
@@ -55446,8 +55490,8 @@
    "archivos": 2,
    "bytes": 67035,
    "irregulares": 0,
-   "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:49Z"
+   "origen": "retirada",
+   "cambio_ts": "2026-12-01T00:28:52Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-design/skills/3d-object",
@@ -63334,150 +63378,150 @@
    "repo": "diegosouzapw/OmniRoute",
    "dir": "config/quality/skill-templates/merge-prs",
    "name": "merge-prs",
-   "en": "Consume analyzed PR plans, implement authorized fixes with contributor credit, validate exact candidates, and merge only owner-selected and explicitly authorized groups through the shared gates. Requires prior review evidence; unknown or failing required checks remain HOLD.",
+   "en": "Use when analyzed plan-files exist in `_tasks/pipeline/prs/1-analyzed/` and the owner asks to merge the reviewed queue: 'roda o merge-prs', 'mergeia o que foi revisado'. Shows the readiness report, takes the owner's choice and dossier OK, then lands each PR through merge-gates §9. Pasted list, no plans: /merge-batch. One combined PR: /merge-train. Queue census to close the version: /merge-waves.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "d1bf5740decc0c81e581ad8d48a3f5a0c20d6dc0",
+   "cambio": "modificada",
+   "sig": "12bdd46b1ce2bae4f350499acddde2d6d298b1b4",
    "files": [
     [
      "SKILL.md",
-     "15f3e5043287e0939e4755bb5e9e1d3d21aaeeeb",
-     5043
+     "c0d9a8c1e99d85f015efec2b1095e1687381132b",
+     5403
     ]
    ],
    "archivos": 1,
-   "bytes": 5043,
+   "bytes": 5403,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|config/quality/skill-templates/merge-batch",
    "repo": "diegosouzapw/OmniRoute",
    "dir": "config/quality/skill-templates/merge-batch",
    "name": "merge-batch",
-   "en": "Prepare and merge an owner-selected PR batch with contributor credit and exact-candidate admission. Use for a pasted PR list; combined focused validation is diagnostic, and every actual landing still requires its applicable checks and authorization.",
+   "en": "Use when the owner pastes PR numbers and wants each landed as its own merge, with no plan-files: 'mergeia essas: #A #B #C'. Star table, one shared board to find conflicts, then each PR is admitted on its own checks (merge-gates §9). To land the group as ONE pull request with merge commits: /merge-train. With plan-files: /merge-prs. No list, closing the version: /merge-waves.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "01ebc922be1abb142ef968dfd1188cc8bc6a3823",
+   "cambio": "modificada",
+   "sig": "1e2f71271029dff7e9e1c7d27994b38bc4aa350e",
    "files": [
     [
      "SKILL.md",
-     "79bd37f940a8ac52833bb5efe1a30db5f26191a7",
-     5693
+     "9b5bf75a855270f5f74f28b82a41fa081103a7c8",
+     6359
     ]
    ],
    "archivos": 1,
-   "bytes": 5693,
+   "bytes": 6359,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|config/quality/skill-templates/green-prs",
    "repo": "diegosouzapw/OmniRoute",
    "dir": "config/quality/skill-templates/green-prs",
    "name": "green-prs",
-   "en": "Inspect and prepare the selected PR queue against its exact current base, repair authorized defects with contributor credit, and report full versus partial validation. Use for maintainer pre-greening; merging requires separate owner authorization and the shared merge gates.",
+   "en": "Use when the owner wants several chosen PRs (a pasted list, or the analyzed plan-files) made green against today's base before merging: 'deixa essas PRs verdes', 'pre-green'. Repairs proven PR defects with contributor credit and reports PASS/PARTIAL/BASE-RED per PR. One PR with review threads: /babysit. Red base, 'varre os reds': /sweep-reds. Review's mandatory items: /fix-prs. Never merges.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "58b59d5be6f2b9d4bd79fa769ec02a707911e583",
+   "cambio": "modificada",
+   "sig": "36dc923cc78a6b6454fe81cf2cac415ac521e562",
    "files": [
     [
      "SKILL.md",
-     "868e2b84369e05b5a35ef469f1bc859d63a63b6b",
-     3963
+     "05ff715d4558c32750d0e3e6a267a67d7c14ad46",
+     4085
     ]
    ],
    "archivos": 1,
-   "bytes": 3963,
+   "bytes": 4085,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|config/quality/skill-templates/sweep-reds",
    "repo": "diegosouzapw/OmniRoute",
    "dir": "config/quality/skill-templates/sweep-reds",
    "name": "sweep-reds",
-   "en": "Repair confirmed CI failures base-first, then prepare affected PRs one at a time with exact-candidate evidence. Use when asked to sweep reds or restore the queue. Never merges, closes PRs, weakens tests, or changes CI under ordinary sweep authority.",
+   "en": "Use when CI is red across the queue or the 'Release branch not green' issue is open: 'varre os reds', 'a base está vermelha', 'destrava a fila'. Repairs the base first, in its own PR, then takes the red PRs one at a time, separating inherited failures from PR defects. A chosen PR list on a healthy base: /green-prs. One PR: /babysit. Never merges, closes PRs or edits CI.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "cfadde47e10d6dc2f473efa7688a1f3d769ab218",
+   "cambio": "modificada",
+   "sig": "3434604bdf2438f98a4b04ae06b5ae5bccb8e4cc",
    "files": [
     [
      "SKILL.md",
-     "8a32f6ee865aeff5fee7ca407377db0fe968eb15",
-     3469
+     "7fa7d63ac97b5db5bb67ba8fb4ec7d329c1fd38e",
+     3595
     ]
    ],
    "archivos": 1,
-   "bytes": 3469,
+   "bytes": 3595,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|config/quality/skill-templates/quality-scan",
    "repo": "diegosouzapw/OmniRoute",
    "dir": "config/quality/skill-templates/quality-scan",
    "name": "quality-scan",
-   "en": "Run a scoped, read-only quality scan and report exact-candidate evidence, failures and frozen debt. Use for an ad-hoc gate sweep or release preparation; a static scan is not full release acceptance.",
+   "en": "Use when the owner asks for an ad-hoc sweep of the static quality gates ('roda os gates', 'quality scan', 'como estão os ratchets?'). Runs `npm run quality:scan` (or `--fast`) on a pinned SHA and reports failed, not-run and frozen debt. Read-only, static gates only. For tests and build on a release candidate use /validate-release-green. For a code review use /harden-branch.",
    "es": "",
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "11c31fda2cd77bb61e05b4334f5be6f50cc7d0e6",
+   "cambio": "modificada",
+   "sig": "3f88d6083594611adc63ac70072d45954a8d3127",
    "files": [
     [
      "SKILL.md",
-     "4a3b26a76cebb927a7f3394034d8b1d2b4573920",
-     2990
+     "a326c1cd9c40a2133b485d74f7e3ba1b80631cc0",
+     3171
     ]
    ],
    "archivos": 1,
-   "bytes": 2990,
+   "bytes": 3171,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|config/quality/skill-templates/validate-release-green",
    "repo": "diegosouzapw/OmniRoute",
    "dir": "config/quality/skill-templates/validate-release-green",
    "name": "validate-release-green",
-   "en": "Run or inspect the local Release-Green observer for an exact base or combined PR candidate, separating hard failures, advisory drift and incomplete evidence. Use for maintainer preflight; full CI acceptance remains a separate requirement.",
+   "en": "Use when the owner asks whether a release branch or a combined PR candidate is green before a release or a merge ('está verde?', 'pré-flight da release', 'roda o release-green'). Runs the local Release-Green observer (static gates plus tests, optional build) and separates HARD, DRIFT and incomplete evidence. Not the static gate sweep (/quality-scan). Not a code review. Never fixes.",
    "es": "",
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "7fd1ebb5b094722f5e330361be7dc4436288fd50",
+   "cambio": "modificada",
+   "sig": "a1f70a3a63489a1c9531fab49b3b614789e8a78a",
    "files": [
     [
      "SKILL.md",
-     "4e32039b0a5849e56095587eea738feaf3a5b0df",
-     2958
+     "3fa47a4e077effe3b9d6174335f1f825e5f1d98b",
+     3108
     ]
    ],
    "archivos": 1,
-   "bytes": 2958,
+   "bytes": 3108,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/cli-chat",
@@ -63514,20 +63558,20 @@
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "e6c95ccf7374390f7587876210eaee4b17b14f5a",
+   "cambio": "modificada",
+   "sig": "e5f2ec3e65cf63c64d1cb3ba0335692831ac0617",
    "files": [
     [
      "SKILL.md",
-     "40572119ddbed10044d4f7b0ad0d8d62b82b331f",
-     3484
+     "0caee56278ef6fb40bd64a9bad11874d9df083ca",
+     3528
     ]
    ],
    "archivos": 1,
-   "bytes": 3484,
+   "bytes": 3528,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:56Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/cli-a2a",
@@ -63814,20 +63858,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "80dd4b8c29a55cc9d5a945de87abf922e9612d07",
+   "cambio": "modificada",
+   "sig": "506055012ec72f10ddfe0350e4da9a0345c87d2e",
    "files": [
     [
      "SKILL.md",
-     "dccd945694d24e72610a0bdc6cc1c1f6f8b58e0f",
-     2496
+     "7f22e43e546439e3b60057f52578e178109a8bf1",
+     2528
     ]
    ],
    "archivos": 1,
-   "bytes": 2496,
+   "bytes": 2528,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:57Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/cli-providers",
@@ -63939,20 +63983,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "df9561f266bf574d623bc58a6c3102c7e20c9f18",
+   "cambio": "modificada",
+   "sig": "69bdec9973f822135cab33e948dd509e8633014e",
    "files": [
     [
      "SKILL.md",
-     "79f23cf9d3ece6cf02a4d3533db9447964f73fed",
-     3232
+     "29e51cac62a7373edf93cafdf153c867e5b2f8b6",
+     3258
     ]
    ],
    "archivos": 1,
-   "bytes": 3232,
+   "bytes": 3258,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:57Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/config-codex-cli",
@@ -63989,20 +64033,20 @@
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "49039be333b53a6c755f3a8c7def2baa8c546b0d",
+   "cambio": "modificada",
+   "sig": "5693dbe16ba91acc3cd8018568b37677917c9f4b",
    "files": [
     [
      "SKILL.md",
-     "f0ae9469ea02bebe6f85e9a24b98edd8ce42cd89",
-     9698
+     "7eea111c51167d7d18cda08625ef720b3ecb1a11",
+     9732
     ]
    ],
    "archivos": 1,
-   "bytes": 9698,
+   "bytes": 9732,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:57Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/cli-tunnel",
@@ -64039,20 +64083,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "83fb00dc48580e60978121512fa08f592a9a8244",
+   "cambio": "modificada",
+   "sig": "cea1bd7a01a647d1eafe91a8cddf8a9d08783685",
    "files": [
     [
      "SKILL.md",
-     "c55342918272fd81082522a9ebe026999eada29a",
-     8553
+     "3b087e39bc9a0740c8f386de95e47220ccf397e7",
+     8579
     ]
    ],
    "archivos": 1,
-   "bytes": 8553,
+   "bytes": 8579,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:57Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/omni-agents-a2a",
@@ -64195,19 +64239,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "8db2188aee920b166860039bc9a2930b3dfc66c3",
+   "sig": "64c98287c868323c9f2c2db2beeaafeff5e0adbe",
    "files": [
     [
      "SKILL.md",
-     "88cfb22ed2748c77d14e09e8c4f9365db926f4f3",
-     9033
+     "e8f2e9e645fc1a8b540af4e6a3df1f2a2d6cfd81",
+     9806
     ]
    ],
    "archivos": 1,
-   "bytes": 9033,
+   "bytes": 9806,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:32Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/omni-context-rtk",
@@ -64270,19 +64314,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "2491dcb667a1b86e84d4a5bab267b55c10cd817e",
+   "sig": "c11fae771a115348248f273827769b0f02872e32",
    "files": [
     [
      "SKILL.md",
-     "b4d9f3834a3a66ee83700fdf2b71611ef265695e",
-     3389
+     "c31be5c5faec829f7ecc85bb885053d70e4d60c8",
+     3803
     ]
    ],
    "archivos": 1,
-   "bytes": 3389,
+   "bytes": 3803,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:32Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/omni-github-skills",
@@ -64320,24 +64364,24 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "4760adc7be6ec3533e789e261436f63a04111fc2",
+   "sig": "b29480e6c7a8f85d98e3cbc8d3fcf4adf9e5a732",
    "files": [
     [
      "SKILL.md",
-     "d60899ca7a17c9e4508b66d5f6654320a689c836",
-     23436
+     "6ffbf99bf15a91d559ba7e4e184dd7e81c3b3ffd",
+     24023
     ],
     [
      "references/endpoints.md",
-     "63ab2d9f4f4b6b9ac6a1cd477f011fbf526c9c14",
-     55268
+     "e8fdfe4536e2df9a3a7e059f8bf507a456a7d320",
+     62226
     ]
    ],
    "archivos": 2,
-   "bytes": 78704,
+   "bytes": 86249,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:32Z"
+   "cambio_ts": "2026-12-01T00:28:55Z"
   },
   {
    "id": "diegosouzapw/OmniRoute|skills/omni-mcp",
@@ -94465,12 +94509,12 @@
    "alc": "fuera",
    "dup": true,
    "cambio": "modificada",
-   "sig": "bd9bb9a60f13ef920ffa73be1ee1eea73bd70137",
+   "sig": "5ce9231407e8df157d53ef7b224052aa8b494675",
    "files": [
     [
      "SKILL.md",
-     "d6ce7fcb224f44e02f58cc811206718aa9fb147f",
-     48345
+     "abfbf7334f073e590bab19d66df6b9de6de7d076",
+     34716
     ],
     [
      "references/android-applications.md",
@@ -94479,13 +94523,13 @@
     ],
     [
      "references/connection-and-recovery.md",
-     "71028dcf9d9c10471464c73f3266ef3e7bd64ae2",
-     19728
+     "4b983171a284f34d3a18460f8f55dae67d259c46",
+     17872
     ],
     [
      "references/desktop-build.md",
-     "e098e0ac4a538e392b7f196fda20f5a4f6f00894",
-     51806
+     "09715813b77b69271531e745866a4985cf4802fb",
+     51836
     ],
     [
      "references/environments.md",
@@ -94504,20 +94548,20 @@
     ],
     [
      "references/native-and-artifacts.md",
-     "63e2d5322f0d461ec610f4add08048ac8af75dfa",
-     67757
+     "6969154a599f74d9d3a4b7ae53dcf1c6e731f459",
+     86960
     ],
     [
      "references/runtime-observation.md",
-     "4761daa2ed02c480be3f09bee97e3c3d36fb4add",
-     13171
+     "4522dc7453b8f70f7d4052a486e20d2604f05067",
+     13361
     ]
    ],
    "archivos": 9,
-   "bytes": 255573,
+   "bytes": 259511,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:35Z"
+   "cambio_ts": "2026-12-01T00:28:59Z"
   },
   {
    "id": "morluto/rea|.agents/skills/reverse-engineer-anything",
@@ -94530,12 +94574,12 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "bd9bb9a60f13ef920ffa73be1ee1eea73bd70137",
+   "sig": "5ce9231407e8df157d53ef7b224052aa8b494675",
    "files": [
     [
      "SKILL.md",
-     "d6ce7fcb224f44e02f58cc811206718aa9fb147f",
-     48345
+     "abfbf7334f073e590bab19d66df6b9de6de7d076",
+     34716
     ],
     [
      "references/android-applications.md",
@@ -94544,13 +94588,13 @@
     ],
     [
      "references/connection-and-recovery.md",
-     "71028dcf9d9c10471464c73f3266ef3e7bd64ae2",
-     19728
+     "4b983171a284f34d3a18460f8f55dae67d259c46",
+     17872
     ],
     [
      "references/desktop-build.md",
-     "e098e0ac4a538e392b7f196fda20f5a4f6f00894",
-     51806
+     "09715813b77b69271531e745866a4985cf4802fb",
+     51836
     ],
     [
      "references/environments.md",
@@ -94569,20 +94613,20 @@
     ],
     [
      "references/native-and-artifacts.md",
-     "63e2d5322f0d461ec610f4add08048ac8af75dfa",
-     67757
+     "6969154a599f74d9d3a4b7ae53dcf1c6e731f459",
+     86960
     ],
     [
      "references/runtime-observation.md",
-     "4761daa2ed02c480be3f09bee97e3c3d36fb4add",
-     13171
+     "4522dc7453b8f70f7d4052a486e20d2604f05067",
+     13361
     ]
    ],
    "archivos": 9,
-   "bytes": 255573,
+   "bytes": 259511,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:35Z"
+   "cambio_ts": "2026-12-01T00:28:59Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/consolidate-memory",
@@ -95088,6 +95132,661 @@
    "irregulares": 0,
    "origen": "activa",
    "cambio_ts": "2026-11-23T22:58:34Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-agent-team",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-agent-team",
+   "name": "rhino-agent-team",
+   "en": "Run several agents on one Rhino 9 model split into one file per owner: a coordinator writes the set-out first (datum, levels, required points, minimum sizes and each owner's share of shared space), then reviews the combined model every round and sends each owner issue notes at the objects that must change, and reissues the set-out when something changes; each owner builds its part with rhino-model. Use when the user has decided to split a Rhino model across agents (separate owners, or more than one session can hold). Not for a model one agent can build alone.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "7f27d4e585435d6bd403582e904bc5b9bdfa8da6",
+   "files": [
+    [
+     "README.md",
+     "ef3f434a08e4c5ff08b5f6dabfec862df64771ed",
+     2922
+    ],
+    [
+     "SKILL.md",
+     "2e877f9a6ed44943df68a466f72184d54aca2505",
+     21726
+    ],
+    [
+     "host-contract.json",
+     "30236f211b2a8de456bbc1b3e04319a48de6a735",
+     1455
+    ],
+    [
+     "references/evidence.md",
+     "d5134506d7b86410bbb040bed37289ad41579c9a",
+     11024
+    ],
+    [
+     "references/protocol.md",
+     "3db97b39ddf1c713048136fa93e2d84138b5b2ec",
+     6070
+    ],
+    [
+     "scripts/as-agent-team.py",
+     "75ba143f743384c63e54d90ee838ab266d929feb",
+     63770
+    ]
+   ],
+   "archivos": 6,
+   "bytes": 106967,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-axon",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-axon",
+   "name": "rhino-axon",
+   "en": "The view for an axonometric sheet from a Rhino 9 model: camera and projection, exclusions and cut-away crop, hidden-line occlusion, joint and detail-cut selection, and the building lock, handing linework and cut faces to rhino-thinline. Use when the user asks for an axonometric, axon sheet or exploded axon from a Rhino model; read rhino-thinline too, for the conventions. Not for coloured images or renders, and it never edits the model to get a view.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "6fc9b357cd93a0aa6d93ef40903732f917ece1a9",
+   "files": [
+    [
+     "README.md",
+     "3a53a0673d0081e196adf66ccf44468e4710d5e3",
+     449
+    ],
+    [
+     "SKILL.md",
+     "339838af89c6a52787c5d54889cabf168ec2fffc",
+     7914
+    ],
+    [
+     "host-contract.json",
+     "1655ec5a0661d3e8c80e4d56245b864a32d852c6",
+     1469
+    ],
+    [
+     "references/views.md",
+     "c19bedcc5d6a60e8265eea96651fda86c1b40ed3",
+     9556
+    ],
+    [
+     "scripts/as-axon-core.py",
+     "11a677824acb512605fd0db51bf0496238ac5d97",
+     5967
+    ],
+    [
+     "scripts/as-axon.py",
+     "96e01699fe7d082cbc52ad22d814cbd6a777a302",
+     46065
+    ]
+   ],
+   "archivos": 6,
+   "bytes": 71420,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-batch-image-export",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-batch-image-export",
+   "name": "rhino-batch-image-export",
+   "en": "Batch-export view images of a Rhino 9 model (options, views, layer sets) in one display mode, each file checked against the mode: a blank image, or colour in a mode that must have none, fails the batch. Sets up the display modes, views and materials the export needs. Use when the user asks for a batch of captures or viewport images of options, views or layer sets, or for images in a display mode. Not for photorealistic rendering, or black and white vector sheets, which rhino-thinline makes.",
+   "es": "",
+   "cat": "Datos, ETL y estándares",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "0340c91a73ceb657b1bc79f6acd048ac7f4f65cf",
+   "files": [
+    [
+     "README.md",
+     "207ed49729872c0df0e29d5aa8200023d560b722",
+     354
+    ],
+    [
+     "SKILL.md",
+     "237060c09030fd4c2770f33180c854e1538eb754",
+     6821
+    ],
+    [
+     "host-contract.json",
+     "416976b174a08aa3bd2bf9c021fa08fb702e6fa3",
+     1370
+    ],
+    [
+     "references/display.md",
+     "ca4d48a757f79fa522fe8da1db3aa3d09670b8c4",
+     2166
+    ],
+    [
+     "scripts/as-batch-image-export.py",
+     "6db467bef085e2a7c50f056193e361d84421c544",
+     19196
+    ]
+   ],
+   "archivos": 5,
+   "bytes": 29907,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-model",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-model",
+   "name": "rhino-model",
+   "en": "Plan, build and check architectural models in a live Rhino 9 session through Rhino's tools (the AI panel or a connected agent), from a plain-language brief. Writes the model's requirements (dimensions, clearances, code values, each with its source) into the document before building, builds by script, and checks the model against them with the requirements check before replying. Use when the user asks to model, frame, mass or parametrize geometry in Rhino. Not for rendering, structural analysis, construction documents, BIM export or editing models it did not create.",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "b88fe0cd58b5ff4708a85eecdec800e41b2acda0",
+   "files": [
+    [
+     "README.md",
+     "230f74aee20e387f3dbd2f5665f1cbb0f97a26d3",
+     3326
+    ],
+    [
+     "SKILL.md",
+     "fe3eacda9c08ee6b23f4d39cbe3fd2c02f297332",
+     34502
+    ],
+    [
+     "host-contract.json",
+     "ad80da25b4e693b7adcbf5ab8db4394f0c90cae4",
+     1453
+    ],
+    [
+     "references/checks.md",
+     "74a390c4b2b137f5c6b23629b2ffaca8c83b15fe",
+     7168
+    ],
+    [
+     "references/elements.md",
+     "5d4df08e1b8d97a44347d4fd3e0efe1aa1c17161",
+     5424
+    ],
+    [
+     "references/grasshopper.md",
+     "15a3e3246fcd74d2381416f2d6a317ccf043c9d2",
+     8121
+    ],
+    [
+     "references/report-template.md",
+     "4d171f597867bcd5d98ce50f9721f1646ead28a8",
+     1464
+    ],
+    [
+     "references/requirements/toilet.json",
+     "0f143fbf357ee17eb5cbaa2fe4ffd4322b48eea0",
+     13211
+    ],
+    [
+     "references/rhinocommon.md",
+     "a3a6b2683f6cc2e771d9ab61b61a6cefb28b7f09",
+     9677
+    ],
+    [
+     "scripts/as-check-model.py",
+     "2642a56ef9a8aa86cbc474c36138d0c8662279e4",
+     49799
+    ],
+    [
+     "scripts/as-check.py",
+     "cff6cd434352b3285bc823527605ea0f5fa17193",
+     27386
+    ]
+   ],
+   "archivos": 11,
+   "bytes": 161531,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/start",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/start",
+   "name": "start",
+   "en": "Show the Arch Studio card: logotype, installed release, a short setup checklist, what Arch Studio is, how to use it, a tour of the practice areas and prompts to try. Use for start, welcome, connect, is Arch Studio installed or working, or how do I begin. Read-only: runs no task and changes nothing.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "3a57f26ba543d3eca03549f5dab92ad652dfc73f",
+   "files": [
+    [
+     "README.md",
+     "949b23783435c53d3885fb0b941b62ad518fb1c7",
+     602
+    ],
+    [
+     "SKILL.md",
+     "f0a108a01be600b9450c14e0fb11741e1c43931c",
+     6981
+    ],
+    [
+     "host-contract.json",
+     "0dc9c4a09b35f62803a6cb7c30de46fe36de7ca0",
+     656
+    ]
+   ],
+   "archivos": 3,
+   "bytes": 8239,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-thinline",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-thinline",
+   "name": "rhino-thinline",
+   "en": "Drawing conventions for black and white vector sheets from a Rhino 9 model: a line hierarchy, line styles, hatch by material on the cut faces of details, labels and leaders, detail tags, a title block, the sheet layout, a tamper-proof request record and a checked PDF. Use when the user asks for a line drawing, drawing sheet or black and white export from a Rhino model; for an axonometric, load rhino-axon, which chooses the view and loads this skill's library. Not for construction documents, coloured images or renders; line weights and hatch patterns are working conventions.",
+   "es": "",
+   "cat": "Datos, ETL y estándares",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "756d41bf9e8c8a5555daba763032fcbe30feca73",
+   "files": [
+    [
+     "README.md",
+     "b83c0aec906079662f98852d06906ede48ee14db",
+     421
+    ],
+    [
+     "SKILL.md",
+     "ab171a6fee2bd23d9a990f97ef935500245527aa",
+     9541
+    ],
+    [
+     "host-contract.json",
+     "3e390f2c9da7e3e0e5714a192ca44689edadb838",
+     1468
+    ],
+    [
+     "references/linework.md",
+     "902eeb38de5476620838c51217303162d1bfb190",
+     3944
+    ],
+    [
+     "references/sheets.md",
+     "743071de8e376ea1c785bd3351ac2ace6b83ffc8",
+     8614
+    ],
+    [
+     "scripts/as-pdf-check.py",
+     "0ccc753e7472f2212d592f0d2c03331d4a066d27",
+     7359
+    ],
+    [
+     "scripts/as-sheet-core.py",
+     "fc99c71ba7b9e76ab5496fec3257cc825f16f8ab",
+     31621
+    ],
+    [
+     "scripts/as-sheet.py",
+     "fe39fb62ee04a1cfd0153b94803be119e221e242",
+     39078
+    ]
+   ],
+   "archivos": 8,
+   "bytes": 102046,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/support",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/support",
+   "name": "support",
+   "en": "Help users connect Arch Studio, understand its access and memory, choose a first workflow, and troubleshoot from reported evidence. General architecture and project execution stays with its owning skill.",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "a2edb1c7b3ee91fe7fb6c51758cc98caaffab3a2",
+   "files": [
+    [
+     "README.md",
+     "3bc0a770c2007f9f6c53f17c8b8505be88a4b3cd",
+     818
+    ],
+    [
+     "SKILL.md",
+     "7c35f253f277e477956ea5cf92f704ee0000c831",
+     2204
+    ],
+    [
+     "host-contract.json",
+     "1e37b5145c5fa54031bddb9b9ef7bb85283dcdfb",
+     1041
+    ],
+    [
+     "knowledge-manifest.json",
+     "83f977a9d1ca27d43389cf27e23b6edc9941ba08",
+     755
+    ],
+    [
+     "references/access-and-installation.md",
+     "71aa71d40f3f47a7fb44378734a8691bf702f8ee",
+     14588
+    ],
+    [
+     "references/capability-observations.md",
+     "2f996aef8e75490827187c3c1fc59b18bcf396fc",
+     3610
+    ],
+    [
+     "references/case-handoff.md",
+     "3c4d5e77b322d6872563eebbb19f1b01624435eb",
+     3354
+    ],
+    [
+     "references/conversation-knowledge.md",
+     "26ff7a7cee619c598b904a245220297c3f59e3d2",
+     11018
+    ]
+   ],
+   "archivos": 8,
+   "bytes": 37388,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-bom",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-bom",
+   "name": "rhino-bom",
+   "en": "Take quantities from a Rhino model built under one parent layer with every object named by element type: a bill of quantities per layout in which every object lands in exactly one line, every line states its source, and what the model does not contain is listed with the reason. Use when the user asks for a BOM, takeoff or quantities from a Rhino model. Not for pricing, procurement or structural sizing, and a count does not validate the thing counted.",
+   "es": "",
+   "cat": "Costos y presupuestos",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "50637ccda995a9c62bdb5c67e2b14b9aed3dd512",
+   "files": [
+    [
+     "README.md",
+     "1a98f2fcc91c1db1544afb6b743c2c0439af76ae",
+     283
+    ],
+    [
+     "SKILL.md",
+     "bffafff39b1469324f3c2cdf03c867cbdc228566",
+     6571
+    ],
+    [
+     "host-contract.json",
+     "f9f8aa5dc2d0cb30502b28e4e6c11e9729280d0c",
+     1341
+    ],
+    [
+     "references/quantities.md",
+     "1dbc540326d4da2e5da5c451f944f540054de8bc",
+     5617
+    ],
+    [
+     "scripts/as-bom.py",
+     "b252bd88a4ca55e8b30b69ca9d923a142e53477e",
+     26832
+    ]
+   ],
+   "archivos": 5,
+   "bytes": 40644,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "AlpacaLabsLLC/skills-for-architects|skills/rhino-setup",
+   "repo": "AlpacaLabsLLC/skills-for-architects",
+   "dir": "skills/rhino-setup",
+   "name": "rhino-setup",
+   "en": "Connect and verify Rhino 9 for the rhino cluster, from its AI panel or a connected agent: detect Rhino's tools, confirm an open document and its units, and run a one-object smoke test. Use when the user asks to connect Rhino, or when another rhino skill finds the Rhino tools missing. Guides the user; never installs or registers anything.",
+   "es": "",
+   "cat": "Documentos y contratos",
+   "alc": "soporte",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "1c3dae0323e17986c0e87cb0158bd8d18d98d6ff",
+   "files": [
+    [
+     "README.md",
+     "33e1f98965285c0ebea27a8433dd0f1c44af7e8c",
+     394
+    ],
+    [
+     "SKILL.md",
+     "a511dbcbcd1f8930634f5eba336b6d69f829a3f4",
+     4228
+    ],
+    [
+     "host-contract.json",
+     "16d67fe4ff63a7cd7c4dffc1274dcd35e82d3d4d",
+     1006
+    ]
+   ],
+   "archivos": 3,
+   "bytes": 5628,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:08Z"
+  },
+  {
+   "id": "Sam-AEC/aec-model-bridge|packages/claude-plugin/skills/revit-review",
+   "repo": "Sam-AEC/aec-model-bridge",
+   "dir": "packages/claude-plugin/skills/revit-review",
+   "name": "revit-review",
+   "en": "Safe flow for reviewing and fixing an open Revit model with AEC Model Bridge. Use when the person asks to check, audit, tidy or change a Revit model, its parameters, sheets or views. Read first, check, draft a plan, then stop for human approval.",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "16ab62b47da6391d90ce0753c0075494a70ec6a2",
+   "files": [
+    [
+     "SKILL.md",
+     "b56460dbcc4efd91cdfc65da2c5f355e308e7372",
+     4471
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 4471,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:47Z"
+  },
+  {
+   "id": "Sam-AEC/aec-model-bridge|packages/claude-plugin/skills/aec-model-bridge",
+   "repo": "Sam-AEC/aec-model-bridge",
+   "dir": "packages/claude-plugin/skills/aec-model-bridge",
+   "name": "aec-model-bridge",
+   "en": "How to operate the AEC Model Bridge Revit MCP server with few calls and small results. Use at the start of any task that reads or changes a Revit model through AEC Model Bridge tools. Covers context and approval mode, tool profiles, finding tools, snapshot queries, compact output, plans and error kinds.",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "7740ec5d682789f7b397ad71f76883081040ac18",
+   "files": [
+    [
+     "SKILL.md",
+     "100b8799b727df06c1d9490b22e34ef27862a499",
+     5398
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 5398,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:27:47Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/setup-cowork",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/setup-cowork",
+   "name": "setup-cowork",
+   "en": "Guided Cowork setup — install a matching plugin, try a skill, connect tools. Use when: set up cowork, setup cowork, get started with cowork, cowork onboarding, configure cowork, personalize cowork.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "2d1794ca0c9c1ec377b3cf3f493306712f44953d",
+   "files": [
+    [
+     "SKILL.md",
+     "ce6fe9f6af1fb179a3e43407bf92d84cae2a595e",
+     12073
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 12073,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:28:52Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/steward",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/steward",
+   "name": "steward",
+   "en": "Watch the current branch's open pull request in this session and handle CI failures, conflicts, and review comments until it's merged or closed. It doesn't review the code first. Claude is told never to merge the pull request.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "919f806675ebcab5df7bdd037ab194b503932ccd",
+   "files": [
+    [
+     "SKILL.md",
+     "cffaca29ab82146bb4780df4a9dcdeed9d2b2db3",
+     19206
+    ],
+    [
+     "ended.md",
+     "6192eee2acd8cb4fa2b8059a21e73296af05c573",
+     406
+    ],
+    [
+     "not-started.md",
+     "77673d301cd335db382453fd681dd504d1ee6ccf",
+     190
+    ],
+    [
+     "pass.md",
+     "ba9df8679b6f6e7842804ee8aa75254c8643c889",
+     23358
+    ]
+   ],
+   "archivos": 4,
+   "bytes": 43160,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:28:52Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/ship",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/ship",
+   "name": "ship-local",
+   "en": "Commit and push your work and open a pull request if the branch has none, review it in this session, fix the real problems, then watch the pull request (CI failures, conflicts, and review comments) until it is merged or closed. Claude is told never to merge the pull request.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "51c84954647fb4120ee942bcca358c09ecdc5149",
+   "files": [
+    [
+     "SKILL.md",
+     "f258280793f1d0c89945b5e5d26bbef1b3225591",
+     22289
+    ],
+    [
+     "review-only.md",
+     "2ecd9c625d710f3d2862ea0c5ae183c9a6ddee3c",
+     1717
+    ]
+   ],
+   "archivos": 2,
+   "bytes": 24006,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:28:52Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/whiteboard",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/whiteboard",
+   "name": "whiteboard",
+   "en": "Make a new Whiteboard artifact from a brief",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": true,
+   "cambio": "nueva",
+   "sig": "1d2d9fed189ae47604d2a1f6862294feee8fe2ed",
+   "files": [
+    [
+     "SKILL.md",
+     "df603e72c2ca5d9f584b3d28797c24c56447cbad",
+     973
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 973,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:28:52Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/setup-writing-style",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/setup-writing-style",
+   "name": "setup-writing-style",
+   "en": "Learns how the user writes from their own sent messages and docs, and builds a voice profile so future drafts sound like them instead of generic AI. The profile is saved as the my-writing-style skill. Use when the user asks to set up, learn, or capture their writing voice, or complains that drafts sound generic or unlike them and no my-writing-style profile exists. Only for drafting text the user will send as themselves, not for Claude's own replies.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "164187eb1538f3c237f8d554a6a2bb3b69b42c11",
+   "files": [
+    [
+     "SKILL.md",
+     "df50d3375fb1647fac30c0fccaf94a8d4906ac3a",
+     42544
+    ],
+    [
+     "scripts/setup-writing-style-stylometry.py",
+     "ac56ec53e22d73ab224280c1a5a385c7aaa6e2c2",
+     24491
+    ]
+   ],
+   "archivos": 2,
+   "bytes": 67035,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-01T00:28:52Z"
   }
  ]
 }
