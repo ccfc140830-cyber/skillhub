@@ -2,7 +2,7 @@
 
 Gestor local para las skills de tus repositorios de GitHub: catálogo con filtros, instalación y desinstalación, actualización por firma de contenido, revisión previa de archivos y vigilancia semanal en la nube.
 
-Solo usa la biblioteca estándar de Python 3.9+. Interfaz con la paleta de Constructora Capital.
+Solo usa la biblioteca estándar de Python 3.9+. Interfaz con la paleta de colores.
 
 ## Formas de llevarla a otro PC
 
