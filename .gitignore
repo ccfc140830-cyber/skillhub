@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# Estado del bot: vive en la rama «datos», no en main
+datos/

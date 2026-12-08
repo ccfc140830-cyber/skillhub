@@ -1,7 +1,7 @@
 name: Vigilar fuentes de skills
 
 # Cada lunes (07:00 en Colombia) sincroniza el catálogo contra GitHub, guarda el
-# catálogo actualizado en datos/ y abre un issue si hay skills nuevas, cambiadas
+# catálogo actualizado en la rama «datos» (un solo commit, sin historial) y abre un issue si hay skills nuevas, cambiadas
 # o retiradas. También se puede lanzar a mano desde la pestaña Actions.
 on:
   schedule:
@@ -23,6 +23,12 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
+      - name: Traer el estado guardado (rama datos)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: datos
+          path: datos
+
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
@@ -35,14 +41,16 @@ jobs:
 
       - name: Guardar catálogo actualizado
         run: |
+          cd datos
           git config user.name "skillhub-bot"
           git config user.email "skillhub-bot@users.noreply.github.com"
-          git add datos/catalog.json datos/fuentes.json datos/perfiles.json
+          git add catalog.json fuentes.json perfiles.json
           if git diff --cached --quiet; then
             echo "Sin cambios en el catálogo."
           else
-            git commit -m "Actualiza el catálogo de skills"
-            git push
+            # un solo commit: la rama datos no acumula historial
+            git commit --amend -q -m "Estado del catálogo (generado por el bot semanal)"
+            git push --force origin HEAD:datos
           fi
 
       - name: Abrir issue si hay cambios o errores
