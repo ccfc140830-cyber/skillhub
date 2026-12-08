@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-01T00:29:07Z",
+ "generado": "2026-12-08T00:53:06Z",
  "fuentes": {
   "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction": {
    "commit": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
-   "sincronizado": "2026-12-01T00:27:06Z",
+   "sincronizado": "2026-12-08T00:51:29Z",
    "estado": "ok",
    "error": null,
    "skills": 238,
@@ -15,7 +15,7 @@
   },
   "AlpacaLabsLLC/skills-for-architects": {
    "commit": "dd43b1f125ceff0834d756761a3a0500d13a3870",
-   "sincronizado": "2026-12-01T00:27:09Z",
+   "sincronizado": "2026-12-08T00:51:30Z",
    "estado": "ok",
    "error": null,
    "skills": 68,
@@ -26,7 +26,7 @@
   },
   "Nice3point/revit-skills": {
    "commit": "abc56575092af1ca143844be9a78f81d35396cc0",
-   "sincronizado": "2026-12-01T00:27:10Z",
+   "sincronizado": "2026-12-08T00:51:31Z",
    "estado": "ok",
    "error": null,
    "skills": 36,
@@ -37,7 +37,7 @@
   },
   "sonomirco/aec-data-model-mcp-skill": {
    "commit": "4fa481f1af3812e51f157fc1bae30ce73ea3dbde",
-   "sincronizado": "2026-12-01T00:27:11Z",
+   "sincronizado": "2026-12-08T00:51:32Z",
    "estado": "ok",
    "error": null,
    "skills": 1,
@@ -47,19 +47,19 @@
    "archivada": null
   },
   "JuliusBrussee/caveman": {
-   "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
-   "sincronizado": "2026-12-01T00:27:12Z",
+   "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+   "sincronizado": "2026-12-08T00:51:33Z",
    "estado": "ok",
    "error": null,
    "skills": 28,
    "modo": "api",
    "con_skills": true,
-   "pushed_at": "2026-11-30T06:19:03Z",
+   "pushed_at": "2026-12-05T04:52:20Z",
    "archivada": null
   },
   "DietrichGebert/ponytail": {
    "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-   "sincronizado": "2026-12-01T00:27:12Z",
+   "sincronizado": "2026-12-08T00:51:33Z",
    "estado": "ok",
    "error": null,
    "skills": 12,
@@ -69,19 +69,19 @@
    "archivada": null
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
-   "sincronizado": "2026-12-01T00:27:14Z",
+   "commit": "ad81b313fe9708039bde40a286605540bab736e9",
+   "sincronizado": "2026-12-08T00:51:34Z",
    "estado": "ok",
    "error": null,
    "skills": 13,
    "modo": "api",
    "con_skills": true,
-   "pushed_at": "2026-11-30T07:04:37Z",
+   "pushed_at": "2026-12-07T13:04:45Z",
    "archivada": null
   },
   "multica-ai/andrej-karpathy-skills": {
    "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
-   "sincronizado": "2026-12-01T00:27:15Z",
+   "sincronizado": "2026-12-08T00:51:35Z",
    "estado": "ok",
    "error": null,
    "skills": 1,
@@ -92,7 +92,7 @@
   },
   "mahseema/awesome-ai-tools": {
    "commit": "9d8b9d49fa26114fcc635a80ac1db1e950d3542a",
-   "sincronizado": "2026-12-01T00:27:16Z",
+   "sincronizado": "2026-12-08T00:51:35Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -103,32 +103,32 @@
    "archivada": null
   },
   "ripienaar/free-for-dev": {
-   "commit": "8831e104cc343fcc4f69de78fccc7e7345ceb5ce",
-   "sincronizado": "2026-12-01T00:27:16Z",
+   "commit": "919ed59eeee419c636d53a7d2420dc20155cf8d7",
+   "sincronizado": "2026-12-08T00:51:36Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-11-30T20:43:42Z",
+   "pushed_at": "2026-12-07T16:42:52Z",
    "archivada": null
   },
   "ikaijua/Awesome-AITools": {
-   "commit": "791311099fa6c64d93427f5140699a1afa9abe00",
-   "sincronizado": "2026-12-01T00:27:17Z",
+   "commit": "f0c88109480817382a825fbc8857abfdf9bef710",
+   "sincronizado": "2026-12-08T00:51:37Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "CC-BY-4.0",
    "con_skills": false,
-   "pushed_at": "2026-11-29T09:09:43Z",
+   "pushed_at": "2026-12-07T16:18:56Z",
    "archivada": null
   },
   "btw-so/open-source-alternatives": {
    "commit": "5e019c471bcb398dde3e3dff38fbedc2da2ee2f6",
-   "sincronizado": "2026-12-01T00:27:18Z",
+   "sincronizado": "2026-12-08T00:51:37Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -139,32 +139,32 @@
    "archivada": null
   },
   "public-apis/public-apis": {
-   "commit": "471427e76857d584a8e4ee5aaaa74105d4b6ca25",
-   "sincronizado": "2026-12-01T00:27:19Z",
+   "commit": "6c553827338b609c462dc8142cd689631c66eb92",
+   "sincronizado": "2026-12-08T00:51:38Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-30T03:49:50Z",
+   "pushed_at": "2026-12-05T18:29:58Z",
    "archivada": null
   },
   "shsfwork/awesome-inspiration": {
-   "commit": "de76a85c488eebda710580cbb0e3256df4ffe802",
-   "sincronizado": "2026-12-01T00:27:20Z",
+   "commit": "7fb9f3950bbeb45b25c57cb27483165e1deb257e",
+   "sincronizado": "2026-12-08T00:51:38Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-11-26T17:48:23Z",
+   "pushed_at": "2026-12-01T12:45:18Z",
    "archivada": null
   },
   "trimstray/the-book-of-secret-knowledge": {
    "commit": "7d37069a361d3fd9f214480755f7969744e866fa",
-   "sincronizado": "2026-12-01T00:27:20Z",
+   "sincronizado": "2026-12-08T00:51:39Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -175,20 +175,20 @@
    "archivada": null
   },
   "vinta/awesome-python": {
-   "commit": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
-   "sincronizado": "2026-12-01T00:27:21Z",
+   "commit": "6980fe5618ebe6841bc17946baf10e2be4298569",
+   "sincronizado": "2026-12-08T00:51:40Z",
    "estado": "ok",
    "error": null,
    "skills": 4,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-28T23:03:45Z",
+   "pushed_at": "2026-12-05T17:01:16Z",
    "archivada": null
   },
   "sindresorhus/awesome-nodejs": {
    "commit": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
-   "sincronizado": "2026-12-01T00:27:22Z",
+   "sincronizado": "2026-12-08T00:51:40Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -199,20 +199,20 @@
    "archivada": null
   },
   "avelino/awesome-go": {
-   "commit": "41e42063c4db742de58914a67020a5b796de8f58",
-   "sincronizado": "2026-12-01T00:27:23Z",
+   "commit": "55112b70a7c07ee7b348b57efadbe849af50abfb",
+   "sincronizado": "2026-12-08T00:51:41Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-30T23:56:27Z",
+   "pushed_at": "2026-12-06T11:36:28Z",
    "archivada": null
   },
   "sdmg15/guides": {
    "commit": "75eb285fc2f391c03a0fadf2c47e2dfcd2c80a8a",
-   "sincronizado": "2026-12-01T00:27:24Z",
+   "sincronizado": "2026-12-08T00:51:42Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -224,7 +224,7 @@
   },
   "TheAlgorithms/Python": {
    "commit": "30507bbe41397065728167fb09aa820f9fce8dc7",
-   "sincronizado": "2026-12-01T00:27:25Z",
+   "sincronizado": "2026-12-08T00:51:42Z",
    "estado": "ok",
    "error": null,
    "skills": 3,
@@ -236,7 +236,7 @@
   },
   "donnemartin/system-design-primer": {
    "commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-   "sincronizado": "2026-12-01T00:27:26Z",
+   "sincronizado": "2026-12-08T00:51:43Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -248,7 +248,7 @@
   },
   "codecrafters-io/build-your-own-x": {
    "commit": "94e4be4102452119008fe47199f3cb915abe0c50",
-   "sincronizado": "2026-12-01T00:27:27Z",
+   "sincronizado": "2026-12-08T00:51:44Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -259,20 +259,20 @@
    "archivada": null
   },
   "practical-tutorials/project-based-learning": {
-   "commit": "d5481a6234a87c328beea13df74b486cdf13ac88",
-   "sincronizado": "2026-12-01T00:27:27Z",
+   "commit": "d40de8cd9f63920dae51a1331fa517003457af20",
+   "sincronizado": "2026-12-08T00:51:44Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-30T06:42:31Z",
+   "pushed_at": "2026-12-07T06:42:16Z",
    "archivada": null
   },
   "codecrafters-io/build-your-own-http-server": {
    "commit": "058db61117a978b52de170b0bb4a803f511325e3",
-   "sincronizado": "2026-12-01T00:27:28Z",
+   "sincronizado": "2026-12-08T00:51:45Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -283,20 +283,20 @@
    "archivada": null
   },
   "codecrafters-io/build-your-own-claude-code": {
-   "commit": "a71091e8008b61833ddc934b00156dd4abc586d6",
-   "sincronizado": "2026-12-01T00:27:30Z",
+   "commit": "6c272a8736efae8da8e53e847abbdcb5583ee57c",
+   "sincronizado": "2026-12-08T00:51:46Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-30T13:34:02Z",
+   "pushed_at": "2026-12-04T02:52:36Z",
    "archivada": null
   },
   "shareAI-lab/learn-claude-code": {
    "commit": "448c75bb596917ad196cc1fb7558f459c5c50fdd",
-   "sincronizado": "2026-12-01T00:27:31Z",
+   "sincronizado": "2026-12-08T00:51:46Z",
    "estado": "ok",
    "error": null,
    "skills": 4,
@@ -307,20 +307,20 @@
    "archivada": null
   },
   "EbookFoundation/free-programming-books": {
-   "commit": "2c2af89798f835f9e7564b62365b2747358dcdc1",
-   "sincronizado": "2026-12-01T00:27:31Z",
+   "commit": "e65eaaacd194f34c6c9f6b4d7260d9889002ba05",
+   "sincronizado": "2026-12-08T00:51:47Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "CC-BY-4.0",
    "con_skills": false,
-   "pushed_at": "2026-11-30T19:27:03Z",
+   "pushed_at": "2026-12-07T22:04:33Z",
    "archivada": null
   },
   "prakhar1989/awesome-courses": {
    "commit": "e0b02ce4084c3b426304ae03ffcb072f7c8057f3",
-   "sincronizado": "2026-12-01T00:27:32Z",
+   "sincronizado": "2026-12-08T00:51:48Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -332,7 +332,7 @@
   },
   "ossu/data-science": {
    "commit": "ccb52fe046fe3b61696083596278b36516fdb80b",
-   "sincronizado": "2026-12-01T00:27:33Z",
+   "sincronizado": "2026-12-08T00:51:48Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -344,7 +344,7 @@
   },
   "ossu/precollege-math": {
    "commit": "a398b9058a03ab3a6f91d1fc02ea799ffd824e8a",
-   "sincronizado": "2026-12-01T00:27:34Z",
+   "sincronizado": "2026-12-08T00:51:49Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -356,7 +356,7 @@
   },
   "ossu/math": {
    "commit": "43a0e993af2c016a2ea74135afaad2a0d4dcd1de",
-   "sincronizado": "2026-12-01T00:27:35Z",
+   "sincronizado": "2026-12-08T00:51:50Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -368,7 +368,7 @@
   },
   "ossu/computer-science": {
    "commit": "8f8272b1d378d31494240aa1d667aa6b045c6552",
-   "sincronizado": "2026-12-01T00:27:35Z",
+   "sincronizado": "2026-12-08T00:51:50Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -380,7 +380,7 @@
   },
   "sindresorhus/awesome": {
    "commit": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
-   "sincronizado": "2026-12-01T00:27:36Z",
+   "sincronizado": "2026-12-08T00:51:51Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -392,7 +392,7 @@
   },
   "mitevpi/awesome-bim": {
    "commit": "8edc93c7f2b307a37fc41b8daa3b2f33d46cbe0d",
-   "sincronizado": "2026-12-01T00:27:37Z",
+   "sincronizado": "2026-12-08T00:51:52Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -403,32 +403,32 @@
    "archivada": null
   },
   "brandonhimpfen/awesome-civil-engineering": {
-   "commit": "534f050cbf9288f6014de63cb3f6c12a663e340a",
-   "sincronizado": "2026-12-01T00:27:39Z",
+   "commit": "e4bd2742bbedfe2372d5c2a3f03a6cb339a6e1e4",
+   "sincronizado": "2026-12-08T00:51:53Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-11-26T23:09:43Z",
+   "pushed_at": "2026-12-07T15:12:30Z",
    "archivada": null
   },
   "QuantumNovice/awesome-civil-engineering": {
-   "commit": "e713b1bdb73a30f4eda7a31ac6fb3fc21d44b553",
-   "sincronizado": "2026-12-01T00:27:40Z",
+   "commit": "957b92206198965ab5f930e11ed324327f86adb4",
+   "sincronizado": "2026-12-08T00:51:54Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "CC0-1.0",
    "con_skills": false,
-   "pushed_at": "2026-11-24T01:37:41Z",
+   "pushed_at": "2026-12-07T03:08:26Z",
    "archivada": null
   },
   "FrancescaBurali/awesome-geotechnics": {
    "commit": "2074838f96a23408e5b7bca8df93c4ae82b4b204",
-   "sincronizado": "2026-12-01T00:27:40Z",
+   "sincronizado": "2026-12-08T00:51:55Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -440,7 +440,7 @@
   },
   "DemirAydin/Python_For_Civil_Engineers": {
    "commit": "912fe72824077cf493237f9df500f22501d71641",
-   "sincronizado": "2026-12-01T00:27:41Z",
+   "sincronizado": "2026-12-08T00:51:56Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -452,7 +452,7 @@
   },
   "buddyd16/Structural-Engineering": {
    "commit": "f8cd67e01abfd7254a46d63e22a4b986c9e60479",
-   "sincronizado": "2026-12-01T00:27:42Z",
+   "sincronizado": "2026-12-08T00:51:57Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -464,7 +464,7 @@
   },
   "kikki/MCP-Add-in-Autodesk_Navisworks_Manage_2026": {
    "commit": "43c548313b6c351573da663ac7e9d827478b35a3",
-   "sincronizado": "2026-12-01T00:27:43Z",
+   "sincronizado": "2026-12-08T00:51:57Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -475,68 +475,68 @@
    "archivada": null
   },
   "HorizunGroup/naviscoord-mcp": {
-   "commit": "9145d2b8d60180acc4e889f315a267d2f0811a8f",
-   "sincronizado": "2026-12-01T00:27:44Z",
+   "commit": "fce84934a0ebacc3958d2d3d779a7226f33786b3",
+   "sincronizado": "2026-12-08T00:51:58Z",
    "estado": "ok",
    "error": null,
    "skills": 1,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-10-20T16:44:18Z",
+   "pushed_at": "2026-12-05T02:40:29Z",
    "archivada": null
   },
   "bimwright/nwd-mcp": {
-   "commit": "1383dcdedd0a3fa7e88988c9e9481c7432a19e04",
-   "sincronizado": "2026-12-01T00:27:46Z",
+   "commit": "a83bae452b8bf947790743589acf9d3d85701ac1",
+   "sincronizado": "2026-12-08T00:51:59Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": false,
-   "pushed_at": "2026-11-26T18:39:27Z",
+   "pushed_at": "2026-12-06T09:52:59Z",
    "archivada": null
   },
   "Sam-AEC/aec-model-bridge": {
-   "commit": "ff90e5799541288e75d056ecd11d7a16fca06ae5",
-   "sincronizado": "2026-12-01T00:27:47Z",
+   "commit": "ca906661e95294e229a191b12c8171bbff511e66",
+   "sincronizado": "2026-12-08T00:52:00Z",
    "estado": "ok",
    "error": null,
    "skills": 3,
    "modo": "api",
    "licencia": "GPL-3.0",
    "con_skills": true,
-   "pushed_at": "2026-11-27T11:05:15Z",
+   "pushed_at": "2026-12-05T19:58:11Z",
    "archivada": null
   },
   "bimwright/rvt-mcp": {
-   "commit": "947d4cb9f772d911c29d618068cd828817ec54df",
-   "sincronizado": "2026-12-01T00:27:49Z",
+   "commit": "9212a99d401bd240c3d20011c48e713a9e190ef8",
+   "sincronizado": "2026-12-08T00:52:01Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": false,
-   "pushed_at": "2026-11-30T05:55:20Z",
+   "pushed_at": "2026-12-07T15:00:58Z",
    "archivada": null
   },
   "GraphBIM/RevitMCPGraphQL": {
-   "commit": "d9fcbdc42873a847dcccc8fd678a58aa1c9707ec",
-   "sincronizado": "2026-12-01T00:27:50Z",
+   "commit": "c26467eb1345b96a91748ef2ce8c81ca683a2d7d",
+   "sincronizado": "2026-12-08T00:52:01Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "sin LICENSE",
    "con_skills": false,
-   "pushed_at": "2026-07-02T15:47:46Z",
+   "pushed_at": "2026-12-06T13:01:51Z",
    "archivada": null
   },
   "GraphBIM/speckle-mcp": {
    "commit": "a59e7bb3ae65b4a19c571bd53fe129304ac15255",
-   "sincronizado": "2026-12-01T00:27:50Z",
+   "sincronizado": "2026-12-08T00:52:02Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -548,7 +548,7 @@
   },
   "kaan36875/bim-quality-checker": {
    "commit": "0028a5fa08cf172735de8e6eaa75c5a16bc2897b",
-   "sincronizado": "2026-12-01T00:27:51Z",
+   "sincronizado": "2026-12-08T00:52:03Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -561,11 +561,11 @@
   "ndtramk19bk-tech/TramTools": {
    "estado": "error",
    "error": "No encontrado en GitHub: /repos/ndtramk19bk-tech/TramTools/git/trees/51d1a1dcf439de092663da8f9b64e942c7d6b825 (¿repositorio privado, renombrado o ref inexistente?)",
-   "sincronizado": "2026-12-01T00:27:53Z"
+   "sincronizado": "2026-12-08T00:52:05Z"
   },
   "TheBIMsider/DynaFetch": {
    "commit": "e9c7a6c0e358568b1ca9b97bac70d13263936a21",
-   "sincronizado": "2026-12-01T00:27:54Z",
+   "sincronizado": "2026-12-08T00:52:06Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -577,7 +577,7 @@
   },
   "autodesk-platform-services/aps-mcp-auth-examples": {
    "commit": "e6620846b2e7bfa7f2baf9493c917f359efd59da",
-   "sincronizado": "2026-12-01T00:27:55Z",
+   "sincronizado": "2026-12-08T00:52:06Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -588,20 +588,20 @@
    "archivada": null
   },
   "autodesk-platform-services/aps-mcp-app-example": {
-   "commit": "8b994df4a5c263c1b357784941723383f836a0c4",
-   "sincronizado": "2026-12-01T00:27:56Z",
+   "commit": "c0358e5f4bad14fea410a092a6483783d3228c70",
+   "sincronizado": "2026-12-08T00:52:07Z",
    "estado": "ok",
    "error": null,
-   "skills": 0,
+   "skills": 2,
    "modo": "api",
    "licencia": "sin LICENSE",
-   "con_skills": false,
-   "pushed_at": "2026-11-05T19:22:55Z",
+   "con_skills": true,
+   "pushed_at": "2026-12-03T20:26:36Z",
    "archivada": null
   },
   "antonhofstader/Civil3D-mcp-python-COM": {
    "commit": "af872ce626346ed697be251407300e25c789a6c4",
-   "sincronizado": "2026-12-01T00:27:57Z",
+   "sincronizado": "2026-12-08T00:52:08Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -613,7 +613,7 @@
   },
   "Sacred-G/Civil3D-mcp": {
    "commit": "9e437a3bab6df4ba13fabc2e909e138e8ac15896",
-   "sincronizado": "2026-12-01T00:27:58Z",
+   "sincronizado": "2026-12-08T00:52:09Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -624,20 +624,20 @@
    "archivada": null
   },
   "bldrs-ai/Share": {
-   "commit": "86f1be9a19812822b49ab253f1cfea0bf32c4ad8",
-   "sincronizado": "2026-12-01T00:27:59Z",
+   "commit": "173f96cb2f1c2e4f7db55c1d01c0a93ca2ec423c",
+   "sincronizado": "2026-12-08T00:52:10Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "AGPL-3.0",
    "con_skills": false,
-   "pushed_at": "2026-11-30T22:47:43Z",
+   "pushed_at": "2026-12-08T00:32:25Z",
    "archivada": null
   },
   "xBimTeam/XbimEssentials": {
    "commit": "e3c877712aeff39813219b9dd13383c266d07055",
-   "sincronizado": "2026-12-01T00:28:00Z",
+   "sincronizado": "2026-12-08T00:52:11Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -648,20 +648,20 @@
    "archivada": null
   },
   "DynamoDS/Dynamo": {
-   "commit": "9d1d56f0e9373684825ca2c5ce5ee665b41e205f",
-   "sincronizado": "2026-12-01T00:28:03Z",
+   "commit": "2bdc08108e93115905380d5163ceb478a3241d27",
+   "sincronizado": "2026-12-08T00:52:14Z",
    "estado": "ok",
    "error": null,
-   "skills": 13,
+   "skills": 17,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": true,
-   "pushed_at": "2026-11-25T19:58:32Z",
+   "pushed_at": "2026-12-03T17:16:12Z",
    "archivada": null
   },
   "datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT": {
    "commit": "c9283856f023decdf9674435ea3c1181035428d4",
-   "sincronizado": "2026-12-01T00:28:08Z",
+   "sincronizado": "2026-12-08T00:52:20Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -672,20 +672,20 @@
    "archivada": null
   },
   "datadrivenconstruction/OpenConstructionERP": {
-   "commit": "8ce44eb4b88f111133570b677797b22c95116a8e",
-   "sincronizado": "2026-12-01T00:28:10Z",
+   "commit": "6169e5cd775e0be3430a7ea795fa5e5d7569a448",
+   "sincronizado": "2026-12-08T00:52:22Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "AGPL-3.0",
    "con_skills": false,
-   "pushed_at": "2026-11-30T13:52:51Z",
+   "pushed_at": "2026-12-08T00:15:59Z",
    "archivada": null
   },
   "ErikFrits/EF-Tools": {
    "commit": "03ebdfada3f5190572e2928f2fbbf0c12dc0382a",
-   "sincronizado": "2026-12-01T00:28:12Z",
+   "sincronizado": "2026-12-08T00:52:23Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -697,7 +697,7 @@
   },
   "NeVeSpl/RevitDBExplorer": {
    "commit": "db3c4957efd658530836c67da324e5b059a47150",
-   "sincronizado": "2026-12-01T00:28:13Z",
+   "sincronizado": "2026-12-08T00:52:24Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -709,7 +709,7 @@
   },
   "lookup-foundation/RevitLookup": {
    "commit": "766aa41a3821b64befc0b81e3c6b164725b26e87",
-   "sincronizado": "2026-12-01T00:28:15Z",
+   "sincronizado": "2026-12-08T00:52:25Z",
    "estado": "ok",
    "error": null,
    "skills": 3,
@@ -721,7 +721,7 @@
   },
   "Nice3point/revit-api": {
    "commit": "f603b8e45d8dc720c2a0926a1df5bfd84af9ce57",
-   "sincronizado": "2026-12-01T00:28:22Z",
+   "sincronizado": "2026-12-08T00:52:32Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -733,7 +733,7 @@
   },
   "Nice3point/RevitExtensions": {
    "commit": "2a4378b1680fb050ee2b32ef088c3d10f11f2fe7",
-   "sincronizado": "2026-12-01T00:28:23Z",
+   "sincronizado": "2026-12-08T00:52:33Z",
    "estado": "ok",
    "error": null,
    "skills": 2,
@@ -745,7 +745,7 @@
   },
   "Nice3point/RevitLogging": {
    "commit": "055e39130152d72de805263ad09a1f15f2a999f1",
-   "sincronizado": "2026-12-01T00:28:24Z",
+   "sincronizado": "2026-12-08T00:52:34Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -757,7 +757,7 @@
   },
   "Nice3point/RevitUnit": {
    "commit": "add4ea0ed3ce9caa90b3f8982d72c1942ed1fae4",
-   "sincronizado": "2026-12-01T00:28:25Z",
+   "sincronizado": "2026-12-08T00:52:34Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -769,7 +769,7 @@
   },
   "Nice3point/RevitToolkit": {
    "commit": "b97b592b1d79aba972f1e1367e2f1440f8520ee3",
-   "sincronizado": "2026-12-01T00:28:26Z",
+   "sincronizado": "2026-12-08T00:52:35Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -780,20 +780,20 @@
    "archivada": null
   },
   "Nice3point/RevitTemplates": {
-   "commit": "d703757a01e2cde2eb5392cd59666e6b0e578cf6",
-   "sincronizado": "2026-12-01T00:28:27Z",
+   "commit": "f0294a535cd9d3d143cec96803d87e4a08081d0d",
+   "sincronizado": "2026-12-08T00:52:36Z",
    "estado": "ok",
    "error": null,
-   "skills": 2,
+   "skills": 0,
    "modo": "api",
    "licencia": "MIT",
-   "con_skills": true,
-   "pushed_at": "2026-10-15T18:02:58Z",
+   "con_skills": false,
+   "pushed_at": "2026-12-04T15:36:55Z",
    "archivada": null
   },
   "SVECS-BIM-AUTOMATION/csRevit-Framework": {
    "commit": "367e25dd1e3af0807565a30a426f806da0c7cae4",
-   "sincronizado": "2026-12-01T00:28:28Z",
+   "sincronizado": "2026-12-08T00:52:37Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -805,7 +805,7 @@
   },
   "gtalarico/revitpythonwrapper": {
    "commit": "e470536fae59978012af6d7a986df0dccb19c4f4",
-   "sincronizado": "2026-12-01T00:28:29Z",
+   "sincronizado": "2026-12-08T00:52:38Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -817,7 +817,7 @@
   },
   "BehiSecc/awesome-claude-skills": {
    "commit": "adf99015a0ad4dac11711c261f0f9b433e4215e7",
-   "sincronizado": "2026-12-01T00:28:30Z",
+   "sincronizado": "2026-12-08T00:52:38Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -829,7 +829,7 @@
   },
   "travisvn/awesome-claude-skills": {
    "commit": "1da55aa810f206d3fe2005e7e3989b15a275d942",
-   "sincronizado": "2026-12-01T00:28:31Z",
+   "sincronizado": "2026-12-08T00:52:39Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -840,32 +840,32 @@
    "archivada": null
   },
   "VoltAgent/awesome-agent-skills": {
-   "commit": "e299ea59dfc94372b4d779c1de4fe98424a27782",
-   "sincronizado": "2026-12-01T00:28:31Z",
+   "commit": "6a3d3a40155deeb34eaa7787d2f960e67171fbc3",
+   "sincronizado": "2026-12-08T00:52:39Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": false,
-   "pushed_at": "2026-11-29T12:06:42Z",
+   "pushed_at": "2026-12-07T15:21:12Z",
    "archivada": null
   },
   "hesreallyhim/awesome-claude-code": {
-   "commit": "2bdd3b835cbfb1dd7a28f7059fe9f0289cbae1d9",
-   "sincronizado": "2026-12-01T00:28:32Z",
+   "commit": "57563ae4344b3a9fabb07054f78661adebf72e41",
+   "sincronizado": "2026-12-08T00:52:40Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": false,
-   "pushed_at": "2026-12-01T00:23:43Z",
+   "pushed_at": "2026-12-08T00:16:17Z",
    "archivada": null
   },
   "VoltAgent/awesome-claude-code-subagents": {
    "commit": "ed74d115b7fb7026a22a4f816a8e3250f425e3b4",
-   "sincronizado": "2026-12-01T00:28:33Z",
+   "sincronizado": "2026-12-08T00:52:40Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -877,7 +877,7 @@
   },
   "ComposioHQ/awesome-claude-skills": {
    "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
-   "sincronizado": "2026-12-01T00:28:34Z",
+   "sincronizado": "2026-12-08T00:52:41Z",
    "estado": "ok",
    "error": null,
    "skills": 864,
@@ -888,20 +888,20 @@
    "archivada": null
   },
   "shanraisshan/claude-code-best-practice": {
-   "commit": "a50813df3752ce890adf524c9698fe4306460105",
-   "sincronizado": "2026-12-01T00:28:35Z",
+   "commit": "cd883db45fdb36de34083c4f2f96b2e22ef7fbb8",
+   "sincronizado": "2026-12-08T00:52:42Z",
    "estado": "ok",
    "error": null,
    "skills": 9,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-30T06:34:04Z",
+   "pushed_at": "2026-12-07T06:33:27Z",
    "archivada": null
   },
   "IBM/mcp": {
    "commit": "a6b8c9c82a5504dd6240d2e9658622ea0f2ea757",
-   "sincronizado": "2026-12-01T00:28:36Z",
+   "sincronizado": "2026-12-08T00:52:43Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -912,32 +912,32 @@
    "archivada": null
   },
   "github/github-mcp-server": {
-   "commit": "1a3b6a7a9151343200f3566ac24ea5db29f7319e",
-   "sincronizado": "2026-12-01T00:28:37Z",
+   "commit": "0f01201313c2858dd127010aa04262747054463c",
+   "sincronizado": "2026-12-08T00:52:44Z",
    "estado": "ok",
    "error": null,
    "skills": 18,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-27T12:59:00Z",
+   "pushed_at": "2026-12-04T13:47:11Z",
    "archivada": null
   },
   "microsoft/playwright-mcp": {
-   "commit": "5acc195d2e4ebb9283d3465e765082bbb7a6544c",
-   "sincronizado": "2026-12-01T00:28:38Z",
+   "commit": "24f972d84083d56f87e95e41cf7dfa617b76f8a0",
+   "sincronizado": "2026-12-08T00:52:44Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "Apache-2.0",
    "con_skills": false,
-   "pushed_at": "2026-11-30T10:46:02Z",
+   "pushed_at": "2026-12-07T22:20:55Z",
    "archivada": null
   },
   "google/mcp": {
    "commit": "9ebafd607afdc06245323756a07221df23790a93",
-   "sincronizado": "2026-12-01T00:28:39Z",
+   "sincronizado": "2026-12-08T00:52:45Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -948,44 +948,44 @@
    "archivada": null
   },
   "microsoft/mcp": {
-   "commit": "81f929b19ca6abda035b164ba66b19dc5dbaaf81",
-   "sincronizado": "2026-12-01T00:28:40Z",
+   "commit": "cb39a4479372ee23a5b5b4cf56300b09d194e999",
+   "sincronizado": "2026-12-08T00:52:46Z",
    "estado": "ok",
    "error": null,
    "skills": 7,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-12-01T00:22:31Z",
+   "pushed_at": "2026-12-08T00:31:04Z",
    "archivada": null
   },
   "f/prompts.chat": {
-   "commit": "9dcaad28b1b4d6cbb4921d27c9c3f669e73d07a8",
-   "sincronizado": "2026-12-01T00:28:41Z",
+   "commit": "7a507fe29baa092ccf620a97fbda2fbb10e840b9",
+   "sincronizado": "2026-12-08T00:52:46Z",
    "estado": "ok",
    "error": null,
    "skills": 4,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-30T03:15:11Z",
+   "pushed_at": "2026-12-04T08:44:40Z",
    "archivada": null
   },
   "colbymchenry/codegraph": {
-   "commit": "1dd70eb2f9987e2110f8962557f467f6107a94ae",
-   "sincronizado": "2026-12-01T00:28:42Z",
+   "commit": "2571b3d11a82e945527ae2138d3f8ffa0cd89267",
+   "sincronizado": "2026-12-08T00:52:47Z",
    "estado": "ok",
    "error": null,
    "skills": 2,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-30T15:08:57Z",
+   "pushed_at": "2026-12-05T11:45:23Z",
    "archivada": null
   },
   "Egonex-AI/Understand-Anything": {
    "commit": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
-   "sincronizado": "2026-12-01T00:28:43Z",
+   "sincronizado": "2026-12-08T00:52:48Z",
    "estado": "ok",
    "error": null,
    "skills": 9,
@@ -996,80 +996,80 @@
    "archivada": null
   },
   "langgenius/dify": {
-   "commit": "e2c17355cbd891c2d9023f06baece7172b1facd4",
-   "sincronizado": "2026-12-01T00:28:46Z",
+   "commit": "9e68d3a6fb26094cca900a9ed2df1bbbc5f23e5a",
+   "sincronizado": "2026-12-08T00:52:50Z",
    "estado": "ok",
    "error": null,
-   "skills": 6,
+   "skills": 8,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-30T14:55:40Z",
+   "pushed_at": "2026-12-08T00:26:13Z",
    "archivada": null
   },
   "Significant-Gravitas/AutoGPT": {
-   "commit": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
-   "sincronizado": "2026-12-01T00:28:47Z",
+   "commit": "835eab3dfedacd392c73bd48cbdee6ef4187d926",
+   "sincronizado": "2026-12-08T00:52:51Z",
    "estado": "ok",
    "error": null,
    "skills": 13,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": true,
-   "pushed_at": "2026-11-26T07:30:56Z",
+   "pushed_at": "2026-12-02T12:04:23Z",
    "archivada": null
   },
   "NousResearch/hermes-agent": {
-   "commit": "231f45b0325be2a7aed91a69711ba6873cef64cd",
-   "sincronizado": "2026-12-01T00:28:50Z",
+   "commit": "a2176f2e679cfd6051f0468d05490efae631b8c7",
+   "sincronizado": "2026-12-08T00:52:53Z",
    "estado": "ok",
    "error": null,
    "skills": 185,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-30T23:41:25Z",
+   "pushed_at": "2026-12-08T00:38:30Z",
    "archivada": null
   },
   "Alishahryar1/free-claude-code": {
-   "commit": "63490e560fa1439b8297bfab8a8d22256c92708c",
-   "sincronizado": "2026-12-01T00:28:51Z",
+   "commit": "c75de5aef096828c8f7bf93b3155c9942cb279a0",
+   "sincronizado": "2026-12-08T00:52:54Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
    "modo": "api",
    "licencia": "NOASSERTION",
    "con_skills": false,
-   "pushed_at": "2026-11-30T11:54:48Z",
+   "pushed_at": "2026-12-07T09:19:36Z",
    "archivada": null
   },
   "asgeirtj/system_prompts_leaks": {
-   "commit": "6a053c2e4706d9df92b08a090fd8150ba87c56ae",
-   "sincronizado": "2026-12-01T00:28:52Z",
+   "commit": "dc6d947062e54edc7f6859d51c61183ba31a0f85",
+   "sincronizado": "2026-12-08T00:52:55Z",
    "estado": "ok",
    "error": null,
-   "skills": 278,
+   "skills": 283,
    "modo": "api",
    "licencia": "CC0-1.0",
    "con_skills": true,
-   "pushed_at": "2026-11-29T01:44:49Z",
+   "pushed_at": "2026-12-07T05:37:01Z",
    "archivada": null
   },
   "diegosouzapw/OmniRoute": {
-   "commit": "cc595e50e1186e5024cd33fe43d7a7ef8b4375dd",
-   "sincronizado": "2026-12-01T00:28:55Z",
+   "commit": "875a39219b07748f596906745f39dec5a7018da6",
+   "sincronizado": "2026-12-08T00:52:58Z",
    "estado": "ok",
    "error": null,
    "skills": 53,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-30T17:45:40Z",
+   "pushed_at": "2026-12-08T00:11:57Z",
    "archivada": null
   },
   "affaan-m/ECC": {
    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
-   "sincronizado": "2026-12-01T00:28:57Z",
+   "sincronizado": "2026-12-08T00:52:59Z",
    "estado": "ok",
    "error": null,
    "skills": 1089,
@@ -1080,20 +1080,20 @@
    "archivada": null
   },
   "morluto/rea": {
-   "commit": "87dcb534ba4f684c98a93333a4388e849a66025e",
-   "sincronizado": "2026-12-01T00:28:59Z",
+   "commit": "7f02d0fb16622be16cb0625217fe8e78bf85ac7a",
+   "sincronizado": "2026-12-08T00:53:01Z",
    "estado": "ok",
    "error": null,
-   "skills": 6,
+   "skills": 8,
    "modo": "api",
    "licencia": "MIT",
    "con_skills": true,
-   "pushed_at": "2026-11-30T23:25:55Z",
+   "pushed_at": "2026-12-08T00:52:18Z",
    "archivada": null
   },
   "arduino/Arduino": {
    "commit": "a0df6e0e83b652c72bc78b0a1376c54d6ebc3bee",
-   "sincronizado": "2026-12-01T00:29:01Z",
+   "sincronizado": "2026-12-08T00:53:01Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1105,7 +1105,7 @@
   },
   "ybayle/awesome-deep-learning-music": {
    "commit": "2059f5f72c05f0cc9c522503772011c17c62acaf",
-   "sincronizado": "2026-12-01T00:29:02Z",
+   "sincronizado": "2026-12-08T00:53:02Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1117,7 +1117,7 @@
   },
   "sindresorhus/KeyboardShortcuts": {
    "commit": "772133d9dbe800fdac0473226822994c5c162c58",
-   "sincronizado": "2026-12-01T00:29:03Z",
+   "sincronizado": "2026-12-08T00:53:03Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1129,7 +1129,7 @@
   },
   "storytold/RuntimeAudioImporter": {
    "commit": "2ecfcee44daccc6dcffd7533f7455fa2f5498c33",
-   "sincronizado": "2026-12-01T00:29:03Z",
+   "sincronizado": "2026-12-08T00:53:03Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1141,7 +1141,7 @@
   },
   "storytold/LiveScan3D": {
    "commit": "a65c5ab9b80efda7176e817930668086545c2072",
-   "sincronizado": "2026-12-01T00:29:04Z",
+   "sincronizado": "2026-12-08T00:53:04Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1153,7 +1153,7 @@
   },
   "ccfc140830-cyber/get-shit-done": {
    "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815",
-   "sincronizado": "2026-12-01T00:29:06Z",
+   "sincronizado": "2026-12-08T00:53:05Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -1165,7 +1165,7 @@
   },
   "ccfc140830-cyber/Revit.Build.Tasks": {
    "commit": "2b5ccbda55db321c79c9cf0a0674c7186a77af53",
-   "sincronizado": "2026-12-01T00:29:07Z",
+   "sincronizado": "2026-12-08T00:53:06Z",
    "estado": "ok",
    "error": null,
    "skills": 0,
@@ -13982,9 +13982,9 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "5654657d184f76a77fb1f0fcf155e717180c967b",
-   "archivos": 28,
-   "bytes": 185350,
+   "sig": "8c624fc08eae88fd9ca749adb678196693f274a4",
+   "archivos": 30,
+   "bytes": 189530,
    "files": [
     [
      "SKILL.md",
@@ -14083,13 +14083,13 @@
     ],
     [
      "scripts/generate-tokens.cjs",
-     "73cc7d7ae98a3d053d618a1ae1756a025510b407",
-     4968
+     "6c631e24a021e55536bde683d3bf60764bd68195",
+     5946
     ],
     [
      "scripts/html-token-validator.py",
-     "404cfadbf819abd3358e05a3ef536554709ef3b1",
-     13219
+     "1d709a0254dd3fc00d3cc42acd02fd87ba94c64c",
+     13178
     ],
     [
      "scripts/search-slides.py",
@@ -14105,6 +14105,16 @@
      "scripts/slide_search_core.py",
      "0c98e85baad80db673f2b74317a40a3cb5fd47b8",
      14756
+    ],
+    [
+     "scripts/tests/test_generate_tokens.py",
+     "2089f3a6d1e876d8d7e046187106bfd480a3fffa",
+     2227
+    ],
+    [
+     "scripts/tests/test_html_token_validator.py",
+     "a31b43f72258620a42739895a21c1c02eff0fa98",
+     774
     ],
     [
      "scripts/tests/test_utf8_io.py",
@@ -14123,14 +14133,14 @@
     ],
     [
      "templates/design-tokens-starter.json",
-     "0c775e87ec1f5ec2ba863cdb764f95328c411aac",
-     7184
+     "3ba6d12f8d0681436897d5d76c3a94d0375325fa",
+     7426
     ]
    ],
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-12-01T00:27:14Z"
+   "cambio_ts": "2026-12-08T00:51:34Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|.claude/skills/slides",
@@ -14191,9 +14201,9 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "fe5e5bbed21aed75132e6bab10d0035387a525d1",
+   "sig": "f959e433cb96f4cd3d83cd8b96e2f050f5f47c4c",
    "archivos": 98,
-   "bytes": 5764189,
+   "bytes": 5768816,
    "files": [
     [
      "LICENSE.txt",
@@ -14657,8 +14667,8 @@
     ],
     [
      "scripts/shadcn_add.py",
-     "4b7c82f53310ff97b2d4b3d64a6fae2b6bdf5779",
-     9588
+     "445e17c18128575a7377661cedb06a843c4e2e0e",
+     10988
     ],
     [
      "scripts/tailwind_config_gen.py",
@@ -14677,8 +14687,8 @@
     ],
     [
      "scripts/tests/test_shadcn_add.py",
-     "dbbbce64babbfef83d5f8d467f30d5f28faf8fb4",
-     10788
+     "d934e0716fd305761fd0fdf05c6621f263bc6c55",
+     14015
     ],
     [
      "scripts/tests/test_tailwind_config_gen.py",
@@ -14689,7 +14699,7 @@
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-12-01T00:27:14Z"
+   "cambio_ts": "2026-12-08T00:51:34Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|.claude/skills/ui-ux-pro-max",
@@ -14701,14 +14711,14 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": false,
-   "sig": "cf2d734620638f8dad6f4dae0812ecffba4c3538",
-   "archivos": 83,
-   "bytes": 3787154,
+   "sig": "20a7272b4a40c023bc8628ae8f00fc8dcf4a6496",
+   "archivos": 89,
+   "bytes": 3837287,
    "files": [
     [
      "SKILL.md",
-     "64366d50b96911a3d9f29d898371fa4b29d28c3e",
-     17960
+     "ba697093a63f4831d08e3fa09203592125e17d9b",
+     18121
     ],
     [
      "data/app-interface.csv",
@@ -14922,18 +14932,18 @@
     ],
     [
      "scripts/core.py",
-     "1b3f1b019a24431ff1222f4d82ef362d6415078d",
-     46654
+     "0d42309961cdd3fb9c34f91bfcc16f40f265c5d8",
+     52301
     ],
     [
      "scripts/design_system.py",
-     "f9ab78836ec65a0aa11d26777f17d26ff8bdf759",
-     81918
+     "0cc16f32d67379d357dbd6c41a476c244b0bf9dd",
+     95399
     ],
     [
      "scripts/preview.py",
-     "796870d616d70c0c59c025966848b43a0af655dc",
-     20012
+     "c36aabdea4ea0589b031baa8480c1eb575af1f97",
+     20602
     ],
     [
      "scripts/reasoning_contract.py",
@@ -14942,8 +14952,8 @@
     ],
     [
      "scripts/search.py",
-     "e11ee8af1d856cfb3e655b38ac777bd5372f5159",
-     14207
+     "68136831f981fed7aa154ebd05b23c21a2b43647",
+     15997
     ],
     [
      "scripts/tests/fixtures/catalogs/google-api.json",
@@ -15007,13 +15017,18 @@
     ],
     [
      "scripts/tests/fixtures/relevance-thresholds.json",
-     "035472b1fbe4ba8dcd28b28224b88fc2eede5ded",
+     "4253defc5fe0b5ee1203c5b22e5787c9e4f4c79e",
      6103
     ],
     [
      "scripts/tests/test_ambient_motion.py",
      "0f0a61d684ff83c6dda2a31804245d0da8d828e4",
      5234
+    ],
+    [
+     "scripts/tests/test_ansi_display_width.py",
+     "832e55420645acc37f21271b274dc711755d3508",
+     3536
     ],
     [
      "scripts/tests/test_catalog_refresh.py",
@@ -15024,6 +15039,16 @@
      "scripts/tests/test_catalog_summary_line_endings.py",
      "056c8e5e7d8ba69c87c31c8ad7bcd32ca3d7223c",
      2947
+    ],
+    [
+     "scripts/tests/test_chinese_script_locale.py",
+     "a9b2f2f94b11630f71763330031d7901febe7e35",
+     4515
+    ],
+    [
+     "scripts/tests/test_cjk_search_aliases.py",
+     "c83c70378853bbfa4d4c0f4a5e46c0a89b59174a",
+     2644
     ],
     [
      "scripts/tests/test_core.py",
@@ -15041,14 +15066,19 @@
      19513
     ],
     [
+     "scripts/tests/test_design_system_density.py",
+     "8dd616430b653579bd01902fb529481a4ca3b369",
+     4609
+    ],
+    [
      "scripts/tests/test_design_system_mode.py",
-     "883666dccc42930a5a400bd0f37856b17da47817",
-     10314
+     "52cb20ea559d17bac4596b96fd5cc863efdc93be",
+     13150
     ],
     [
      "scripts/tests/test_design_system_preview.py",
-     "219dddc1e12f92454e6273cecd98eb11967aecff",
-     11164
+     "20f6112d4c547da35b57e5f70ad527da7448e604",
+     11813
     ],
     [
      "scripts/tests/test_design_system_stack.py",
@@ -15059,6 +15089,11 @@
      "scripts/tests/test_design_system_tokens.py",
      "d2724de3c20353afe918cb5b0c9e25e3e857355d",
      13259
+    ],
+    [
+     "scripts/tests/test_detect_page_type.py",
+     "5032c8cb5ef1e64d76d306efaa12f269e557ed0c",
+     828
     ],
     [
      "scripts/tests/test_form_error_handling.py",
@@ -15092,8 +15127,13 @@
     ],
     [
      "scripts/tests/test_rtl_support.py",
-     "91f3967261d5127437a6b4acbf54c09e567e424e",
-     11945
+     "511934d3a0040bc7a4a223a66229f170d4f2b0e6",
+     16432
+    ],
+    [
+     "scripts/tests/test_search_cli_options.py",
+     "9e4d7ed1d011f6b97ccbe34b74c3bd3cf0d7aa7f",
+     4360
     ],
     [
      "scripts/tests/test_skill_script_paths.py",
@@ -15124,7 +15164,7 @@
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-12-01T00:27:14Z"
+   "cambio_ts": "2026-12-08T00:51:34Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|cli/assets/skills/banner-design",
@@ -15500,9 +15540,9 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": true,
-   "sig": "5654657d184f76a77fb1f0fcf155e717180c967b",
-   "archivos": 28,
-   "bytes": 185350,
+   "sig": "8c624fc08eae88fd9ca749adb678196693f274a4",
+   "archivos": 30,
+   "bytes": 189530,
    "files": [
     [
      "SKILL.md",
@@ -15601,13 +15641,13 @@
     ],
     [
      "scripts/generate-tokens.cjs",
-     "73cc7d7ae98a3d053d618a1ae1756a025510b407",
-     4968
+     "6c631e24a021e55536bde683d3bf60764bd68195",
+     5946
     ],
     [
      "scripts/html-token-validator.py",
-     "404cfadbf819abd3358e05a3ef536554709ef3b1",
-     13219
+     "1d709a0254dd3fc00d3cc42acd02fd87ba94c64c",
+     13178
     ],
     [
      "scripts/search-slides.py",
@@ -15623,6 +15663,16 @@
      "scripts/slide_search_core.py",
      "0c98e85baad80db673f2b74317a40a3cb5fd47b8",
      14756
+    ],
+    [
+     "scripts/tests/test_generate_tokens.py",
+     "2089f3a6d1e876d8d7e046187106bfd480a3fffa",
+     2227
+    ],
+    [
+     "scripts/tests/test_html_token_validator.py",
+     "a31b43f72258620a42739895a21c1c02eff0fa98",
+     774
     ],
     [
      "scripts/tests/test_utf8_io.py",
@@ -15641,14 +15691,14 @@
     ],
     [
      "templates/design-tokens-starter.json",
-     "0c775e87ec1f5ec2ba863cdb764f95328c411aac",
-     7184
+     "3ba6d12f8d0681436897d5d76c3a94d0375325fa",
+     7426
     ]
    ],
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-12-01T00:27:14Z"
+   "cambio_ts": "2026-12-08T00:51:34Z"
   },
   {
    "id": "nextlevelbuilder/ui-ux-pro-max-skill|cli/assets/skills/slides",
@@ -15709,9 +15759,9 @@
    "cat": "Diseño UI/UX y marca",
    "alc": "fuera",
    "dup": true,
-   "sig": "411c203796aa944cf1ca4fc3f3eb6e60738c985d",
+   "sig": "ad19d139b8e25ea0d22b0c83ab9559a9768c7fce",
    "archivos": 16,
-   "bytes": 180222,
+   "bytes": 184849,
    "files": [
     [
      "LICENSE.txt",
@@ -15765,8 +15815,8 @@
     ],
     [
      "scripts/shadcn_add.py",
-     "4b7c82f53310ff97b2d4b3d64a6fae2b6bdf5779",
-     9588
+     "445e17c18128575a7377661cedb06a843c4e2e0e",
+     10988
     ],
     [
      "scripts/tailwind_config_gen.py",
@@ -15785,8 +15835,8 @@
     ],
     [
      "scripts/tests/test_shadcn_add.py",
-     "dbbbce64babbfef83d5f8d467f30d5f28faf8fb4",
-     10788
+     "d934e0716fd305761fd0fdf05c6621f263bc6c55",
+     14015
     ],
     [
      "scripts/tests/test_tailwind_config_gen.py",
@@ -15797,7 +15847,7 @@
    "origen": "activa",
    "cambio": "modificada",
    "irregulares": 0,
-   "cambio_ts": "2026-12-01T00:27:14Z"
+   "cambio_ts": "2026-12-08T00:51:34Z"
   },
   {
    "id": "sonomirco/aec-data-model-mcp-skill|skills/aps-assistant",
@@ -16508,20 +16558,20 @@
    "cat": "Sin categoría",
    "alc": "en",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "caf069cccd9f7a1a20f7f2e79b769ebbae5e5898",
+   "cambio": "modificada",
+   "sig": "74c8f4da615ac4a5c0833f5ca3f790472e852e31",
    "files": [
     [
      "SKILL.md",
-     "dc9a2fe4c79577e2cb2b969d5e1639c696f40e37",
-     3518
+     "ff662877a2a0836680fb0964fcd324387ff11861",
+     4363
     ]
    ],
    "archivos": 1,
-   "bytes": 3518,
+   "bytes": 4363,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:19:27Z"
+   "cambio_ts": "2026-12-08T00:52:14Z"
   },
   {
    "id": "DynamoDS/Dynamo|.claude/skills/dynamo-onboarding",
@@ -16833,7 +16883,7 @@
    "cat": "Análisis y validación BIM",
    "alc": "en",
    "dup": false,
-   "cambio": "nueva",
+   "cambio": "retirada",
    "sig": "03af606e69dac26dd1fc7259f86c44f4474b68dd",
    "files": [
     [
@@ -16845,8 +16895,8 @@
    "archivos": 1,
    "bytes": 9024,
    "irregulares": 0,
-   "origen": "activa",
-   "cambio_ts": "2026-11-16T21:19:55Z"
+   "origen": "retirada",
+   "cambio_ts": "2026-12-08T00:52:36Z"
   },
   {
    "id": "Nice3point/RevitTemplates|.agents/skills/revit-templates-sdk",
@@ -16858,7 +16908,7 @@
    "cat": "Análisis y validación BIM",
    "alc": "en",
    "dup": false,
-   "cambio": "nueva",
+   "cambio": "retirada",
    "sig": "ee007b3058af92dd87fa77bb8c80bc7a4a5f34d3",
    "files": [
     [
@@ -16870,8 +16920,8 @@
    "archivos": 1,
    "bytes": 8945,
    "irregulares": 0,
-   "origen": "activa",
-   "cambio_ts": "2026-11-16T21:19:55Z"
+   "origen": "retirada",
+   "cambio_ts": "2026-12-08T00:52:36Z"
   },
   {
    "id": "ComposioHQ/awesome-claude-skills|competitive-ads-extractor",
@@ -40288,20 +40338,20 @@
    "cat": "Sin categoría",
    "alc": "soporte",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "49f31c07e419f500a766de10b77ee4f6edcc6d8c",
+   "cambio": "modificada",
+   "sig": "0f7145867d10f6f912ff64f6a6c81c7076a0b4f3",
    "files": [
     [
      "SKILL.md",
-     "5c88f24eba9a0f4e78a7fed3c18fb2c86b9c7b1d",
-     5882
+     "7834679c9efddf7f549178a7d3396a98a58f8515",
+     6492
     ]
    ],
    "archivos": 1,
-   "bytes": 5882,
+   "bytes": 6492,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:25Z"
+   "cambio_ts": "2026-12-08T00:52:44Z"
   },
   {
    "id": "github/github-mcp-server|pkg/skills/catalog/skills/project-planning",
@@ -40558,8 +40608,8 @@
    "cat": "Sin categoría",
    "alc": "soporte",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "ab255e9d9bf2800a6202fd431b16bd384f16a1d7",
+   "cambio": "modificada",
+   "sig": "28e2fab82fe6eec1c2e5f2291ebc02a54ed064c3",
    "files": [
     [
      "SKILL.md",
@@ -40573,25 +40623,25 @@
     ],
     [
      "references/payloads.md",
-     "75997d25c21c621b2a941a37cfc9a40a487ca3b4",
-     14690
+     "6c6a92578c71ffbfdfe1af52c60c6ec238076bd5",
+     14949
     ],
     [
      "references/tools.md",
-     "7750c85a6a5c9bb94292449ac7e9840e0da0c169",
-     16539
+     "e9aa93512304df36aee7a5ccda87d5283ee2e500",
+     16662
     ],
     [
      "references/workflows.md",
-     "ddb097eafbcf7b3c0f32409aaca7fa365cfdf0e1",
-     14761
+     "4c0834d56b3ace6234a73e555e833563b67fa054",
+     15048
     ]
    ],
    "archivos": 5,
-   "bytes": 94512,
+   "bytes": 95181,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:30Z"
+   "cambio_ts": "2026-12-08T00:52:46Z"
   },
   {
    "id": "microsoft/mcp|.github/skills/mcp-code-reviewer",
@@ -40733,18 +40783,18 @@
    "repo": "microsoft/mcp",
    "dir": "tools/Azure.Mcp.Tools.AzureBackup/skills/azurebackup-telemetry-report",
    "name": "azurebackup-telemetry-report",
-   "en": "Generate weekly telemetry reports and customer adoption reports for Azure Backup MCP tools. Runs KQL queries against the Kusto telemetry cluster, analyzes error patterns with 3-way classification (Customer/Azure Service/MCP Tool Bug), identifies customers via P360/C360 cross-cluster joins, compares week-over-week metrics, correlates with merged PRs and releases, and produces an Outlook-compatible HTML report. USE WHEN: weekly telemetry report, Azure Backup MCP telemetry, error analysis, telemetry bugs, weekly report, MCP tool success rate, backup telemetry, error classification, customer usage report, who is using Azure Backup MCP, backup adoption, customer report.",
+   "en": "Generate weekly telemetry reports and customer adoption reports for Azure Backup MCP tools. Runs KQL queries against the Kusto telemetry cluster, analyzes error patterns with 3-way classification (Customer/Azure Service/MCP Tool Bug), identifies customers via P360 cross-cluster joins, compares week-over-week metrics, correlates with merged PRs and releases, and produces an Outlook-compatible HTML report. USE WHEN: weekly telemetry report, Azure Backup MCP telemetry, error analysis, telemetry bugs, weekly report, MCP tool success rate, backup telemetry, error classification, customer usage report, who is using Azure Backup MCP, backup adoption, customer report.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "soporte",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "c12c19cae42eff626797e716aa36c5e519ad7ba6",
+   "cambio": "modificada",
+   "sig": "670cb6647f4cac3e73276b2407f2f978489c8b75",
    "files": [
     [
      "SKILL.md",
-     "dcbfadb0a4e595da6fa055f17e81e75d8226ab33",
-     13010
+     "b04523a4fb7842e647f522d554a800891d9103c2",
+     13047
     ],
     [
      "assets/report-template.html",
@@ -40753,8 +40803,8 @@
     ],
     [
      "references/kql-customer-queries.md",
-     "8324e750e7dd0ae6fa8c9ed5107cf4dd7c8db71e",
-     7022
+     "b1f754bf3154640bd274027ada885993877b5e34",
+     7476
     ],
     [
      "references/kql-queries.md",
@@ -40763,10 +40813,10 @@
     ]
    ],
    "archivos": 4,
-   "bytes": 38196,
+   "bytes": 38687,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:30Z"
+   "cambio_ts": "2026-12-08T00:52:46Z"
   },
   {
    "id": "f/prompts.chat|.windsurf/skills/book-translation",
@@ -41463,20 +41513,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "3517e647870156a007a9483829c672fba12c3208",
+   "cambio": "modificada",
+   "sig": "64f383f91aec65ee988c2d7ee6f731f2cfc3f9b6",
    "files": [
     [
      "SKILL.md",
-     "dacd0b5b360f37c0c67156a125624f1d75e00ee7",
-     2755
+     "0f5a721df44fc27ce551ae90d7483838efe931f2",
+     3075
     ]
    ],
    "archivos": 1,
-   "bytes": 2755,
+   "bytes": 3075,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:36Z"
+   "cambio_ts": "2026-12-08T00:52:50Z"
   },
   {
    "id": "langgenius/dify|e2e/fixtures/test-materials/e2e-summary-skill",
@@ -41508,18 +41558,18 @@
    "repo": "langgenius/dify",
    "dir": "skills/difyctl",
    "name": "difyctl",
-   "en": "Operate a Dify server through difyctl: find and run any operation, and build, test, publish and change Workflow and Chatflow apps. Use when the task involves difyctl, a Dify server, or Dify apps.",
+   "en": "Operate a Dify server, through the dify_* MCP tools when they are available and through difyctl otherwise: find and run any operation, and build, test, publish and change Workflow and Chatflow apps. Use when the task involves Dify apps, a Dify server, the dify_find / dify_read / dify_write tools, or difyctl.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "8aadbed5f778d236a1f6b1e47f9c261d91d802ea",
+   "cambio": "modificada",
+   "sig": "60bffb2d32e8e060391da46b71d14ba342771319",
    "files": [
     [
      "SKILL.md",
-     "9b5497a5c8fb59d0d291a5e841704f2a3ef80c89",
-     2714
+     "848cfbff36130212b8eafd494cc738d4c75bd30a",
+     3339
     ],
     [
      "references/build-workflow.md",
@@ -41557,6 +41607,11 @@
      2824
     ],
     [
+     "references/mcp.md",
+     "e6cd5c617099ecc44169b204f2e9cbbd75408fc3",
+     4522
+    ],
+    [
      "references/operations.md",
      "00f42d457c381707ed15d8b8f9c8f6aad760a27b",
      3503
@@ -41577,11 +41632,11 @@
      2991
     ]
    ],
-   "archivos": 12,
-   "bytes": 35349,
+   "archivos": 13,
+   "bytes": 40496,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:36Z"
+   "cambio_ts": "2026-12-08T00:52:50Z"
   },
   {
    "id": "langgenius/dify|.agents/skills/frontend-testing",
@@ -41593,20 +41648,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "9c2b43cc8dd3fa0bece55282c7fc31d7cd9015c8",
+   "cambio": "modificada",
+   "sig": "aac392358f1e256274e2e34887fcad6405880498",
    "files": [
     [
      "SKILL.md",
-     "3e1ca6833cc36bd678658f6fabf2b3d3f125081e",
-     966
+     "959e9446318bf4058a61d38a32a7427bb31c8660",
+     1013
     ]
    ],
    "archivos": 1,
-   "bytes": 966,
+   "bytes": 1013,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:36Z"
+   "cambio_ts": "2026-12-08T00:52:50Z"
   },
   {
    "id": "langgenius/dify|.agents/skills/how-to-write-component",
@@ -41619,27 +41674,27 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "c13dfb38005e4445c20282f7832baef7771c2b66",
+   "sig": "4249dd35f4ab7c0014bdb9f33a90aa058c12644b",
    "files": [
     [
      "SKILL.md",
-     "fe407b123ebd029309a1596a7d2b3b725bd414a3",
-     2502
+     "1f6b80f8d0a58f561914ae8b8e70a1cf8c11a351",
+     2801
     ],
     [
      "references/data.md",
-     "6fb5eeee92b224aa1136b04a83766aca92ed8655",
-     6821
+     "9ffebc1edaf47ffe5bd773b4356666b6680de16a",
+     6912
     ],
     [
      "references/interactions.md",
-     "0ecb56946395f2dd6a6c2d877166e7f4f1f0661a",
-     3207
+     "2604cd85ef9c9f7ec5d8d0cdf286e37a2e4bef17",
+     3229
     ],
     [
      "references/ownership.md",
-     "a72d93f0cf9b2ac9001f48f819c0a05b092d48e0",
-     5236
+     "d47454622dd2b07158d4b0a620008b5399df5dbd",
+     5230
     ],
     [
      "references/runtime.md",
@@ -41648,15 +41703,15 @@
     ],
     [
      "references/state.md",
-     "e1536aac3d46b6e23e9c514dd1583206707d3a02",
-     4551
+     "9860e552d317c8bbfc75941355869dbb96b5fa76",
+     4595
     ]
    ],
    "archivos": 6,
-   "bytes": 24294,
+   "bytes": 24744,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:46Z"
+   "cambio_ts": "2026-12-08T00:52:50Z"
   },
   {
    "id": "langgenius/dify|.agents/skills/e2e-cucumber-playwright",
@@ -44064,7 +44119,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "4f1f72b9f0373bd3c3d28c6b49caecf9a2d21de8",
+   "sig": "c468262b7b48c996d3525e5faf458492f6c48ab9",
    "files": [
     [
      "SKILL.md",
@@ -44138,8 +44193,8 @@
     ],
     [
      "scripts/run_workflow.py",
-     "db1c325fba9822f4d930c6c407f4c2384f3d629f",
-     31635
+     "33e83e0bc8d99e4ed7f47fc859a6e83253b6d3f1",
+     31619
     ],
     [
      "scripts/ws_monitor.py",
@@ -44233,10 +44288,10 @@
     ]
    ],
    "archivos": 33,
-   "bytes": 290844,
+   "bytes": 290828,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:50Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/creative/dream-loop",
@@ -44668,8 +44723,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "e8a84d72afc56220031cea6f332831bad913d51a",
+   "cambio": "modificada",
+   "sig": "a915504160e5502e4b3d0a7fd6183b69f69bf3bf",
    "files": [
     [
      "SKILL.md",
@@ -44683,8 +44738,8 @@
     ],
     [
      "templates/donut-orbit.html",
-     "fa1d7acae7482548b401a79b88b874fd69680faf",
-     53211
+     "415bab10d6304dd8b19cc1e9c45d20a6b16935e1",
+     52484
     ],
     [
      "templates/hello-orb-flow.html",
@@ -44693,10 +44748,10 @@
     ]
    ],
    "archivos": 4,
-   "bytes": 81082,
+   "bytes": 80355,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:41Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/creative/pixel-art",
@@ -44958,13 +45013,13 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "7072220099c9a0aff5410dde3a9ef17a29083c22",
+   "cambio": "modificada",
+   "sig": "f9e4239f30b9eb3b3a9b9d8e316d802933a0a31c",
    "files": [
     [
      "SKILL.md",
-     "4b7492192996675e8e2e3990d4fd4ed7b688dfb4",
-     13893
+     "13ce0d7ecee15f27de050388116ea56fb3710227",
+     14027
     ],
     [
      "references/advanced-workflows.md",
@@ -44973,8 +45028,8 @@
     ],
     [
      "references/pitfalls.md",
-     "a0b0165856fb5980c65da316d844b0ebfda47d03",
-     17635
+     "9d29ee49134e9d3d600bc32a61dcc52593e2bfd3",
+     17663
     ],
     [
      "references/recipes.md",
@@ -44993,10 +45048,10 @@
     ]
    ],
    "archivos": 6,
-   "bytes": 87379,
+   "bytes": 87541,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:41Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/devops/docker-management",
@@ -45249,7 +45304,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "fdfc224e92972eb7b6d687a32fcbd1960a927fa2",
+   "sig": "5d436cbe679c8bac1d66962e24f30707c6bd4649",
    "files": [
     [
      "SKILL.md",
@@ -45273,15 +45328,15 @@
     ],
     [
      "scripts/watch_rss.py",
-     "6e09630404f93ca1c0e6752055616304b2a32453",
-     4114
+     "dddbfa30b55749478a6c0008efeec9c5512ee145",
+     4588
     ]
    ],
    "archivos": 5,
-   "bytes": 24659,
+   "bytes": 25133,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:26Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/email/agentmail",
@@ -47248,8 +47303,8 @@
    "cat": "Datos, ETL y estándares",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "ee6f88730bb3d061d7f3da907e70a762e85d53d6",
+   "cambio": "modificada",
+   "sig": "75f74e29713154febde4adbd22d692c78ca16bf3",
    "files": [
     [
      "SKILL.md",
@@ -47263,8 +47318,8 @@
     ],
     [
      "scripts/show_snapshot.py",
-     "bb7491270fd79552999869cefdc4e77b35d3196d",
-     3435
+     "ed82efad64000de97b5493c1c0c18d03da284143",
+     3605
     ],
     [
      "templates/custom_problem_template.py",
@@ -47273,10 +47328,10 @@
     ]
    ],
    "archivos": 4,
-   "bytes": 28385,
+   "bytes": 28555,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:43Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/productivity/siyuan",
@@ -47598,8 +47653,8 @@
    "cat": "Datos, ETL y estándares",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "3d32f4ebe4f1d352a8aeb1495265bea2323f2de0",
+   "cambio": "modificada",
+   "sig": "b26d80d83df4c739da3adb854d3da87a0b96114c",
    "files": [
     [
      "SKILL.md",
@@ -47608,15 +47663,15 @@
     ],
     [
      "scripts/feed.py",
-     "76bf049aa43c42517343628aaa76db31653c5cfb",
-     9983
+     "c1c75053ef99811b688e0a01cfff0f013ec7f13b",
+     10388
     ]
    ],
    "archivos": 2,
-   "bytes": 14540,
+   "bytes": 14945,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:43Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/research/gitnexus-explorer",
@@ -48288,8 +48343,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "afa7e2918aed92fba5b74685f6e0a75b6617091a",
+   "cambio": "modificada",
+   "sig": "33d086a3998a73aa4fd09b0d0a9a3a7c03c71d72",
    "files": [
     [
      "SKILL.md",
@@ -48298,15 +48353,15 @@
     ],
     [
      "scripts/reddit.py",
-     "aeadc17c3f8e1d48345b0f252d2e91b33a3d06c1",
-     13936
+     "9e5ae42eb24d20873ce5b6f062c87722cf359f5b",
+     14426
     ]
    ],
    "archivos": 2,
-   "bytes": 20207,
+   "bytes": 20697,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:43Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/security/unbroker",
@@ -48318,8 +48373,8 @@
    "cat": "Datos, ETL y estándares",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "cc532ffca2919d9d1c7f76415bc9fb5fb75a3bc4",
+   "cambio": "modificada",
+   "sig": "7ae96323c4182a2ad47e5d59f5e8a0a588694b69",
    "files": [
     [
      "README.md",
@@ -48508,8 +48563,8 @@
     ],
     [
      "scripts/dossier.py",
-     "a547f30fb4dd47dc7d14676830b6d6a80ece9afc",
-     5347
+     "596aac05bcfea94a274318d61435e43c60f7c827",
+     5313
     ],
     [
      "scripts/email_modes.py",
@@ -48603,10 +48658,10 @@
     ]
    ],
    "archivos": 56,
-   "bytes": 703605,
+   "bytes": 703571,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:43Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|optional-skills/software-development/ast-grep",
@@ -49874,12 +49929,12 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "35d94762d1318b05d29b125c1f85689e0e3b5e95",
+   "sig": "60988cb8f06e9ab5fd5bea1b5e6e2bba3970be6f",
    "files": [
     [
      "SKILL.md",
-     "9b9bb8dd96a135cc14544aae0f3b03ffa794f39a",
-     15952
+     "90b3a15ae74bba791db46b9ba2c464eace00b356",
+     17649
     ],
     [
      "references/background-systems.md",
@@ -49888,33 +49943,33 @@
     ],
     [
      "references/cli-reference.md",
-     "f336c9c69d5529412478954d4b281d6e86c690fa",
-     6915
+     "a198f21371807adf1ece5a1457cdda6b4fceef3e",
+     6922
     ],
     [
      "references/configuration.md",
-     "5767ca20bb631f520b5774ddd9a337ef697a55f1",
-     5145
+     "09a8a5d9691e5bc8cec7a2702bde2f155d8452d7",
+     5151
     ],
     [
      "references/contributor-guide.md",
-     "067f22ca83c500ecdb1dbe12de59e32f2065635d",
-     6057
+     "017296d840e5f155c52f98add48d7ea49af3b0f2",
+     6071
     ],
     [
      "references/delegate-task-concurrency-diagnosis.md",
-     "d4f6a61de80a0b8a96119ca08cca8662e3b110c5",
-     4908
+     "6128f0b9529fe89cfebd51ecae4ba197b586006f",
+     4814
     ],
     [
      "references/desktop-plugins.md",
-     "5625f11db260674080e569eac26fb871d2f9c457",
-     15158
+     "e82778d377e5b1f95b7d7bbdb069a19d4da7b459",
+     17284
     ],
     [
      "references/native-mcp.md",
-     "f79206c58ac15cbc1ed970b728a0ef6fb3657f19",
-     12844
+     "384c218b85b6aaa9899604f03ad4a64a88095e74",
+     13019
     ],
     [
      "references/petdex.md",
@@ -49993,10 +50048,10 @@
     ]
    ],
    "archivos": 23,
-   "bytes": 142723,
+   "bytes": 146654,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:50Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|skills/creative/humanizer",
@@ -51248,8 +51303,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "4d8c825fa5aa98b9717b85510efb7ce8302f1dc5",
+   "cambio": "modificada",
+   "sig": "8aec711c77fc4695a48f1031dee8a791fdf6ca4a",
    "files": [
     [
      "SKILL.md",
@@ -51258,15 +51313,15 @@
     ],
     [
      "scripts/search_arxiv.py",
-     "0bd6b2370f447acfba22979212e4800aa18795a7",
-     4272
+     "86aae4e6dc4ce20425608f0180af619a31620393",
+     4642
     ]
    ],
    "archivos": 2,
-   "bytes": 14333,
+   "bytes": 14703,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:45Z"
+   "cambio_ts": "2026-12-08T00:52:53Z"
   },
   {
    "id": "NousResearch/hermes-agent|skills/research/competitor-news-monitor",
@@ -52108,95 +52163,100 @@
    "cat": "Datos, ETL y estándares",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "5b25616e89c4ed3996423771621a5d3f25e03c46",
+   "cambio": "modificada",
+   "sig": "b5d68c17fb89bb8ec1faab299bfa13a351f6f044",
    "files": [
     [
-     "0.2.96/artifact.d.ts",
-     "9aa4a63a3cb13d269f684306207f30f256ef441a",
-     33001
+     "0.2.99/artifact.d.ts",
+     "25c2fd725b6511c14fbce7a9c590b683a7422aee",
+     16264
     ],
     [
-     "0.2.96/assets.d.ts",
+     "0.2.99/assets.d.ts",
      "49befbc5c85fa70e29e8e2dfe6d9123e742301df",
      18016
     ],
     [
-     "0.2.96/claude.d.ts",
+     "0.2.99/claude.d.ts",
      "9debb7ada25f48f4c957faaa9c1f83c4fa5285a3",
      3017
     ],
     [
-     "0.2.96/comments.d.ts",
-     "39b33cf995388d13ef671ac019c9cf92094ecb9f",
-     37909
+     "0.2.99/comments.d.ts",
+     "2aebad63593045f79a6cf3cad82665d241ed4dde",
+     14265
     ],
     [
-     "0.2.96/db.d.ts",
-     "2c589b87d22fb1d79a4bf6ad2f9c1177eba0d23c",
-     29777
+     "0.2.99/db.d.ts",
+     "2c4004bab36db7f643fb5259bb7e5e024bbfbd0b",
+     29601
     ],
     [
-     "0.2.96/dictation.d.ts",
-     "35e1e08601ad34fd25b631922aa2fc09bf888931",
-     6903
+     "0.2.99/desktop.d.ts",
+     "6c18ce5ac426a461e4ab157d87e09afc94fb490d",
+     35245
     ],
     [
-     "0.2.96/downloads.d.ts",
-     "170d1964bcb7b2b055f157d1be35b08027dc3f4e",
-     6055
+     "0.2.99/dictation.d.ts",
+     "4a402b817cf74ca1e55f444db0ac89ec53b56a65",
+     6954
     ],
     [
-     "0.2.96/files.d.ts",
+     "0.2.99/downloads.d.ts",
+     "1b3c07c284c23e90ddf5b33260100d6613f57444",
+     6613
+    ],
+    [
+     "0.2.99/files.d.ts",
      "9b30258975e62a7d8bce9b914668d0defe0d0c1d",
      6823
     ],
     [
-     "0.2.96/mcp.d.ts",
+     "0.2.99/mcp.d.ts",
      "306ce31dbd7dd24a571c8541cf2e7533f23e1fc2",
      40824
     ],
     [
-     "0.2.96/permissions.d.ts",
+     "0.2.99/permissions.d.ts",
      "92178e00025ed0137010f3faed73934832b87751",
      4320
     ],
     [
-     "0.2.96/room.d.ts",
-     "3debfac51ad4d0481841ffaf6b045586f15bc8fa",
-     34952
+     "0.2.99/room.d.ts",
+     "8c7f1e3c16ae75be535501a2383126c2dbafa073",
+     35817
     ],
     [
-     "0.2.96/sample.d.ts",
-     "a85249d3d13dd54720ecf3a39f048b8020b2a8bc",
-     40081
+     "0.2.99/sample.d.ts",
+     "44c19dc0652937557bf346cdb15fecb814f30062",
+     40208
     ],
     [
-     "0.2.96/self.d.ts",
+     "0.2.99/self.d.ts",
      "1a2b56e2a8307fdac5ced1f9f688f429eca49350",
      644
     ],
     [
-     "0.2.96/tts.d.ts",
-     "e76d5ecf760c1a8abccff908bf39895a16caf74c",
-     16524
+     "0.2.99/tts.d.ts",
+     "0277ba0db33b06b59ad2a73040fe851bd97a84c9",
+     16530
     ],
     [
-     "0.2.96/user.d.ts",
-     "fabb404b4e729ca4492ac69caed7aa5c5d91bdd5",
-     15236
+     "0.2.99/user.d.ts",
+     "6693bf8023431036b237e2cf98480516e9969c7e",
+     18876
     ],
     [
      "SKILL.md",
-     "7c37212151b408cbe1b8f03552eb658b05a77d72",
-     26347
+     "43dccf4faafb99fa726d4d38a6b33804b54dc5c7",
+     28009
     ]
    ],
-   "archivos": 16,
-   "bytes": 320429,
+   "archivos": 17,
+   "bytes": 322026,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/anthropic-skills/deep-research",
@@ -52418,8 +52478,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "79896ea306364981cb78a08387e101fa617a8db6",
+   "cambio": "modificada",
+   "sig": "50bcca80f45f725224425130f6e67c00ec507200",
    "files": [
     [
      "LICENSE.txt",
@@ -52428,28 +52488,28 @@
     ],
     [
      "SKILL.md",
-     "433baa174bdd94d0613fea2e80351a5c44a53306",
-     7061
+     "ecb54921e413f2167788e5d0e7ea92c385de89f6",
+     6987
     ]
    ],
    "archivos": 2,
-   "bytes": 8528,
+   "bytes": 8454,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/chrome-browser",
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/chrome-browser",
    "name": "chrome-browser",
-   "en": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, checking the person's open tabs and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.",
+   "en": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, listing the tabs Claude can use and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "a153ffa7e4af3ea04243dece629761a14bf90688",
+   "cambio": "modificada",
+   "sig": "c276fff50edd01267f164c04885fd46af1eb2203",
    "files": [
     [
      "LICENSE.txt",
@@ -52458,15 +52518,15 @@
     ],
     [
      "SKILL.md",
-     "8d4169a8bcf8a531188d04847263932d752be4f0",
-     5881
+     "5e63a0af2a9e8016e771adbab335112f3c75ba9f",
+     5865
     ]
    ],
    "archivos": 2,
-   "bytes": 7348,
+   "bytes": 7332,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/claude-in-chrome",
@@ -52478,53 +52538,58 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "49ba39bcd91e83614862ee694bd3f819475bb6c0",
+   "cambio": "modificada",
+   "sig": "b8de6a27a447a0e073bd73f2f108b6362d224e40",
    "files": [
     [
      "SKILL.md",
-     "ae02613e3eb6661f365a86fe2458aa16ce3047d4",
-     4696
+     "a069f1057588392471749d382597439fd541d88e",
+     4606
     ]
    ],
    "archivos": 1,
-   "bytes": 4696,
+   "bytes": 4606,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/claude-api",
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/claude-api",
    "name": "claude-api",
-   "en": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read FIRST, before you answer, run a command or open a file (already started? read it now); don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file; if nothing hits, load this skill).",
+   "en": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read FIRST, before you answer, run a command or open a file (already started? read it now); don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`, `agent_01…`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file; if nothing hits, load this skill).",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "041daba3e275f4b2bcf85f74eb3dbd83d0865688",
+   "sig": "45d977b1e6ceb7bb17459ff9263f167655c51d6c",
    "files": [
     [
      "SKILL.md",
-     "005433bb434ccc77fa7f1ff05d608afb97984dcf",
-     114426
+     "17474f34c53f46772977de04c306d90798e01257",
+     117145
     ],
     [
      "csharp/claude-api/README.md",
-     "15ac0af3a86e9a286640d10ea455896478f80eb5",
-     19073
+     "a9a1e8636a9428b95c0e6c6bd01240082031931b",
+     19718
     ],
     [
      "csharp/claude-api/batches.md",
-     "629f983660dc4681c10643f438699c868782fcca",
-     413
+     "23062825d937954947de4b6a6395871d43c52316",
+     1413
+    ],
+    [
+     "csharp/claude-api/content-and-headers.md",
+     "cb11b9b23cf2077654bf948a82db0080e0570538",
+     6873
     ],
     [
      "csharp/claude-api/files-api.md",
-     "46f85ca24528c5605d95c6a39bc44aafab1d58e5",
-     900
+     "a8615ee03e889b3c64e5c5a31293712eece6bcb5",
+     2877
     ],
     [
      "csharp/claude-api/opentelemetry.md",
@@ -52538,13 +52603,13 @@
     ],
     [
      "csharp/claude-api/tool-use.md",
-     "0ca4456b435f84df54f2d38ae754483a505f8353",
-     7657
+     "2cbed10ff269afddd5d86ee3ed89dda49acc8348",
+     16682
     ],
     [
      "curl/examples.md",
-     "603a09e60de5d0fa7c0a3a161d5e8cdc76c39c92",
-     9723
+     "d1d8e6bffffe30366d8614eb03047f1220a026e4",
+     9773
     ],
     [
      "curl/managed-agents.md",
@@ -52553,13 +52618,18 @@
     ],
     [
      "go/claude-api/README.md",
-     "0164b5ab0bcac071ca328fe7f46e4abcb7a240fb",
-     8602
+     "e34b068b521f70ab7f70d66d59b435ced952b056",
+     10729
+    ],
+    [
+     "go/claude-api/batches.md",
+     "ae1106e95c6d85ecb95784de1b81d43872298607",
+     3907
     ],
     [
      "go/claude-api/files-api.md",
-     "b62f163fcf38c823812ec4181ad2ee75e0c3c2e7",
-     936
+     "03f130956896d9d4b7e252f9ef67ba0ddcf2b3fe",
+     1915
     ],
     [
      "go/claude-api/opentelemetry.md",
@@ -52573,8 +52643,8 @@
     ],
     [
      "go/claude-api/tool-use.md",
-     "e3c8b2df04c261ec0378396cf4ac04930f8b3d50",
-     10107
+     "6aaf4bd88f35f1af3f39242152f2c0ebcdd02a2b",
+     17906
     ],
     [
      "go/managed-agents/README.md",
@@ -52583,13 +52653,18 @@
     ],
     [
      "java/claude-api/README.md",
-     "c66a6cdb612030555872fe7ad9a9b9f419674a2e",
-     12053
+     "475b1f7b575e4f3d99737b841ca5314f0f384bb2",
+     13925
+    ],
+    [
+     "java/claude-api/batches.md",
+     "3633fff04bd526d366c2cb80a17a748e82574c22",
+     3564
     ],
     [
      "java/claude-api/files-api.md",
-     "5d537e348b5f8e36f07f058aee13e37d65e06019",
-     1163
+     "f2f4d5b20eb37cbc06cabe49c42cc30243bb27b7",
+     2144
     ],
     [
      "java/claude-api/opentelemetry.md",
@@ -52603,28 +52678,33 @@
     ],
     [
      "java/claude-api/tool-use.md",
-     "9f40a0c59561bf131c3670c116e08b458264ea37",
-     11098
+     "6e97a5f349453f2cede0b03a5384641bc2d069a2",
+     17160
     ],
     [
      "java/managed-agents/README.md",
-     "65fdc34dd84f458fadc34bb1599dc81b1386bf3c",
-     19620
+     "7e521ec39f665e6d2b0b457eadffba93f02eb7b7",
+     19621
     ],
     [
      "php/claude-api/README.md",
-     "259f3d596deed56e69adbe5f753afd87b3135d8c",
-     6881
+     "75f800cbdfe4e7ab4d65f2a33150cc2b52cfa5c1",
+     7084
     ],
     [
      "php/claude-api/batches.md",
-     "3cd4a818b9fd5b1ba6329e0ab7ebfce9eae0b613",
-     447
+     "e8156dec4e425d06ca34a86a2a25bb30a38a1edc",
+     1035
+    ],
+    [
+     "php/claude-api/client-options.md",
+     "c1ce4664760324a47152413c1039d3717427e495",
+     3245
     ],
     [
      "php/claude-api/files-api.md",
-     "26bd142dcdb34b63d7158409fac0e89f08745695",
-     476
+     "c720700c9243d9c1355b88d7c8de93fd6f62b32c",
+     1823
     ],
     [
      "php/claude-api/opentelemetry.md",
@@ -52633,13 +52713,13 @@
     ],
     [
      "php/claude-api/streaming.md",
-     "0d5aca1003d7e34df38cc47cb3862a7c4f4e5924",
-     677
+     "5d7a551e973d0156db5c79e1e4c70531e453cb96",
+     2403
     ],
     [
      "php/claude-api/tool-use.md",
-     "35cba868063c9b8b4199443d23e0e296c9bd26c9",
-     9764
+     "04b0f750032bb765cfd7128ed2d66abfbb389eca",
+     11631
     ],
     [
      "php/managed-agents/README.md",
@@ -52648,18 +52728,18 @@
     ],
     [
      "python/claude-api/README.md",
-     "7ed0b45442c5d2c93941f739016363d3307e606b",
-     20730
+     "0e3fb798077161e94feea1f2511cc9525ddee1f1",
+     19614
     ],
     [
      "python/claude-api/batches.md",
-     "1833f55a90b6b2c6b2d1f6942d3644c293facb46",
-     5801
+     "72f53d59e07a65aa1a1ffbfa32bb0f51c1a499a6",
+     5847
     ],
     [
      "python/claude-api/files-api.md",
-     "8c0db2f6be7acbaad0186e7cd3443af82453bfef",
-     4499
+     "762ea7682acc7d64d1073d43407b91e0411981da",
+     5349
     ],
     [
      "python/claude-api/opentelemetry.md",
@@ -52668,18 +52748,18 @@
     ],
     [
      "python/claude-api/sdk-upgrade.md",
-     "7dc7a8baf0b659967d52f2cb10887ccc9c38deae",
-     29311
+     "d92dd561ef46a683f1ca572a87a3d28dc4202609",
+     29391
     ],
     [
      "python/claude-api/streaming.md",
-     "861e523b0146c30e55cb30591b715e2505524f87",
-     12058
+     "0e2f601b7e51ddcca0360ea33f63f770457b3ea0",
+     12128
     ],
     [
      "python/claude-api/tool-use.md",
-     "b5acdfbe74c9d5a7ecc3631bfb6957b0e301d3bf",
-     20168
+     "732d38de1b9f4d2d91f7bde1beff01a54547fe84",
+     21099
     ],
     [
      "python/managed-agents/README.md",
@@ -52688,8 +52768,8 @@
     ],
     [
      "ruby/claude-api/README.md",
-     "ccdd48efddf6bca0d6e228e82a09cd4745ac3b55",
-     4880
+     "c4bd31e308adc5644f27d12bbadc281087f162dc",
+     4989
     ],
     [
      "ruby/claude-api/opentelemetry.md",
@@ -52698,13 +52778,13 @@
     ],
     [
      "ruby/claude-api/streaming.md",
-     "31ca4ea54c9dd0211e30989c0f6116e06a1fd603",
-     235
+     "8a51cdc920e1da1fb6ec7813b0c58c9a899c408c",
+     1107
     ],
     [
      "ruby/claude-api/tool-use.md",
-     "9cfa5e88a1d48df57ac05a39385a59513986ba5f",
-     2730
+     "f417a2e9e16f9d2cbacea07690f248cbc6dedc37",
+     4028
     ],
     [
      "ruby/managed-agents/README.md",
@@ -52713,8 +52793,8 @@
     ],
     [
      "shared/admin-api.md",
-     "36d586536ee9bfebec3140ddb5b6ecf4686f18f3",
-     21321
+     "bb4284f7d2a1a79c554f362e38cb654297e188e1",
+     23551
     ],
     [
      "shared/agent-design.md",
@@ -52723,8 +52803,8 @@
     ],
     [
      "shared/anthropic-cli.md",
-     "89cc0aab352fe198eb05bacb1c4e821773e787d5",
-     26217
+     "41e030cddf31beb33ef8bbc12eadec3733a1a798",
+     26165
     ],
     [
      "shared/api-sign-in.md",
@@ -52738,18 +52818,18 @@
     ],
     [
      "shared/claude-platform-on-aws.md",
-     "df160df1f4cf4164197f92a7cbf0cf7b5d01216f",
-     4692
+     "c845b6a4ec3b9d00e53d6a783d2abbd4b598187b",
+     5069
     ],
     [
      "shared/cost-optimization.md",
-     "5933137aacf3e71865f88c2b6871eac37462dc80",
-     61263
+     "c2355ee33a2d55cfb56125b94a2510b32c497076",
+     61459
     ],
     [
      "shared/error-codes.md",
-     "95dceaf061a21676031727e307b0fe53a92df2e7",
-     22347
+     "dda58dd5b354d629d3dd02742f489069a47e7657",
+     26561
     ],
     [
      "shared/evals/build-eval.md",
@@ -52783,13 +52863,18 @@
     ],
     [
      "shared/evals/report/runner-scaffold.mjs",
-     "2f0220b41b4b30eb12606aa7ff95a9fee2f6e924",
-     33142
+     "2de278d854b4dec863f344158daf20f4fb48798b",
+     33343
     ],
     [
      "shared/google-cloud-anthropic-managed.md",
-     "d86deb53b75beba10a0f5c047c0db8fd1a62896a",
-     9568
+     "afcf79e3e0d823712ffcf7841ddbae861b901ad0",
+     9614
+    ],
+    [
+     "shared/harness-audit.md",
+     "680c7b1af95f91c674ffa4e3fc122b3da4c25a2c",
+     76409
     ],
     [
      "shared/latency-optimization.md",
@@ -52803,8 +52888,8 @@
     ],
     [
      "shared/latency-optimization/levers.md",
-     "9debd18d924cf50b72698de0bbcc058b9affde5c",
-     25570
+     "a0873dddcae4643891eda801cbe17e36fb2b63f0",
+     25578
     ],
     [
      "shared/latency-optimization/measuring.md",
@@ -52818,13 +52903,13 @@
     ],
     [
      "shared/live-sources.md",
-     "ae7b7c9b2464373957cb1d5be8f537cb2ce16700",
-     24936
+     "eb65ff02a5a1bcd03f08c1c7a4be6f107cc84e96",
+     25411
     ],
     [
      "shared/managed-agents-api-reference.md",
-     "78dcf9201aab8129a86fb0d856d3efe8cc327269",
-     35523
+     "62e70023298be709439be2b121ff1c60885e6e1f",
+     35353
     ],
     [
      "shared/managed-agents-client-patterns.md",
@@ -52833,8 +52918,8 @@
     ],
     [
      "shared/managed-agents-core.md",
-     "8bbc123b12e761ed1377fb6423476a089c2b8c93",
-     33808
+     "f69f1a014322e68346076493f5aae38a3a956e15",
+     33774
     ],
     [
      "shared/managed-agents-environments.md",
@@ -52848,8 +52933,8 @@
     ],
     [
      "shared/managed-agents-memory.md",
-     "1dc44f90740a36ddde277cbf77d441c6a565749b",
-     11761
+     "8f7c510f6781a8f1b940e3e51556277be8b61165",
+     11637
     ],
     [
      "shared/managed-agents-multiagent.md",
@@ -52858,8 +52943,8 @@
     ],
     [
      "shared/managed-agents-onboarding-from-quickstart.md",
-     "730d7c9bffa7b996800224510236384fa36c8c80",
-     19837
+     "278acf8d5182605bb3939c2888050f98de31ac29",
+     19831
     ],
     [
      "shared/managed-agents-onboarding-from-url.md",
@@ -52868,8 +52953,8 @@
     ],
     [
      "shared/managed-agents-onboarding.md",
-     "440f261aaca7e68dfb0569822810e821213aa3a0",
-     17290
+     "cb056dc47aeb88a7c2db8b73f4ef865a92bf6f52",
+     17190
     ],
     [
      "shared/managed-agents-outcomes.md",
@@ -52883,8 +52968,8 @@
     ],
     [
      "shared/managed-agents-quickstarts/bug-hunter.md",
-     "579f3e5b1c3f5c0984bc73e4e7b199f7a5ca8469",
-     7931
+     "6bd64d6490f4553a40611ac21e4eff83a049df8a",
+     8212
     ],
     [
      "shared/managed-agents-quickstarts/contract-tracker.md",
@@ -52958,8 +53043,8 @@
     ],
     [
      "shared/managed-agents-tools.md",
-     "d83251203f89972ec8343ea6baf12a9655c0fe19",
-     39119
+     "1f33c187dbfcd46d698494094080a4ce1d186318",
+     39104
     ],
     [
      "shared/managed-agents-webhooks.md",
@@ -52968,18 +53053,18 @@
     ],
     [
      "shared/message-threads.md",
-     "a166bef7eb24cbedc4c24adeae4b65e1152b82bf",
-     17895
+     "c8bfc2795ce5a8ec9d5ad02e08c11ed6ac8007ef",
+     18191
     ],
     [
      "shared/model-migration.md",
-     "9b377a20dac22693e77b021f5c4d10a5e5c2c445",
-     397052
+     "234d5ea34d5d63c9c32dc26c25adee7a2f23a920",
+     400794
     ],
     [
      "shared/models.md",
-     "ae70660caa438d962e385bec10e38f51318f5f6c",
-     20549
+     "eafe04675244cee6fdf9f76f233a2ca2c3de3c6c",
+     20561
     ],
     [
      "shared/opentelemetry.md",
@@ -52988,23 +53073,23 @@
     ],
     [
      "shared/platform-availability.md",
-     "3c8b0844b54ad8f68f1895826a510d68affcc0fa",
-     12711
+     "8a93abc25385600273fd954399569e24ca3bb60a",
+     13826
     ],
     [
      "shared/preserved-thinking-migration.md",
-     "3ed6bbbb4e284caea956de36f7eb261b33706d2c",
-     64799
+     "fb3f2964fedadc3c8b6a95b058a54a54c64fb47f",
+     64181
     ],
     [
      "shared/preserved-thinking-migration/causes.md",
-     "3cff34acedbbc058a3e0ee1f6c23b25281c6b1b1",
-     48635
+     "21a6e2455f68ff1e4258b6c1535801bd4f4b631b",
+     49495
     ],
     [
      "shared/preserved-thinking-migration/drop_block_probe.py",
-     "b1bf2fead0687a5903fada4b3ae147a9fbab8b61",
-     67570
+     "f7a0c24fe36a85d514a33caf376fbd859d675580",
+     73776
     ],
     [
      "shared/preserved-thinking-migration/prefix_diff.py",
@@ -53013,13 +53098,18 @@
     ],
     [
      "shared/prompt-audit.md",
-     "424823b73336780efe07efa72863ab125cf937dd",
-     55386
+     "b60faf5ad480941e3ced2059ea249b7e93449eba",
+     95792
     ],
     [
      "shared/prompt-caching.md",
-     "8f8b542ca60817a9b05e24c89d66e3ba38996804",
-     34069
+     "76c87220fc39105ba2454006542a3ab438cf6a92",
+     34228
+    ],
+    [
+     "shared/terraform.md",
+     "b05997c508d812c54af435c4c325b885764403df",
+     7952
     ],
     [
      "shared/token-counting.md",
@@ -53028,23 +53118,28 @@
     ],
     [
      "shared/tool-use-concepts.md",
-     "45e7c7f15accd62ebcf2eee02cbac194ab799e6b",
-     48175
+     "3224a013a002b65c7f597d1cb4584ac862cab07d",
+     53033
+    ],
+    [
+     "shared/vision-coordinates.md",
+     "51aed26c63679cd42e6f8f08664e6501cf23d283",
+     3541
     ],
     [
      "typescript/claude-api/README.md",
-     "6d4d0322339f7be587ff4530bcef543ad3fdaff3",
-     15940
+     "f954c15bb6375576eb13badc08338ee3609a338d",
+     16045
     ],
     [
      "typescript/claude-api/batches.md",
-     "903b7e84f4018c3e99c2f7f8359b2f1c48fde840",
-     2672
+     "b0388770feeb76ec6a258c66ef4bc3ebb4bb3dfa",
+     2886
     ],
     [
      "typescript/claude-api/files-api.md",
-     "075a742a6f5128ad287d0e05234d9bede33c9a1b",
-     2441
+     "753aeb3be64e5c3606a873e0b35726b55fa3cbb2",
+     3446
     ],
     [
      "typescript/claude-api/opentelemetry.md",
@@ -53058,8 +53153,8 @@
     ],
     [
      "typescript/claude-api/tool-use.md",
-     "5e1bc78deb1facfa7e439486a25acf383f35d536",
-     23545
+     "e3935610cf30e4f64d29434866f031e9dff0c171",
+     25028
     ],
     [
      "typescript/managed-agents/README.md",
@@ -53067,29 +53162,29 @@
      14229
     ]
    ],
-   "archivos": 112,
-   "bytes": 2527915,
+   "archivos": 119,
+   "bytes": 2744884,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/code-review",
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/code-review",
    "name": "code-review",
-   "en": "Review the current diff, or a PR number/branch/path target, for correctness bugs (plus broken CLAUDE.md rules and cleanups where the model's recipe covers them; see /simplify) at the effort level given first, before any target (low|medium|high|xhigh|max: from few high-confidence findings to many, some uncertain; ultra: deep multi-agent review in the cloud (requires claude.ai account access)); with no level given, it reuses the level you typed last. Pass --comment to post findings as inline PR comments, or --fix to apply them to the working tree after the review. Pass --max-findings <n> to report up to n findings, or --max-findings all for every finding. The choice stays until you pass --max-findings default. For ultra on a GitHub.com PR target, --post asks to post the finished review's findings to the PR as a single comment from the user's GitHub account (not a review; the launch dialog still confirms in interactive sessions, while non-interactive mode posts on the flag alone) and --no-post hides that option.",
+   "en": "Review the current diff, or a PR number/branch/path target, for correctness bugs (plus broken CLAUDE.md rules and cleanups where the model's recipe covers them; see /simplify) at the effort level given first, before any target (low|medium|high|xhigh|max: from few high-confidence findings to many, some uncertain; ultra: deep multi-agent review in the cloud); with no level given, it reuses the level you typed last. Pass --comment to post findings as inline PR comments, or --fix to apply them to the working tree after the review. Pass --max-findings <n> to report up to n findings, or --max-findings all for every finding. The choice stays until you pass --max-findings default. For ultra on a GitHub.com PR target, --post asks to post the finished review’s findings to the PR as a single comment from the user’s GitHub account (not a review; the launch dialog still confirms in interactive sessions, while non-interactive mode posts on the flag alone) and --no-post hides that option.",
    "es": "",
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "92df1ecf7d738218552a1e2ca83c2532961eebd2",
+   "sig": "de69378cafd0fe9020ae47ff6451de987df63f1a",
    "files": [
     [
      "SKILL.md",
-     "e90e2e938fcf237a3af84c36cf4afab1ff20e784",
-     7678
+     "0d4490bda1177ea17f26b050343a48afffd13d5e",
+     7646
     ],
     [
      "high.md",
@@ -53117,46 +53212,66 @@
      3395
     ],
     [
+     "review-md-at-files.md",
+     "0238f34efa862c6951c26b8bda01c47398e4755d",
+     3301
+    ],
+    [
+     "review-md-folder-id.md",
+     "596b5047177c53c657e7bb93db7c8a3dbc2e65ff",
+     2720
+    ],
+    [
+     "review-md-folder.md",
+     "06d1bc59e04d96817bad4cd73faa7902c29c8746",
+     2579
+    ],
+    [
+     "review-md-size-limit.md",
+     "df03117acb5238dc38316f15fd6738e698343e4b",
+     2323
+    ],
+    [
+     "review-md.md",
+     "5bbd855c9c6907f3e0f33e055635f624e8bc8315",
+     2265
+    ],
+    [
      "xhigh.md",
      "98011c479ef3dc5defcd37982f5b2f9969bec2a9",
      8055
     ]
    ],
-   "archivos": 7,
-   "bytes": 37097,
+   "archivos": 12,
+   "bytes": 50253,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/computer-use",
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/computer-use",
    "name": "computer-use",
-   "en": "Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.",
+   "en": "Works in native Mac apps by taking screenshots and using the mouse and keyboard, with the user's approval for each app.",
    "es": "",
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
-   "dup": false,
+   "dup": true,
    "cambio": "modificada",
-   "sig": "6453b51416c57a258459a4846ddbe2ecc706f35a",
+   "sig": "cf7e2adccbb241776dbf241a2ba2aa4c167cfc01",
    "files": [
     [
-     "LICENSE.txt",
-     "c55ab42224874608473643de0a85736b7fec0730",
-     1467
-    ],
-    [
      "SKILL.md",
-     "a701c54227d726fe9cb80566e8d4ba87864d7907",
-     12955
+     "4697ab8db9b84be434b77d52f0537911231d1bee",
+     5492
     ]
    ],
-   "archivos": 2,
-   "bytes": 14422,
+   "archivos": 1,
+   "bytes": 5492,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/dataviz",
@@ -53168,13 +53283,13 @@
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "3622e9c826408be751f39b40e4f297141c515a39",
+   "cambio": "modificada",
+   "sig": "67f3d18d7895804bd1a81b7d5fe16a2d8aa730df",
    "files": [
     [
      "SKILL.md",
-     "cf59b283f1ce0294e92ae251a8e5c99f1c1725d1",
-     8778
+     "33486bf464e2a4239b665985a0637ec095ada502",
+     9024
     ],
     [
      "references/anti-patterns.md",
@@ -53188,8 +53303,8 @@
     ],
     [
      "references/color-formula.md",
-     "2629a6adde4fcd848f50845552a40d76f02268e6",
-     8570
+     "ddaa9792b4025276d5bbc0905db0a9fbb711dded",
+     8352
     ],
     [
      "references/components.md",
@@ -53203,30 +53318,30 @@
     ],
     [
      "references/marks-and-anatomy.md",
-     "e7751a2ea1082dc82b53b7043a9f3f26c738219e",
-     7320
+     "91189d7041effbefa85a040d3d6c41f42b5fd73a",
+     7601
     ],
     [
      "references/palette.md",
-     "96b009cccfd3cac839fb1dbc86c8f9c638e85b79",
-     9794
+     "4900ac26c3e8a19082b69e3c76aa3f939dbd7afc",
+     8756
     ],
     [
      "scripts/validate_palette.js",
-     "0529c4f9c3bdb689bfe8ee30327b78e99c94976a",
-     19958
+     "9131130e43414b4eaf674999accc20d00d8e406e",
+     19919
     ],
     [
      "scripts/validate_palette.py",
-     "c5cd012f445f8b7a8c26106dcafded4326958abe",
-     17684
+     "bef5ab5576ffa4551e4727a3c7104e50f9054351",
+     17646
     ]
    ],
    "archivos": 10,
-   "bytes": 89600,
+   "bytes": 88794,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/deep-research",
@@ -53239,7 +53354,7 @@
    "alc": "fuera",
    "dup": true,
    "cambio": "modificada",
-   "sig": "c846e2921b5a856a742d21035e71960aff3f1481",
+   "sig": "5649896fbe3e18692a5b337da6ffcfd74b5ae981",
    "files": [
     [
      "SKILL.md",
@@ -53248,15 +53363,15 @@
     ],
     [
      "scripts/workflow-script.js",
-     "0ca462349fcd24fbdceec77f0c83c6e55f5d78d6",
-     25048
+     "2677d89a094aa654be84843b96949465f210e066",
+     25027
     ]
    ],
    "archivos": 2,
-   "bytes": 26613,
+   "bytes": 26592,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/design-sync",
@@ -53269,12 +53384,12 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "34415d0cc99593b811b2abad3f782e54b1c7ad82",
+   "sig": "7c163ed5ab990179a75db1b510e3f406ca5d97ef",
    "files": [
     [
      "SKILL.md",
-     "be81a4f088d0e9198773914bf1cf07fc4c05f098",
-     30996
+     "afaf7ca44aec2177a5dfc9f2f966b22356a86c96",
+     32687
     ],
     [
      "lib/bundle.mjs",
@@ -53343,13 +53458,13 @@
     ],
     [
      "lib/source-storybook.mjs",
-     "cee19fd629c2804be5a596611e5a48534776bad8",
-     20905
+     "98cf809a10b2a130ff3bd478f722effd2f2111b1",
+     20994
     ],
     [
      "lib/story-imports.mjs",
-     "ec275864eecf19bc8d402dcd9b2bbd98e4278a9d",
-     15829
+     "352f28b1e536039c32f48f9d24438cade820184c",
+     19034
     ],
     [
      "lib/sync-hashes.mjs",
@@ -53378,10 +53493,10 @@
     ]
    ],
    "archivos": 21,
-   "bytes": 404790,
+   "bytes": 409775,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/debug",
@@ -53509,7 +53624,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "4e85cc28a2d19483a5cad07d8eeb00c7fc3976c6",
+   "sig": "b6f490326a047bd99b3493b98c6482b6792751f8",
    "files": [
     [
      "LICENSE.txt",
@@ -53518,8 +53633,8 @@
     ],
     [
      "SKILL.md",
-     "46fbe43719089311cfffab03c84693a58eb1af95",
-     8216
+     "d748f6a566be6343b1659b0eeb10e72f03f3306a",
+     9347
     ],
     [
      "scripts/__init__.py",
@@ -53762,9 +53877,14 @@
      9100
     ],
     [
+     "scripts/office/symbol_fonts.py",
+     "8f766237715e3de4eff1f7eabe04c997ee6cea8e",
+     859
+    ],
+    [
      "scripts/office/validate.py",
-     "cdd6a91e0bc95f00e339a046517c78a586691330",
-     7808
+     "394eeb28f5787bdacd7fb4300fb607873473d88c",
+     7935
     ],
     [
      "scripts/office/validators/__init__.py",
@@ -53773,8 +53893,8 @@
     ],
     [
      "scripts/office/validators/base.py",
-     "04d6169c1cb489dc94aa78ece22e60ee5911b854",
-     34369
+     "33785e5bdb33ad4ab55313478b2ae7019cd92979",
+     34550
     ],
     [
      "scripts/office/validators/docx.py",
@@ -53817,11 +53937,11 @@
      115
     ]
    ],
-   "archivos": 61,
-   "bytes": 1166886,
+   "archivos": 62,
+   "bytes": 1169184,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/doctor",
@@ -53878,18 +53998,18 @@
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/google-workspace",
    "name": "google-workspace",
-   "en": "Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change a Google Doc, Sheet or Slides file in their Google Drive. Triggers include: a request that names Google Docs, Sheets, Slides or Drive and asks to make, edit, format, copy or rename a file; a docs.google.com link with a request to change that file, even a one-line fix or suggested edits; and any follow-up change to a Google file from earlier in the chat, even \"change it\" or \"add a tab\". Includes helper scripts for document positions, cell ranges and slide layout. However, if the user asks for a doc, deck or spreadsheet without naming Google, or gives a Google file only as source material for something new, use Claude's own output type instead. Do NOT use for read-only questions about a Google file, or for Word, Excel, PowerPoint or PDF files.",
+   "en": "Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change a Google Doc, Sheet or Slides file in their Google Drive. Triggers include: a request that names Google Docs, Sheets, Slides or Drive and asks to make, edit, format, copy, rename, move or trash a file; a docs.google.com link with a request to change that file, even a one-line fix or suggested edits; and any follow-up change to a Google file from earlier in the chat, even \"change it\" or \"add a tab\". Includes helper scripts for document positions, cell ranges and slide layout. However, if the user asks for a doc, deck or spreadsheet without naming Google, or gives a Google file only as source material for something new, use Claude's own output type instead. Do NOT use for read-only questions about a Google file, or for Word, Excel, PowerPoint or PDF files.",
    "es": "",
    "cat": "Documentos y contratos",
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "601446fbd23e8f65f35b76789d8936d2f8a2d891",
+   "sig": "549b29879393ad55ac053a92bd66d8a75e9dd3e4",
    "files": [
     [
      "SKILL.md",
-     "a8a3454a348c8b3f28dfcff62b92be823d2f83ee",
-     15356
+     "aef321114900e1c50c784a31f263e554655b71cc",
+     16015
     ],
     [
      "references/charts.md",
@@ -53933,10 +54053,10 @@
     ]
    ],
    "archivos": 9,
-   "bytes": 223204,
+   "bytes": 223863,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:28Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/import-memory",
@@ -53948,20 +54068,20 @@
    "cat": "Datos, ETL y estándares",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "4de94c1892441768a8a0ec38010044981e6dbf77",
+   "cambio": "modificada",
+   "sig": "78b807cc8344d290e2eb48da7c1224b974f7052d",
    "files": [
     [
      "SKILL.md",
-     "3c8b482270ee0fac9bdf5e9379f2eb25fb9e5244",
-     10689
+     "b7c8d2fb74031ada5087145c9a296a8d4ba09869",
+     10681
     ]
    ],
    "archivos": 1,
-   "bytes": 10689,
+   "bytes": 10681,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/design-sync/non-storybook",
@@ -54098,18 +54218,18 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "772d105b3e45cddecaa8f2f66dc0c355b9d61b77",
+   "cambio": "modificada",
+   "sig": "7e0ebb4b2179a5597637473e81f89a95a6cfb938",
    "files": [
     [
      "SKILL.md",
-     "f8ce468459f701d6bdb15cc28c708a9d2630c8cc",
-     8656
+     "a3bc6eef86e7c205ad99cc85a1c9a3b9373d9975",
+     8697
     ],
     [
      "autonomous-interval.md",
-     "5880cfcfe2eeaf2fd039aba60de4d87bb68f44ba",
-     6407
+     "5a218d03bbe85a00833cad9a230688dc1a641672",
+     6408
     ],
     [
      "autonomous.md",
@@ -54118,10 +54238,10 @@
     ]
    ],
    "archivos": 3,
-   "bytes": 23416,
+   "bytes": 23458,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/pdf",
@@ -54133,8 +54253,8 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "ea3516c9ac3d5befa57f0c6c1a9e0c3ac36efc6a",
+   "cambio": "modificada",
+   "sig": "2fa14655266f883f240433e5878a39645350cd89",
    "files": [
     [
      "FORMS.md",
@@ -54168,8 +54288,8 @@
     ],
     [
      "scripts/convert_pdf_to_images.py",
-     "7939cef56c1220dd9dd0d04ec9594b2fe089ee74",
-     1008
+     "e5c71105ff44c7a69f771952c78b45c5daf37bef",
+     1058
     ],
     [
      "scripts/create_validation_image.py",
@@ -54178,8 +54298,8 @@
     ],
     [
      "scripts/extract_form_field_info.py",
-     "64cd4703a4af80bf6abe16f4c3065d8abd55d173",
-     4300
+     "a3497747d75b4202e79870aaff910bbd9eddd8d6",
+     4449
     ],
     [
      "scripts/extract_form_structure.py",
@@ -54188,20 +54308,20 @@
     ],
     [
      "scripts/fill_fillable_fields.py",
-     "51c2600f3895723cac15ec3ffcd8a482e42f95d7",
-     3819
+     "c0af957af3397e6d8b60e2a56b92affc3dbf21c0",
+     3862
     ],
     [
      "scripts/fill_pdf_form_with_annotations.py",
-     "b430069fd016cff11560d0f2b95c63074736e5e4",
-     3235
+     "41b5ea135e77e8c44236ae76a32d7ba7e7f980e1",
+     11161
     ]
    ],
    "archivos": 12,
-   "bytes": 68505,
+   "bytes": 76673,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:48Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/morning",
@@ -54249,11 +54369,11 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "30879de2c204f3128b5cac1995b74f9cc05851e1",
+   "sig": "3d8b936cfc90c977d19e6b67073aa79f7c40fae9",
    "files": [
     [
      "SKILL.md",
-     "69dcf44b52c63ebffbce547a42b6c1be341f6046",
+     "1a35489ac5f26195de315d8349f976c76e695b8b",
      11188
     ],
     [
@@ -54303,8 +54423,8 @@
     ],
     [
      "look.md",
-     "17eae09291f4b5382266b6b5a54d3e26a45e6e6d",
-     17224
+     "6364c342fa00aee0604494343fc0e9eb0981db07",
+     18476
     ],
     [
      "make-colors.d.ts",
@@ -54313,25 +54433,25 @@
     ],
     [
      "make-colors.js",
-     "d52bb100c90236053ab2f83c869c97873abbc8d8",
-     52701
+     "94f2d932ee465dd3f12c7ecf3fd5faffb417f39a",
+     52417
     ],
     [
      "reference.md",
-     "8a5054f3b1b461cf8850fec99dd4252461802f62",
-     106616
+     "d7f360d926cd99d4344529357d3cd5a3e472a3b8",
+     137655
     ],
     [
      "types/claude-code.d.ts",
-     "4e241b8dd37e71282e86e3d2715579c34bc0ddc4",
-     1138694
+     "efe285e51ddacc3843c00b28889e06ef3ae44abc",
+     1271470
     ]
    ],
    "archivos": 15,
-   "bytes": 1337401,
+   "bytes": 1502184,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:52Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/pptx",
@@ -54344,7 +54464,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "a42e55244580903ebea0e1af90cc07303744dc19",
+   "sig": "b91ca549516aeae52b9d8995948b4959500b123d",
    "files": [
     [
      "LICENSE.txt",
@@ -54353,8 +54473,8 @@
     ],
     [
      "SKILL.md",
-     "6faba89e97307d6d61700f28d1cc08e9c0132a01",
-     29204
+     "5e5919361601b02a480f20cd6a5f3de3ac224fde",
+     29195
     ],
     [
      "scripts/__init__.py",
@@ -54373,8 +54493,8 @@
     ],
     [
      "scripts/clean.py",
-     "551dd23192f6eae8e79d4b59b08a3cd9d10feadd",
-     10415
+     "21b5ba0ebdbf2a57d2a42b930d6db365c63a69b4",
+     10479
     ],
     [
      "scripts/office/helpers/__init__.py",
@@ -54597,9 +54717,14 @@
      9100
     ],
     [
+     "scripts/office/symbol_fonts.py",
+     "8f766237715e3de4eff1f7eabe04c997ee6cea8e",
+     859
+    ],
+    [
      "scripts/office/validate.py",
-     "cdd6a91e0bc95f00e339a046517c78a586691330",
-     7808
+     "394eeb28f5787bdacd7fb4300fb607873473d88c",
+     7935
     ],
     [
      "scripts/office/validators/__init__.py",
@@ -54608,8 +54733,8 @@
     ],
     [
      "scripts/office/validators/base.py",
-     "04d6169c1cb489dc94aa78ece22e60ee5911b854",
-     34369
+     "33785e5bdb33ad4ab55313478b2ae7019cd92979",
+     34550
     ],
     [
      "scripts/office/validators/docx.py",
@@ -54628,8 +54753,8 @@
     ],
     [
      "scripts/slide_text.py",
-     "c583efabc4fc3e5d3b4d569fe9e5ca77d8dc5249",
-     4446
+     "4fa51386c09ba62f915c1fbcf541b0750da4738e",
+     8321
     ],
     [
      "scripts/thumbnail.py",
@@ -54637,36 +54762,36 @@
      9802
     ]
    ],
-   "archivos": 58,
-   "bytes": 1200500,
+   "archivos": 59,
+   "bytes": 1205597,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/schedule",
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/schedule",
    "name": "schedule",
-   "en": "Create, update, list, or run scheduled cloud agents (routines) that execute on a cron schedule.",
+   "en": "Create, update, list, or run cloud scheduled tasks (formerly \"routines\"): each starts a cloud agent on a cron schedule or once at a set time.",
    "es": "",
    "cat": "Planificación y cronograma",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "d56caf6a79de9aff5024251b4af09ba11a89ee8d",
+   "cambio": "modificada",
+   "sig": "6a9f84b232ae7abc6af47d624abd8518c22caa5f",
    "files": [
     [
      "SKILL.md",
-     "35ae5a4ee942104b3f2d85f6bc22d6cbd2c6d494",
-     12704
+     "6d879e4c8adf9c7279ba04c4be4ea39d4c62f3fa",
+     13555
     ]
    ],
    "archivos": 1,
-   "bytes": 12704,
+   "bytes": 13555,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:49Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/run",
@@ -54893,8 +55018,8 @@
    "cat": "Análisis y validación BIM",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "ce1265cd4283a7e98b02726da9db6c1d503b346d",
+   "cambio": "modificada",
+   "sig": "c5594314a82c3302b3e9c261716d492b4681af11",
    "files": [
     [
      "LICENSE.txt",
@@ -54903,8 +55028,8 @@
     ],
     [
      "SKILL.md",
-     "a05c333b5d75fc312d27abdbdb58d5a44852d91e",
-     36443
+     "b581271792a384d8ab4413cc4e70d44ceda418eb",
+     36648
     ],
     [
      "agents/analyzer.md",
@@ -54988,10 +55113,10 @@
     ]
    ],
    "archivos": 18,
-   "bytes": 249043,
+   "bytes": 249248,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:49Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/team-onboarding",
@@ -55003,20 +55128,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "013f76d8b6970173288e22b7bf2a3cc4a973c43f",
+   "cambio": "modificada",
+   "sig": "f4a853d4c02b3145d284005b5a6acf078d743824",
    "files": [
     [
      "SKILL.md",
-     "d837fa4a7fd80ca882709f4f9f7576e83437f411",
-     7050
+     "5cd7b87bd66f3a22a757f3445abbc3241dc6096b",
+     7237
     ]
    ],
    "archivos": 1,
-   "bytes": 7050,
+   "bytes": 7237,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:49Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/statusline",
@@ -55079,19 +55204,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "2b203e00035556e7bb9b1b70febcc22d95e2cb52",
+   "sig": "111a135e361ed61a19edd016bc138ab798dbd7ec",
    "files": [
     [
      "SKILL.md",
-     "5c43b1acf6e752bf95bf58cb5c5feb2584f44ecd",
-     316442
+     "d682f326702010ad47d555e7a85bd68d7fd9737a",
+     319812
     ]
    ],
    "archivos": 1,
-   "bytes": 316442,
+   "bytes": 319812,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:52Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/workflow-authoring",
@@ -55104,19 +55229,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "00d7eda879af444e5d4dc61bde7f3355cc7730b3",
+   "sig": "fde66f1fc644f4133473ed7ed15fc3465042ef2c",
    "files": [
     [
      "SKILL.md",
-     "71852715c8cf2dfcc95ba9ffae2ed29f4b788481",
-     17527
+     "cc105aa29e75b2a03d444b924db55873e44fc6d9",
+     17482
     ]
    ],
    "archivos": 1,
-   "bytes": 17527,
+   "bytes": 17482,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/xlsx",
@@ -55129,7 +55254,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "fe27651863d0d92bb4b4ad9c358cfa07857ad80a",
+   "sig": "d8dc86ea981e6611ff0b77f30a20d12c2d397012",
    "files": [
     [
      "LICENSE.txt",
@@ -55138,8 +55263,8 @@
     ],
     [
      "SKILL.md",
-     "419ecd344b776826107eef93a9727af3772cb755",
-     9770
+     "4874cf77e41f30c0e773e09686ed3936671684f2",
+     10637
     ],
     [
      "scripts/office/helpers/__init__.py",
@@ -55362,9 +55487,14 @@
      9100
     ],
     [
+     "scripts/office/symbol_fonts.py",
+     "8f766237715e3de4eff1f7eabe04c997ee6cea8e",
+     859
+    ],
+    [
      "scripts/office/validate.py",
-     "cdd6a91e0bc95f00e339a046517c78a586691330",
-     7808
+     "394eeb28f5787bdacd7fb4300fb607873473d88c",
+     7935
     ],
     [
      "scripts/office/validators/__init__.py",
@@ -55373,8 +55503,8 @@
     ],
     [
      "scripts/office/validators/base.py",
-     "04d6169c1cb489dc94aa78ece22e60ee5911b854",
-     34369
+     "33785e5bdb33ad4ab55313478b2ae7019cd92979",
+     34550
     ],
     [
      "scripts/office/validators/docx.py",
@@ -55395,13 +55525,18 @@
      "scripts/recalc.py",
      "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd",
      34340
+    ],
+    [
+     "scripts/symbol_rows.py",
+     "a159331f735b6220d46607ff1583165adb0b73f2",
+     6624
     ]
    ],
-   "archivos": 53,
-   "bytes": 1164621,
+   "archivos": 55,
+   "bytes": 1173279,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-cowork/setup-cowork",
@@ -56674,7 +56809,7 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "7a783d7559c96660922b7a8de1b2dfbd9e57786c",
+   "sig": "9b618a8fbb9d4f7753d2413a2d3626c50006e970",
    "files": [
     [
      "SKILL.md",
@@ -56683,8 +56818,8 @@
     ],
     [
      "docs/hooks.md",
-     "78fd2ba365aaa8876d520f0d192aa08db182c844",
-     15652
+     "98a4d8694011887f0fd4deb63de33954ea1bec70",
+     16741
     ],
     [
      "docs/json_configs.md",
@@ -56703,8 +56838,8 @@
     ],
     [
      "docs/rules.md",
-     "553bf1f5b3354dd564d269aee72bb2440104b3c7",
-     1759
+     "f40f7904f47541bfd6f0d504bc35ec5ae06475ce",
+     1851
     ],
     [
      "docs/skills.md",
@@ -56713,10 +56848,10 @@
     ]
    ],
    "archivos": 7,
-   "bytes": 38734,
+   "bytes": 39915,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|GLM/skills/xlsx",
@@ -56863,20 +56998,20 @@
    "cat": "Planificación y cronograma",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "c02828b209ffbbc8f159ca11b1857cd144384599",
+   "cambio": "modificada",
+   "sig": "1660fdfe2b2a9fa3724237b89dfaff8d0464e389",
    "files": [
     [
      "SKILL.md",
-     "68f649e4e149018ef1d0960afc893fdadf3a7562",
-     12672
+     "4e1d5243f26de46c131f00da8e5c67df93383783",
+     13319
     ]
    ],
    "archivos": 1,
-   "bytes": 12672,
+   "bytes": 13319,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:20:50Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/chrome-devtools",
@@ -56978,30 +57113,30 @@
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Google/antigravity/skills/gemini-api-dev",
    "name": "gemini-api-dev",
-   "en": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.",
+   "en": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, interactive world simulation (Genie 4), speech generation (TTS), voice design, voice replication, voice remixing, music generation, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "db04cfa2820021f272032ebd2b6d45d342366edb",
+   "sig": "e949f599ed8c484b08d21782586e6522c9b5b312",
    "files": [
     [
      "SKILL.md",
-     "768a86ec82e4356373e2e961c289a8831b4eb061",
-     25854
+     "8a3928f32f32703419406485490fbc52859c1ef2",
+     27625
     ],
     [
      "references/migration.md",
-     "3f46d1718e463e3d2b25a19b6ebbfeae84a41a8b",
-     23536
+     "29dfe8609d7f6b947096f87b4f912e3f2a866d81",
+     26862
     ]
    ],
    "archivos": 2,
-   "bytes": 49390,
+   "bytes": 54487,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/debug-optimize-lcp",
@@ -57059,24 +57194,24 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "b003a0ea691b159203a9d166bf3de636852618c4",
+   "sig": "6f21d121878729e2798e42e60c4d31f2f8988252",
    "files": [
     [
      "SKILL.md",
-     "e7fa5d5de0433a35251d546859bbe6e38a754fdc",
-     18698
+     "5f0c1a517f685bc2a637b0d360bdf69259d62798",
+     18883
     ],
     [
      "references/migration.md",
-     "60ccc99aeed482d957d6152d82a5951e696d67fe",
-     8948
+     "720d2b8c624fca292a5197f0b97021465b2ffe38",
+     9042
     ]
    ],
    "archivos": 2,
-   "bytes": 27646,
+   "bytes": 27925,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/gemini-omni-flash-api",
@@ -57089,12 +57224,12 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "8e9a8f8e80f78ab0d93f809aa85ddbde64e02a71",
+   "sig": "c94224cfebf0658f7551a1d8c2e35727f6a66411",
    "files": [
     [
      "SKILL.md",
-     "290454f4d20b211a5abaa99a0450dae99e559a2d",
-     25693
+     "2f62e77a188abefede9c496dc98f6f50059fed6e",
+     25857
     ],
     [
      "scripts/upload_file.py",
@@ -57118,10 +57253,10 @@
     ]
    ],
    "archivos": 5,
-   "bytes": 92425,
+   "bytes": 92589,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/generative_ui",
@@ -57134,19 +57269,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "92c24b277bebb2dd53df91f3de9df1afb58f8d97",
+   "sig": "d56a05122126d69aae533cd8f1d83f4990e25415",
    "files": [
     [
      "SKILL.md",
-     "19eba4a19fa024afdae055471cf01cedf5ed3fcc",
-     6412
+     "adbbc76fce5522542af8ccfbb513c38c6ca76891",
+     8011
     ]
    ],
    "archivos": 1,
-   "bytes": 6412,
+   "bytes": 8011,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/memory-leak-debugging",
@@ -94424,19 +94559,19 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "36d5b22204821e5b292cebac63cea7f041610792",
+   "sig": "8a62cf6f0b0bb187ab115ff38ba2b71413ed0e57",
    "files": [
     [
      "SKILL.md",
-     "08bfc9e1b56c2ef6e4312defc3903beed8748d23",
-     3583
+     "b381776a80c578185807c09e961b0aa4d1ef7303",
+     4423
     ]
    ],
    "archivos": 1,
-   "bytes": 3583,
+   "bytes": 4423,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:35Z"
+   "cambio_ts": "2026-12-08T00:53:01Z"
   },
   {
    "id": "morluto/rea|.agents/skills/rea-ci-tests-audit",
@@ -94448,13 +94583,13 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "53ff4b34cb5c14d198fcbeb08ce6cea37d4b4f33",
+   "cambio": "modificada",
+   "sig": "04bb39276534e2d8f20e979a33554b484869dfcc",
    "files": [
     [
      "SKILL.md",
-     "8d87800305190dfac746b1c3a5be323f4220d30b",
-     7036
+     "b820caeee877571d9298cf1c4e2894e2517d2755",
+     7898
     ],
     [
      "agents/openai.yaml",
@@ -94468,10 +94603,10 @@
     ]
    ],
    "archivos": 3,
-   "bytes": 11189,
+   "bytes": 12051,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-16T21:21:23Z"
+   "cambio_ts": "2026-12-08T00:53:00Z"
   },
   {
    "id": "morluto/rea|.agents/skills/rea-changelog-update",
@@ -94509,12 +94644,12 @@
    "alc": "fuera",
    "dup": true,
    "cambio": "modificada",
-   "sig": "5ce9231407e8df157d53ef7b224052aa8b494675",
+   "sig": "a1f740fcd6da1e1df0cc31b60ad13ac448894676",
    "files": [
     [
      "SKILL.md",
-     "abfbf7334f073e590bab19d66df6b9de6de7d076",
-     34716
+     "8fd0d573d3a8b0d9713b204b66763d2d44306bb8",
+     37229
     ],
     [
      "references/android-applications.md",
@@ -94523,8 +94658,8 @@
     ],
     [
      "references/connection-and-recovery.md",
-     "4b983171a284f34d3a18460f8f55dae67d259c46",
-     17872
+     "5aebd9221238ba89238b481ad5627daa3e9260e8",
+     17880
     ],
     [
      "references/desktop-build.md",
@@ -94548,8 +94683,8 @@
     ],
     [
      "references/native-and-artifacts.md",
-     "6969154a599f74d9d3a4b7ae53dcf1c6e731f459",
-     86960
+     "286e07f9eb7c456aedc6219f7ac9f60e98093942",
+     96343
     ],
     [
      "references/runtime-observation.md",
@@ -94558,10 +94693,10 @@
     ]
    ],
    "archivos": 9,
-   "bytes": 259511,
+   "bytes": 271415,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:59Z"
+   "cambio_ts": "2026-12-08T00:53:00Z"
   },
   {
    "id": "morluto/rea|.agents/skills/reverse-engineer-anything",
@@ -94574,12 +94709,12 @@
    "alc": "fuera",
    "dup": false,
    "cambio": "modificada",
-   "sig": "5ce9231407e8df157d53ef7b224052aa8b494675",
+   "sig": "a1f740fcd6da1e1df0cc31b60ad13ac448894676",
    "files": [
     [
      "SKILL.md",
-     "abfbf7334f073e590bab19d66df6b9de6de7d076",
-     34716
+     "8fd0d573d3a8b0d9713b204b66763d2d44306bb8",
+     37229
     ],
     [
      "references/android-applications.md",
@@ -94588,8 +94723,8 @@
     ],
     [
      "references/connection-and-recovery.md",
-     "4b983171a284f34d3a18460f8f55dae67d259c46",
-     17872
+     "5aebd9221238ba89238b481ad5627daa3e9260e8",
+     17880
     ],
     [
      "references/desktop-build.md",
@@ -94613,8 +94748,8 @@
     ],
     [
      "references/native-and-artifacts.md",
-     "6969154a599f74d9d3a4b7ae53dcf1c6e731f459",
-     86960
+     "286e07f9eb7c456aedc6219f7ac9f60e98093942",
+     96343
     ],
     [
      "references/runtime-observation.md",
@@ -94623,10 +94758,10 @@
     ]
    ],
    "archivos": 9,
-   "bytes": 259511,
+   "bytes": 271415,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:59Z"
+   "cambio_ts": "2026-12-08T00:53:00Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/consolidate-memory",
@@ -94908,20 +95043,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "ef7fecb458c296327a6a5006876868c86001e8fa",
+   "cambio": "modificada",
+   "sig": "9531a8f69617764c5a2aacae6a0733bf9f5df231",
    "files": [
     [
      "SKILL.md",
-     "4a2f05eb9eeac1e8afa6bb8f41b13a0b0f07e83f",
-     12819
+     "86c6e4331c4f86fdf5dc3fdad15c70398498411a",
+     12968
     ]
    ],
    "archivos": 1,
-   "bytes": 12819,
+   "bytes": 12968,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/mcp-app-development",
@@ -94933,20 +95068,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "6b6410299468e0d35e88f744ed238184ca3b5050",
+   "cambio": "modificada",
+   "sig": "d300d03588a180864ab3c99e1c610ace405de54d",
    "files": [
     [
      "SKILL.md",
-     "cfd825ba9999ddbd820634ce0557e5367f9ced35",
-     13340
+     "5d5cd037a56906f03512a00d52249253453bf56a",
+     13342
     ]
    ],
    "archivos": 1,
-   "bytes": 13340,
+   "bytes": 13342,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/migrate-agent-settings",
@@ -95008,20 +95143,20 @@
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "25c1a0d874749ef0e368800f3218c743f1d221d9",
+   "cambio": "modificada",
+   "sig": "0d6ec6980fcd79cc6210583da40040e83adefe53",
    "files": [
     [
      "SKILL.md",
-     "905db1754bbecdfbcc741af218888f7c58e2c9c9",
-     5786
+     "e10b0faedbe804d9b2cfb5e22c848aa79e2b9484",
+     5897
     ]
    ],
    "archivos": 1,
-   "bytes": 5786,
+   "bytes": 5897,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-11-23T22:58:29Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/swarm_pane",
@@ -95668,18 +95803,18 @@
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/steward",
    "name": "steward",
-   "en": "Watch the current branch's open pull request in this session and handle CI failures, conflicts, and review comments until it's merged or closed. It doesn't review the code first. Claude is told never to merge the pull request.",
+   "en": "Watch the current branch's open pull request in this session and handle CI failures, conflicts, and review comments until it's merged or closed, for up to 7 days. It doesn't review the code first. Claude is told never to merge the pull request.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "919f806675ebcab5df7bdd037ab194b503932ccd",
+   "cambio": "modificada",
+   "sig": "76b74a738a2b4721c3d2fab8e5d710e1888de934",
    "files": [
     [
      "SKILL.md",
-     "cffaca29ab82146bb4780df4a9dcdeed9d2b2db3",
-     19206
+     "d0a028fc69382730abff291f79c00f605090e0ed",
+     19579
     ],
     [
      "ended.md",
@@ -95688,38 +95823,38 @@
     ],
     [
      "not-started.md",
-     "77673d301cd335db382453fd681dd504d1ee6ccf",
-     190
+     "7e56234f3b48f9927d31174feea7d16796d25757",
+     374
     ],
     [
      "pass.md",
-     "ba9df8679b6f6e7842804ee8aa75254c8643c889",
-     23358
+     "49943a382a2882f87d1e0d3c80de8e8cf09e3c98",
+     23975
     ]
    ],
    "archivos": 4,
-   "bytes": 43160,
+   "bytes": 44334,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:52Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/ship",
    "repo": "asgeirtj/system_prompts_leaks",
    "dir": "Anthropic/claude-code/skills/ship",
    "name": "ship-local",
-   "en": "Commit and push your work and open a pull request if the branch has none, review it in this session, fix the real problems, then watch the pull request (CI failures, conflicts, and review comments) until it is merged or closed. Claude is told never to merge the pull request.",
+   "en": "On GitHub, commit and push your work, and open a pull request if there is none. Review the change. If it is pushed, fix the real problems and watch it until it is merged or closed, for up to 7 days. Claude is told never to merge the pull request.",
    "es": "",
    "cat": "Sin categoría",
    "alc": "fuera",
    "dup": false,
-   "cambio": "nueva",
-   "sig": "51c84954647fb4120ee942bcca358c09ecdc5149",
+   "cambio": "modificada",
+   "sig": "d74b0cc7f339ee6a7f7dc55ad5e46bc7e9a6ee23",
    "files": [
     [
      "SKILL.md",
-     "f258280793f1d0c89945b5e5d26bbef1b3225591",
-     22289
+     "ca3b597e47d2fed57ce75aff4fa8994a4d109d44",
+     22967
     ],
     [
      "review-only.md",
@@ -95728,10 +95863,10 @@
     ]
    ],
    "archivos": 2,
-   "bytes": 24006,
+   "bytes": 24684,
    "irregulares": 0,
    "origen": "activa",
-   "cambio_ts": "2026-12-01T00:28:52Z"
+   "cambio_ts": "2026-12-08T00:52:55Z"
   },
   {
    "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/whiteboard",
@@ -95787,6 +95922,456 @@
    "irregulares": 0,
    "origen": "activa",
    "cambio_ts": "2026-12-01T00:28:52Z"
+  },
+  {
+   "id": "autodesk-platform-services/aps-mcp-app-example|skills/find-designs",
+   "repo": "autodesk-platform-services/aps-mcp-app-example",
+   "dir": "skills/find-designs",
+   "name": "find-designs",
+   "en": "Locate designs (Revit, IFC, DWG, NWD, and other files) in Autodesk Construction Cloud projects by browsing accounts, projects, and folders. Use when the user asks which designs they have, wants to find a design by name or file type, or names a design without giving its IDs.",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "7eb9d6726b554d84bb74d7c36ce000c4dacf3b7f",
+   "files": [
+    [
+     "SKILL.md",
+     "f591ec7193dad507c1ca20b19105c3756d5de66e",
+     2614
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 2614,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:07Z"
+  },
+  {
+   "id": "autodesk-platform-services/aps-mcp-app-example|skills/inspect-design-elements",
+   "repo": "autodesk-platform-services/aps-mcp-app-example",
+   "dir": "skills/inspect-design-elements",
+   "name": "inspect-design-elements",
+   "en": "Answer questions about the elements in a design (counts, quantities, property values, outliers) and show the answer visually by selecting, isolating, or coloring the matching elements in the interactive viewer. Use for requests such as \"how many doors are on level 2\", \"which walls are fire-rated\", or \"highlight all ducts larger than 300 mm\".",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "8a4713a18e470a7eb2dc9e92f6319a98fd23d196",
+   "files": [
+    [
+     "SKILL.md",
+     "0b94f58a165e5d017ca4c0e722007ba1ad16ed48",
+     2893
+    ],
+    [
+     "references/PROPERTIES.md",
+     "0ebf58730a7fef81541dda309bfe08b766801572",
+     1816
+    ]
+   ],
+   "archivos": 2,
+   "bytes": 4709,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:07Z"
+  },
+  {
+   "id": "DynamoDS/Dynamo|.claude/skills/openspec-archive-change",
+   "repo": "DynamoDS/Dynamo",
+   "dir": ".claude/skills/openspec-archive-change",
+   "name": "openspec-archive-change",
+   "en": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\".",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "bcaa66a01ba2dc2aa8d9c8a12d44b66b816f8cfc",
+   "files": [
+    [
+     "SKILL.md",
+     "1f63d9329a851be14095cf517cedc2521607a74b",
+     17290
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 17290,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:14Z"
+  },
+  {
+   "id": "DynamoDS/Dynamo|.claude/skills/openspec-explore",
+   "repo": "DynamoDS/Dynamo",
+   "dir": ".claude/skills/openspec-explore",
+   "name": "openspec-explore",
+   "en": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\".",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "712890c314e217d31e1dcb929dd885e91b124da0",
+   "files": [
+    [
+     "SKILL.md",
+     "fc06e1100efaee0d70c465853dc506127222d9d7",
+     23408
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 23408,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:14Z"
+  },
+  {
+   "id": "DynamoDS/Dynamo|.claude/skills/openspec-apply-change",
+   "repo": "DynamoDS/Dynamo",
+   "dir": ".claude/skills/openspec-apply-change",
+   "name": "openspec-apply-change",
+   "en": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\".",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "72b64f0e9575a7c4caa90db345cba7c9de62eb5e",
+   "files": [
+    [
+     "SKILL.md",
+     "f8d3623d0e976e8fd6af4178456de6b99e3118c5",
+     11242
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 11242,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:14Z"
+  },
+  {
+   "id": "DynamoDS/Dynamo|.claude/skills/openspec-propose",
+   "repo": "DynamoDS/Dynamo",
+   "dir": ".claude/skills/openspec-propose",
+   "name": "openspec-propose",
+   "en": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\".",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "en",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "0a7e86ad38854076ba3568570532a9d07e233a80",
+   "files": [
+    [
+     "SKILL.md",
+     "318c423ce2457f03b106c367c14298c62b05c6d1",
+     16637
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 16637,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:14Z"
+  },
+  {
+   "id": "langgenius/dify|.agents/skills/frontend-data-fetching",
+   "repo": "langgenius/dify",
+   "dir": ".agents/skills/frontend-data-fetching",
+   "name": "frontend-data-fetching",
+   "en": "Use when writing, migrating, or reviewing frontend API calls, TanStack Query hooks (useQuery, useSuspenseQuery, useInfiniteQuery, useMutation), queryOptions/infiniteOptions, consoleQuery/consoleClient, webAppQuery/webAppClient, marketplaceQuery, cache policies, query invalidation, prefetching/hydration, or SSE streaming under web/. Do not use for backend api/ work, pure UI or component-ownership decisions without data/cache boundaries, Vitest/RTL test strategy alone (use frontend-testing), or E2E Cucumber/Playwright tests.",
+   "es": "",
+   "cat": "Datos, ETL y estándares",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "0d79544ad9ee2e0ce01e66f86199001e326406c6",
+   "files": [
+    [
+     "SKILL.md",
+     "65625257bdc9eb593dc324c96fae34089bcbec7a",
+     12986
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 12986,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:50Z"
+  },
+  {
+   "id": "langgenius/dify|.agents/skills/dify-openspec",
+   "repo": "langgenius/dify",
+   "dir": ".agents/skills/dify-openspec",
+   "name": "dify-openspec",
+   "en": "Use when proposing, implementing, or verifying observable behavior changes in Dify capabilities covered by OpenSpec, or when editing OpenSpec artifacts. Do not require an OpenSpec change for implementation-only refactors.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "84c3d4ebbfa31c46493c48cdc346285cd91fba50",
+   "files": [
+    [
+     "SKILL.md",
+     "b3ea6dca725489fdc9c315c184f676ac162c29d4",
+     3421
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 3421,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:50Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/artifact-emulator",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/artifact-emulator",
+   "name": "artifact-emulator",
+   "en": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this session, then screenshot it and read its console errors with a short Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Only where your shell runs in Anthropic's cloud (a cloud session, or a chat that has a shell): where it cannot run, its script stops with a one-line reason. Only you see the result.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "fdcbdfb8d4cd29d18c2e2676c00ac49781c9b973",
+   "files": [
+    [
+     "LICENSE.txt",
+     "c55ab42224874608473643de0a85736b7fec0730",
+     1467
+    ],
+    [
+     "SKILL.md",
+     "1cf99188913c70898b64f90ccfb95cc214e7784f",
+     20343
+    ],
+    [
+     "look-node.md",
+     "a4788e340f3c81aff2966ae701fee7500c42aca4",
+     11221
+    ],
+    [
+     "scripts/auto_look.py",
+     "0d4f748e9467aa6d56a24d4279a00fec4ce2b6f9",
+     36951
+    ],
+    [
+     "scripts/auto_look_message.txt",
+     "153ed2cbd1b2ff5776dce5491c62aef807d42b07",
+     1131
+    ],
+    [
+     "scripts/bootstrap.py",
+     "904279613dcdff3dc4ad368e5b93c3c4c29dcca8",
+     38638
+    ],
+    [
+     "scripts/emulator_set.py",
+     "3247ca920d4d83642c83c0bece20f72d4fff2edc",
+     16182
+    ],
+    [
+     "scripts/saved_answers.py",
+     "c6cede053e3509844a5c5151fb3ac58feb6cc85a",
+     8466
+    ],
+    [
+     "scripts/type_files.py",
+     "cf04ff5816b5a2d5a7c4a03417cf41c8f403e863",
+     12225
+    ]
+   ],
+   "archivos": 9,
+   "bytes": 146624,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:55Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/anthropic-skills/computer-use",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/anthropic-skills/computer-use",
+   "name": "computer-use",
+   "en": "Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "4e97f18db9cd1cd6170fef2c01da681b05db6f2e",
+   "files": [
+    [
+     "LICENSE.txt",
+     "c55ab42224874608473643de0a85736b7fec0730",
+     1467
+    ],
+    [
+     "SKILL.md",
+     "bdaa034283c680bbd0d1aea23f96474c2a07a6f9",
+     12969
+    ]
+   ],
+   "archivos": 2,
+   "bytes": 14436,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:55Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Anthropic/claude-code/skills/claude-approvals",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Anthropic/claude-code/skills/claude-approvals",
+   "name": "claude-approvals",
+   "en": "Use BEFORE creating, changing, cleaning up or explaining a Claude Approvals policy file (.claude/approvals.yml) or custom classifier (.claude/classifiers/), or answering a question about its check, cost or speed. Edits that look harmless can let changes merge unreviewed. Also before or after anybody uninstalls or suspends the Claude GitHub App. Not for CODEOWNERS, branch protection, GitHub Actions or Claude Code's own permission settings.",
+   "es": "",
+   "cat": "Costos y presupuestos",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "f48bfa64d8e53f09e1dac4439c0a7709d2fc547b",
+   "files": [
+    [
+     "SKILL.md",
+     "5817d4df6242ac52426946dc4748bf432f8066aa",
+     71986
+    ],
+    [
+     "references/classifiers.md",
+     "00046b795728217c97cdf342efe172e3c93f0f82",
+     42739
+    ],
+    [
+     "references/explain.md",
+     "c819c87d05702a50c9f73a280b1edda90c0149b2",
+     72408
+    ],
+    [
+     "references/tune.md",
+     "a9b59ff1eaabaf2e32b81f20897a3556a3ae20ff",
+     37237
+    ]
+   ],
+   "archivos": 4,
+   "bytes": 224370,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:55Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/conversations",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Google/antigravity/skills/conversations",
+   "name": "conversations",
+   "en": "Manage local Antigravity conversations programmatically over HTTP+JSON: create a new conversation (with an optional initial prompt), list conversations, read conversation metadata and run state, rename, archive, pin, star, tag, or group conversations, and delete conversations. Use when the user asks to list, rename, pin, star, archive, delete, or start conversations, including the current one, or when a script, plugin, or automation needs to manage conversations outside of subagent tool calls.",
+   "es": "",
+   "cat": "Datos, ETL y estándares",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "dc3493f185006e98284840515cd3e47b1e5bac40",
+   "files": [
+    [
+     "SKILL.md",
+     "534260b8b4a339bac9dde712d39a2d63eab7eb7e",
+     7567
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 7567,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:55Z"
+  },
+  {
+   "id": "asgeirtj/system_prompts_leaks|Google/antigravity/skills/genie-4-live-world",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "dir": "Google/antigravity/skills/genie-4-live-world",
+   "name": "genie-4-live-world",
+   "en": "Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4) over the Live Interactions API (interactions.connect via WebRTC or WebSocket), or migrating early-access raw WebRTC/WebSocket world-model prototypes to the google-genai and @google/genai SDKs. Covers ephemeral auth tokens (interactions.auth_tokens / interactions.authTokens), world_setup initialization from text and/or reference images, keyboard and action controls (user_action), mid-session prompt steering, continuous 16:9 24 fps video + 48 kHz stereo audio streaming, and session lifecycle (complete vs detach). Don't use for clip-based video generation (use gemini-omni-flash-api) or conversational voice Live API (use gemini-live-api-dev).",
+   "es": "",
+   "cat": "Análisis y validación BIM",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "23e0fd55b42420475fdccca1b5adafc52f755f40",
+   "files": [
+    [
+     "SKILL.md",
+     "4fc2dc2010f54fae1a2fd6f790db4ae8bebe2f6d",
+     21624
+    ]
+   ],
+   "archivos": 1,
+   "bytes": 21624,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:52:55Z"
+  },
+  {
+   "id": "morluto/rea|.agents/skills/rea-artifact-format",
+   "repo": "morluto/rea",
+   "dir": ".agents/skills/rea-artifact-format",
+   "name": "rea-artifact-format",
+   "en": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
+   "es": "",
+   "cat": "Sin categoría",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "442b8c414224c4ec5ba915a957b12ad86699bb58",
+   "files": [
+    [
+     "SKILL.md",
+     "3643ae9569cef5da838161ed661b1c8d0870ef67",
+     2017
+    ],
+    [
+     "agents/openai.yaml",
+     "a256eee342f79e07b0c16570a829d2f10c6b540d",
+     316
+    ]
+   ],
+   "archivos": 2,
+   "bytes": 2333,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:53:00Z"
+  },
+  {
+   "id": "morluto/rea|.agents/skills/rea-bug-fix",
+   "repo": "morluto/rea",
+   "dir": ".agents/skills/rea-bug-fix",
+   "name": "rea-bug-fix",
+   "en": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
+   "es": "",
+   "cat": "Documentos y contratos",
+   "alc": "fuera",
+   "dup": false,
+   "cambio": "nueva",
+   "sig": "87d90d2f59eacbc0b8a38f4618518b5074a1e414",
+   "files": [
+    [
+     "SKILL.md",
+     "d5436267d2c9552727c71594d423a66fd9916312",
+     3092
+    ],
+    [
+     "agents/openai.yaml",
+     "d94b1dabf9a767266c3e0d249cd9e8e636b23056",
+     302
+    ]
+   ],
+   "archivos": 2,
+   "bytes": 3394,
+   "irregulares": 0,
+   "origen": "activa",
+   "cambio_ts": "2026-12-08T00:53:01Z"
   }
  ]
 }
