@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pruebas de SkillHub contra un GitHub simulado (sin red externa). Uso: python pruebas_skillhub.py"""
+"""Pruebas de SkillHub contra un GitHub simulado (sin red externa). Uso: python tests/test_skillhub.py"""
 import hashlib
 import http.server
 import json
@@ -96,7 +96,7 @@ threading.Thread(target=srv.serve_forever, daemon=True).start()
 base = f"http://127.0.0.1:{srv.server_address[1]}"
 
 os.environ.update({"SKILLHUB_TEST": "1", "SKILLHUB_API_BASE": base, "SKILLHUB_RAW_BASE": base, "SKILLHUB_HOME": str(TMP / "home")})
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import skillhub as sh  # noqa: E402
 
 fallos = []
@@ -277,7 +277,7 @@ sh.sincronizar([REPO], "api")  # el origen cambió a propósito arriba; resincro
 st, data = pedir("/api/zip?t=" + token + "&id=" + urllib.parse.quote(ida) if False else "/api/catalogo", cab={"X-Token": token})
 
 print("11. Fuentes: semilla, importación y límite de la API")
-semilla = json.loads((Path(__file__).resolve().parent / "seed" / "fuentes.json").read_text(encoding="utf-8"))
+semilla = json.loads((Path(__file__).resolve().parent.parent / "seed" / "fuentes.json").read_text(encoding="utf-8"))
 home_orig = sh.HOME
 sh.HOME = TMP / "home2"
 sh.iniciar_datos()

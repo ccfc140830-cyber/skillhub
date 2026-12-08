@@ -79,7 +79,7 @@ El destino por defecto es `~/.claude/skills` (skills personales de Claude Code);
 
 ## Pruebas
 
-`python pruebas_skillhub.py` ejecuta 69 comprobaciones contra un GitHub simulado (sincronización, integridad por SHA, choques, actualización, papelera, rutas peligrosas, token, host y origen del servidor, fusión de la semilla, importación de stars y límite de la API). No necesita red.
+`python tests/test_skillhub.py` ejecuta 69 comprobaciones contra un GitHub simulado (sincronización, integridad por SHA, choques, actualización, papelera, rutas peligrosas, token, host y origen del servidor, fusión de la semilla, importación de stars y límite de la API). No necesita red.
 
 ## Límites conocidos
 

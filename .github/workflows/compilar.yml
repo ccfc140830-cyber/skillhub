@@ -34,7 +34,7 @@ jobs:
 
       - name: Pruebas (no bloquean la compilación; revisa el resultado)
         continue-on-error: true
-        run: python pruebas_skillhub.py
+        run: python tests/test_skillhub.py
 
       - name: Compilar
         shell: bash
