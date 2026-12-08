@@ -34,7 +34,7 @@ Funciona para cualquier usuario del PC: no tiene rutas ni nombres fijos; guarda 
 | Windows | doble clic en `iniciar.bat` (o `py -3 skillhub.py` en una consola) |
 | Linux / macOS | `./iniciar.sh` (o `python3 skillhub.py`) |
 
-Se abre el navegador en `http://127.0.0.1:8765/?t=<token>`. El enlace lleva un token de sesión nuevo en cada arranque; no lo compartas. La primera vez se copia a la carpeta de datos `~/.skillhub` el catálogo semilla (390 skills de 8 repositorios) y las 99 fuentes (tus 97 stars y 2 repos propios). Si ya tenías una versión anterior, las fuentes que faltan se agregan solas al arrancar; las que quites no reaparecen (se cambia con la variable `SKILLHUB_HOME`).
+Se abre el navegador en `http://127.0.0.1:8765/?t=<token>`. El enlace lleva un token de sesión nuevo en cada arranque; no lo compartas. La primera vez se copia a la carpeta de datos `~/.skillhub` el catálogo semilla (390 skills de 8 repositorios) y las 99 fuentes de ejemplo (repositorios con skills de Claude). Si ya tenías una versión anterior, las fuentes que faltan se agregan solas al arrancar; las que quites no reaparecen (se cambia con la variable `SKILLHUB_HOME`).
 
 **Antes de instalar por primera vez, pulsa «Sincronizar ahora»**: fija cada repositorio a su commit actual y verifica los archivos contra él.
 
@@ -44,7 +44,7 @@ Se abre el navegador en `http://127.0.0.1:8765/?t=<token>`. El enlace lleva un t
 - **Catálogo:** búsqueda y filtros por repositorio, categoría, alcance, estado de instalación y tu marca (Evaluar / Instalar / Descartar). Por skill: instalar, actualizar, desinstalar, revisar archivos, exportar `.zip`, tu categoría, tu traducción y tu nota. Selección múltiple para marcar, instalar, exportar o guardar un perfil.
 - **Instaladas:** lo que SkillHub instaló y las carpetas externas del destino (que nunca toca).
 - **Novedades:** skills nuevas, cambiadas o retiradas en el origen y actualizaciones pendientes.
-- **Perfiles:** conjuntos para instalar de una vez. Los cinco «sugeridos» (BIM coordinación, costos y APU, obra y control, datos y conversión BIM, Revit API) los armé a partir de tu perfil; edítalos o crea los tuyos desde el Catálogo.
+- **Perfiles:** conjuntos para instalar de una vez. Los cinco «sugeridos» (BIM coordinación, costos y APU, obra y control, datos y conversión BIM, Revit API) son una propuesta inicial; edítalos o crea los tuyos desde el Catálogo.
 - **Fuentes:** todos los repositorios que SkillHub revisa, con filtros (con skills, sin skills, sin sincronizar, con error), buscador, licencia, actividad y estado. Puedes agregar uno con `dueño/repositorio` (se sincroniza solo) o **importar** las stars y repos de cualquier usuario de GitHub. En el Catálogo, el filtro «Repositorio» lista todas las fuentes, también las que no tienen skills.
 - **Registro** y **Ajustes** (carpeta de destino).
 
@@ -60,7 +60,7 @@ Para sincronizar solo cada día: ejecuta `python skillhub.py programar` y copia 
 
 ## Vigilancia en la nube (GitHub Actions)
 
-1. Crea un repositorio tuyo (por ejemplo `ccfc140830-cyber/skillhub`) y sube esta carpeta.
+1. Crea un repositorio tuyo (por ejemplo `<tu-usuario>/skillhub`) y sube esta carpeta.
 2. En Settings → Actions → General, permite que los flujos escriban en el repositorio.
 3. El flujo `.github/workflows/vigilar-fuentes.yml` corre los lunes a las 07:00 (Colombia) o a mano desde la pestaña Actions: sincroniza, guarda `datos/catalog.json` y abre un issue si hay cambios o errores. Es solo un aviso: tu catálogo local se actualiza con «Sincronizar ahora».
 
